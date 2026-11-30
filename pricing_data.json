@@ -2,9 +2,9 @@
   "metadata": {
     "total_items": 74,
     "total_months": 63,
-    "pv_approval_ceiling": "2026-08",
+    "pv_approval_ceiling": "2026-09",
     "comp_approval_ceiling": "2025-12",
-    "cement_item_exception": "Item FDR-CM follows PV rates up to 2026-08",
+    "cement_item_exception": "Item FDR-CM follows PV rates up to 2026-09",
     "months_list": [
       "2022-07",
       "2022-08",
@@ -55,7 +55,8 @@
       "2026-05",
       "2026-06",
       "2026-07",
-      "2026-08"
+      "2026-08",
+      "2026-09"
     ],
     "all_months_list": [
       "2022-07",
@@ -689,7 +690,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 26.46,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -1396,7 +1397,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 30.43,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -2103,7 +2104,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 72.77,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -2810,7 +2811,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 88.65,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -3517,7 +3518,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 103.2,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -4224,7 +4225,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 21.83,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -4931,7 +4932,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 80.71,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -5638,7 +5639,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 6.52,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -6345,7 +6346,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 132.31,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -7052,7 +7053,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 41.68,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -7759,7 +7760,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 45.38,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -8466,7 +8467,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 49.09,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -9173,7 +9174,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 52.79,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -9880,7 +9881,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 56.5,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -10587,7 +10588,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 60.2,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -11294,7 +11295,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 63.91,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -12001,7 +12002,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 67.61,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -12708,7 +12709,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 71.32,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -13415,7 +13416,7 @@
         "2026-09": {
           "pv_coeff": 0.3554468325791855,
           "pv_rate": 6.1,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -14122,7 +14123,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 7.45,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -14829,7 +14830,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 21.17,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -15534,147 +15535,147 @@
           "delta": 1457.07
         },
         "2026-09": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
-          "pv_approved": false,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2026-10": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2026-11": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2026-12": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-01": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-02": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-03": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-04": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-05": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-06": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-07": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-08": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         },
         "2027-09": {
-          "pv_coeff": 0.9713771144402494,
-          "pv_rate": 2957.07,
+          "pv_coeff": 0.9754056595599547,
+          "pv_rate": 2963.11,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2957.07,
-          "delta": 1457.07
+          "highest_rate": 2963.11,
+          "delta": 1463.11
         }
       }
     },
@@ -16241,147 +16242,147 @@
           "delta": 1504.57
         },
         "2026-09": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
-          "pv_approved": false,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2026-10": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2026-11": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2026-12": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-01": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-02": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-03": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-04": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-05": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-06": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-07": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-08": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         },
         "2027-09": {
-          "pv_coeff": 1.0376369965750856,
-          "pv_rate": 2954.57,
+          "pv_coeff": 1.0427935343283083,
+          "pv_rate": 2962.05,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 2954.57,
-          "delta": 1504.57
+          "highest_rate": 2962.05,
+          "delta": 1512.05
         }
       }
     },
@@ -16950,7 +16951,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 248.47,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -17657,7 +17658,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 263.38,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -18364,7 +18365,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 278.29,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -19071,7 +19072,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 293.19,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -19778,7 +19779,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 308.1,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -20485,7 +20486,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 405.01,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -21192,7 +21193,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 417.43,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -21899,7 +21900,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 215.67,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -22606,7 +22607,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 231.55,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -23313,7 +23314,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 247.43,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -24020,7 +24021,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 263.3,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -24727,7 +24728,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 83.36,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -25432,147 +25433,147 @@
           "delta": 3796.5
         },
         "2026-09": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
-          "pv_approved": false,
-          "comp_coeff": null,
-          "comp_rate": null,
-          "comp_approved": false,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
+          "pv_approved": true,
+          "comp_coeff": 1.9585252712432188,
+          "comp_rate": 5769.12,
+          "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2026-10": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2026-11": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2026-12": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-01": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-02": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-03": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-04": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-05": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-06": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-07": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-08": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         },
         "2027-09": {
-          "pv_coeff": 1.9469230612984676,
-          "pv_rate": 5746.5,
+          "pv_coeff": 1.9585252712432188,
+          "pv_rate": 5769.12,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5746.5,
-          "delta": 3796.5
+          "highest_rate": 5769.12,
+          "delta": 3819.12
         }
       }
     },
@@ -26139,147 +26140,147 @@
           "delta": 247.25
         },
         "2026-09": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
-          "pv_approved": false,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2026-10": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2026-11": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2026-12": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-01": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-02": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-03": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-04": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-05": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-06": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-07": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-08": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         },
         "2027-09": {
-          "pv_coeff": 1.0844258581035477,
-          "pv_rate": 475.25,
+          "pv_coeff": 1.0900658212711352,
+          "pv_rate": 476.54,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 475.25,
-          "delta": 247.25
+          "highest_rate": 476.54,
+          "delta": 248.54
         }
       }
     },
@@ -26846,147 +26847,147 @@
           "delta": 1008.99
         },
         "2026-09": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
-          "pv_approved": false,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2026-10": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2026-11": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2026-12": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-01": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-02": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-03": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-04": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-05": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-06": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-07": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-08": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         },
         "2027-09": {
-          "pv_coeff": 1.3276146118000591,
-          "pv_rate": 1768.99,
+          "pv_coeff": 1.333254574967647,
+          "pv_rate": 1773.27,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1768.99,
-          "delta": 1008.99
+          "highest_rate": 1773.27,
+          "delta": 1013.27
         }
       }
     },
@@ -27555,7 +27556,7 @@
         "2026-09": {
           "pv_coeff": 0.860489003565547,
           "pv_rate": 51.16,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -28262,7 +28263,7 @@
         "2026-09": {
           "pv_coeff": 0.860489003565547,
           "pv_rate": 17.12,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -28969,7 +28970,7 @@
         "2026-09": {
           "pv_coeff": 0.7529625017987622,
           "pv_rate": 255.93,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -29676,7 +29677,7 @@
         "2026-09": {
           "pv_coeff": 0.8067257526821545,
           "pv_rate": 281.85,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -30383,7 +30384,7 @@
         "2026-09": {
           "pv_coeff": 0.8067257526821545,
           "pv_rate": 252.94,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -31088,147 +31089,147 @@
           "delta": 564.77
         },
         "2026-09": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
-          "pv_approved": false,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2026-10": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2026-11": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2026-12": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-01": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-02": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-03": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-04": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-05": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-06": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-07": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-08": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         },
         "2027-09": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 1249.77,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 1251.97,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 1249.77,
-          "delta": 564.77
+          "highest_rate": 1251.97,
+          "delta": 566.97
         }
       }
     },
@@ -31795,147 +31796,147 @@
           "delta": 412.24
         },
         "2026-09": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
-          "pv_approved": false,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2026-10": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2026-11": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2026-12": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-01": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-02": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-03": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-04": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-05": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-06": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-07": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-08": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         },
         "2027-09": {
-          "pv_coeff": 0.8244775689170765,
-          "pv_rate": 912.24,
+          "pv_coeff": 0.8277004050128407,
+          "pv_rate": 913.85,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 912.24,
-          "delta": 412.24
+          "highest_rate": 913.85,
+          "delta": 413.85
         }
       }
     },
@@ -32504,7 +32505,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 400.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -33211,7 +33212,7 @@
         "2026-09": {
           "pv_coeff": 0.16156674208144794,
           "pv_rate": 75.5,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -33918,7 +33919,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 66.16,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -34625,7 +34626,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 132.31,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -35332,7 +35333,7 @@
         "2026-09": {
           "pv_coeff": 0.3231334841628959,
           "pv_rate": 396.94,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -36039,7 +36040,7 @@
         "2026-09": {
           "pv_coeff": 0.30112960283325085,
           "pv_rate": 68.96,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -36744,147 +36745,147 @@
           "delta": 1574.74
         },
         "2026-09": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
-          "pv_approved": false,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2026-10": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2026-11": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2026-12": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-01": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-02": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-03": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-04": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-05": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-06": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-07": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-08": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         },
         "2027-09": {
-          "pv_coeff": 0.8998540348991277,
-          "pv_rate": 3324.74,
+          "pv_coeff": 0.9043660054331977,
+          "pv_rate": 3332.64,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 3324.74,
-          "delta": 1574.74
+          "highest_rate": 3332.64,
+          "delta": 1582.64
         }
       }
     },
@@ -37451,147 +37452,147 @@
           "delta": 1871.36
         },
         "2026-09": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
-          "pv_approved": false,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2026-10": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2026-11": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2026-12": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-01": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-02": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-03": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-04": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-05": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-06": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-07": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-08": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         },
         "2027-09": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 4291.36,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 4300.41,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 4291.36,
-          "delta": 1871.36
+          "highest_rate": 4300.41,
+          "delta": 1880.41
         }
       }
     },
@@ -38158,147 +38159,147 @@
           "delta": 50.26
         },
         "2026-09": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
-          "pv_approved": false,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2026-10": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2026-11": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2026-12": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-01": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-02": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-03": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-04": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-05": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-06": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-07": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-08": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         },
         "2027-09": {
-          "pv_coeff": 0.7732904989875253,
-          "pv_rate": 115.26,
+          "pv_coeff": 0.7770289888586119,
+          "pv_rate": 115.51,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 115.26,
-          "delta": 50.26
+          "highest_rate": 115.51,
+          "delta": 50.51
         }
       }
     },
@@ -38865,147 +38866,147 @@
           "delta": 2083.92
         },
         "2026-09": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
-          "pv_approved": false,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2026-10": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2026-11": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2026-12": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-01": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-02": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-03": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-04": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-05": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-06": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-07": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-08": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         },
         "2027-09": {
-          "pv_coeff": 0.7073719907002327,
-          "pv_rate": 5029.92,
+          "pv_coeff": 0.7107076260593486,
+          "pv_rate": 5039.74,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 5029.92,
-          "delta": 2083.92
+          "highest_rate": 5039.74,
+          "delta": 2093.74
         }
       }
     },
@@ -39574,7 +39575,7 @@
         "2026-09": {
           "pv_coeff": 1.0598477526988992,
           "pv_rate": 56645.81,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -40281,7 +40282,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 105.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -40986,147 +40987,147 @@
           "delta": 191.22
         },
         "2026-09": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
-          "pv_approved": false,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2026-10": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2026-11": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2026-12": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-01": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-02": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-03": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-04": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-05": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-06": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-07": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-08": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         },
         "2027-09": {
-          "pv_coeff": 0.44992701744956376,
-          "pv_rate": 616.22,
+          "pv_coeff": 0.4521830027165987,
+          "pv_rate": 617.18,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 616.22,
-          "delta": 191.22
+          "highest_rate": 617.18,
+          "delta": 192.18
         }
       }
     },
@@ -41695,7 +41696,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 111.81,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -42402,7 +42403,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 124.24,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -43109,7 +43110,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 186.35,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -43816,7 +43817,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 248.47,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -44523,7 +44524,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 204.99,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -45230,7 +45231,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 219.9,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -45937,7 +45938,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 234.8,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -46644,7 +46645,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 249.71,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -47351,7 +47352,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 361.52,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -48058,7 +48059,7 @@
         "2026-09": {
           "pv_coeff": 0.24235011312217192,
           "pv_rate": 373.95,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -48765,7 +48766,7 @@
         "2026-09": {
           "pv_coeff": 0.860489003565547,
           "pv_rate": 37.21,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -48916,700 +48917,700 @@
       "base_month": "اساس يوليو",
       "comp_category": "أعمال الفرمة",
       "unit": "م3",
-      "base_rate": 6.5,
+      "base_rate": 13.0,
       "is_cement": false,
       "months": {
         "2022-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2022-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2022-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2022-10": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2022-11": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2022-12": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-01": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-02": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-03": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-04": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-05": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-06": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-10": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-11": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2023-12": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-01": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-02": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-03": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-04": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-05": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-06": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-10": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-11": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2024-12": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-01": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-02": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-03": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-04": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-05": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-06": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-10": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-11": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2025-12": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": 0.0,
-          "comp_rate": 6.5,
+          "comp_rate": 13.0,
           "comp_approved": true,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-01": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-02": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-03": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-04": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-05": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-06": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
-          "pv_approved": false,
+          "pv_rate": 13.0,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-10": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-11": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2026-12": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-01": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-02": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-03": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-04": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-05": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-06": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-07": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-08": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         },
         "2027-09": {
           "pv_coeff": 0.0,
-          "pv_rate": 6.5,
+          "pv_rate": 13.0,
           "pv_approved": false,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
           "highest_type": "pv",
-          "highest_rate": 6.5,
+          "highest_rate": 13.0,
           "delta": 0.0
         }
       }
@@ -50179,7 +50180,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 25.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -50886,7 +50887,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 10.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -51593,7 +51594,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 3.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -52300,7 +52301,7 @@
         "2026-09": {
           "pv_coeff": 0.0,
           "pv_rate": 25.0,
-          "pv_approved": false,
+          "pv_approved": true,
           "comp_coeff": null,
           "comp_rate": null,
           "comp_approved": false,
@@ -52455,21 +52456,21 @@
     },
     {
       "ref": "Pay App-02",
-      "contract_val": 210398464.33,
+      "contract_val": 225023464.33,
       "pv_val": 7440441.24,
       "gross_comp": 21875965.78,
       "comp_higher": true,
       "net_comp": 14435524.54,
-      "total_approved": 232274430.11
+      "total_approved": 246899430.11
     },
     {
       "ref": "Pay App-03",
-      "contract_val": 325941310.29,
+      "contract_val": 328380760.29,
       "pv_val": 40182367.82,
       "gross_comp": 89661449.32,
       "comp_higher": true,
       "net_comp": 49479081.5,
-      "total_approved": 415602759.61
+      "total_approved": 418042209.61
     },
     {
       "ref": "Pay App-04",
@@ -52518,21 +52519,21 @@
     },
     {
       "ref": "Pay App-09",
-      "contract_val": 15445076.56,
+      "contract_val": 16620926.56,
       "pv_val": 2108796.06,
       "gross_comp": 8256256.73,
       "comp_higher": true,
       "net_comp": 6147460.67,
-      "total_approved": 23701333.29
+      "total_approved": 24877183.29
     },
     {
       "ref": "Pay App-10",
-      "contract_val": 13100429.7,
+      "contract_val": 13230429.7,
       "pv_val": 9618846.16,
       "gross_comp": 8744930.59,
       "comp_higher": false,
       "net_comp": 0.0,
-      "total_approved": 22719275.86
+      "total_approved": 22849275.86
     },
     {
       "ref": "Pay App-11",
@@ -52581,12 +52582,12 @@
     },
     {
       "ref": "Pay App-16",
-      "contract_val": 102451179.8,
-      "pv_val": 114061969.34,
+      "contract_val": 134131050.8,
+      "pv_val": 114169121.78,
       "gross_comp": 16104986.41,
       "comp_higher": false,
       "net_comp": 0.0,
-      "total_approved": 216513149.14
+      "total_approved": 248300172.58
     }
   ],
   "contract_execution_by_code": {
@@ -52623,11 +52624,11 @@
       "months_count": 21
     },
     "CR-BSC": {
-      "approved_qty": 447270.0,
-      "approved_val": 11181750.0,
+      "approved_qty": 746640.0,
+      "approved_val": 18666000.0,
       "billed_qty": 447270.0,
       "billed_val": 11181750.0,
-      "pay_apps_count": 13,
+      "pay_apps_count": 14,
       "months_count": 0
     },
     "FDR-CM": {
@@ -52647,11 +52648,11 @@
       "months_count": 39
     },
     "CR-C28": {
-      "approved_qty": 569443.0,
-      "approved_val": 5694430.0,
+      "approved_qty": 681000.0,
+      "approved_val": 6810000.0,
       "billed_qty": 569443.0,
       "billed_val": 5694430.0,
-      "pay_apps_count": 11,
+      "pay_apps_count": 12,
       "months_count": 0
     },
     "ASP-MCO": {
@@ -52695,11 +52696,11 @@
       "months_count": 24
     },
     "CR-ASP": {
-      "approved_qty": 1543183.0,
-      "approved_val": 4629549.0,
+      "approved_qty": 2117300.0,
+      "approved_val": 6351900.0,
       "billed_qty": 1543183.0,
       "billed_val": 4629549.0,
-      "pay_apps_count": 8,
+      "pay_apps_count": 9,
       "months_count": 0
     },
     "FDR-C-30": {
@@ -52855,11 +52856,11 @@
       "months_count": 24
     },
     "CR-FL": {
-      "approved_qty": 2826200.0,
-      "approved_val": 18370300.0,
+      "approved_qty": 4469100.0,
+      "approved_val": 58098300.0,
       "billed_qty": 2826200.0,
       "billed_val": 18370300.0,
-      "pay_apps_count": 4,
+      "pay_apps_count": 5,
       "months_count": 0
     },
     "BS-C-40": {
