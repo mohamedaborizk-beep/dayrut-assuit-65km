@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dayrut-65km-v2026.12.03-1658';
+const CACHE_NAME = 'dayrut-65km-v2026.12.03-1750';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const ASSETS_TO_CACHE = [
   './pricing_data.json',
   './letters_data.json',
   './manifest.json',
-  './icon.png'
+  './icon.png?v=2',
+  './icon-192.png?v=2'
 ];
 
 self.addEventListener('install', (e) => {
