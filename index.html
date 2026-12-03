@@ -236,10 +236,10 @@
         font-size: 14pt !important;
         font-weight: 900 !important;
         color: #000000 !important;
-        border: 2.5px solid #000000 !important;
+        border: 2px solid #000000 !important;
         border-radius: 8px !important;
         padding: 4px 18px !important;
-        background: #f8fafc !important;
+        background: #ffffff !important;
       }
 
       /* 4. Official Print Footer */
@@ -294,10 +294,11 @@
         margin-bottom: 12px !important;
       }
 
-      /* 6. Sharp Cards & KPI Boxes */
+      /* 6. Sharp Cards & KPI Boxes — Pure White Background (ZERO dark shading in print) */
       .glass-card, .stat-card {
         background: #ffffff !important;
-        border: 1.5px solid #475569 !important;
+        background-image: none !important;
+        border: 1.5px solid #334155 !important;
         box-shadow: none !important;
         color: #000000 !important;
         border-radius: 8px !important;
@@ -305,6 +306,53 @@
         margin-bottom: 12px !important;
         break-inside: avoid !important;
         page-break-inside: avoid !important;
+      }
+
+      /* Strip ALL dark/tinted card & tile backgrounds so nothing prints as dark gray/black boxes */
+      section div[class*="bg-slate-"],
+      section div[class*="bg-emerald-"],
+      section div[class*="bg-purple-"],
+      section div[class*="bg-amber-"],
+      section div[class*="bg-sky-"],
+      section div[class*="bg-brand-"],
+      section div[class*="bg-teal-"],
+      section div[class*="bg-fuchsia-"],
+      section div[class*="bg-rose-"],
+      section div[class*="bg-indigo-"],
+      section div[class*="bg-blue-"],
+      section div[class*="bg-red-"],
+      section div[class*="bg-gradient-"],
+      section span[class*="bg-"] {
+        background: #ffffff !important;
+        background-color: #ffffff !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        color: #000000 !important;
+      }
+
+      /* Keep inner box borders crisp & visible on white paper */
+      section div[class*="border-slate-"],
+      section div[class*="border-emerald-"],
+      section div[class*="border-purple-"],
+      section div[class*="border-amber-"],
+      section div[class*="border-sky-"],
+      section div[class*="border-fuchsia-"],
+      section div[class*="border-brand-"] {
+        border-color: #64748b !important;
+      }
+
+      /* Preserve clean, legible progress bars only (light track + solid fill) */
+      section div.rounded-full.overflow-hidden.flex {
+        background: #ffffff !important;
+        border: 1px solid #475569 !important;
+      }
+      section div.rounded-full.overflow-hidden.flex > div:first-child {
+        background: #334155 !important;
+        background-color: #334155 !important;
+      }
+      section div.rounded-full.overflow-hidden.flex > div:nth-child(2) {
+        background: #94a3b8 !important;
+        background-color: #94a3b8 !important;
       }
 
       /* Card numbers and titles clarity */
@@ -361,12 +409,12 @@
       }
 
       th {
-        background-color: #e2e8f0 !important;
+        background-color: #ffffff !important;
         color: #000000 !important;
         font-size: 11pt !important;
-        font-weight: 800 !important;
+        font-weight: 900 !important;
         text-align: center !important;
-        border: 1.5px solid #000000 !important;
+        border: 2px solid #000000 !important;
         padding: 7px 8px !important;
         vertical-align: middle !important;
       }
@@ -378,23 +426,21 @@
         font-size: 10.5pt !important;
         font-weight: 600 !important;
         vertical-align: middle !important;
+        background-color: #ffffff !important;
       }
 
-      /* Zebra Striping */
-      tbody tr:nth-child(even) td {
-        background-color: #f8fafc !important;
-      }
-      tbody tr:nth-child(odd) td {
+      /* Pure white table rows — zero gray shading */
+      tbody tr td {
         background-color: #ffffff !important;
       }
 
       /* Totals Rows */
       tr.font-black td, tr.font-bold td, tfoot td {
-        background-color: #e2e8f0 !important;
+        background-color: #ffffff !important;
         font-weight: 900 !important;
         font-size: 11.5pt !important;
-        border-top: 2.5px solid #000000 !important;
-        border-bottom: 2.5px solid #000000 !important;
+        border-top: 2px solid #000000 !important;
+        border-bottom: 2px solid #000000 !important;
       }
 
       /* Numeric Data in Tables */
@@ -415,14 +461,15 @@
         margin-bottom: 8px !important;
       }
 
-      /* Status Badges */
-      span[class*="rounded-full"], span[class*="rounded-lg"] {
-        border: 1.2px solid #000000 !important;
+      /* Status Badges — Pure White with crisp border (never dark/black boxes) */
+      span[class*="rounded"] {
+        border: 1px solid #475569 !important;
         font-weight: 800 !important;
         font-size: 9.5pt !important;
         padding: 2px 6px !important;
         color: #000000 !important;
-        background-color: #f1f5f9 !important;
+        background-color: #ffffff !important;
+        display: inline-block !important;
       }
 
       /* 8. Deep, Sharp Colors for Print (No Faint Text) */
@@ -2709,16 +2756,20 @@
     // =========================================================================
     // A3 LANDSCAPE PRINT CONTROLLER
     // =========================================================================
-    function triggerA3Print() {
-      // Update print header info
+    function syncPrintHeader() {
       const now = new Date();
       const dateStr = now.toLocaleDateString('ar-EG', { year: 'numeric', month: '2-digit', day: '2-digit' }) + ' ' + now.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
       const titleEl = document.getElementById('printActiveTabTitle');
       const timeEl = document.getElementById('printTimestamp');
 
-      if (titleEl) titleEl.textContent = currentTabTitle;
+      if (titleEl && typeof currentTabTitle !== 'undefined') titleEl.textContent = currentTabTitle;
       if (timeEl) timeEl.textContent = 'تاريخ وساعة الطباعة: ' + dateStr;
+    }
 
+    window.addEventListener('beforeprint', syncPrintHeader);
+
+    function triggerA3Print() {
+      syncPrintHeader();
       // Launch Native Print Dialog
       window.print();
     }
@@ -3438,8 +3489,8 @@
                   <div class="bg-brand-500 h-2.5" style="width: ${(item.initial_km / item.scope_km * 100)}%" title="مسلم ابتدائياً: ${item.initial_km} كم"></div>
                 </div>
                 <div class="flex justify-between text-[10px] text-slate-400 light:text-slate-600">
-                  <span>المسلم: <strong class="text-white light:text-slate-900">${item.total_km} كم</strong></span>
-                  <span>المتبقي: <strong class="text-amber-400 light:text-amber-700">${item.remaining_km} كم</strong></span>
+                  <span>المسلم: <strong class="text-white light:text-slate-900">${Number(item.total_km).toFixed(1)} كم</strong></span>
+                  <span>المتبقي: <strong class="text-amber-400 light:text-amber-700">${Number(item.remaining_km).toFixed(1)} كم</strong></span>
                 </div>
               </div>
             </div>
