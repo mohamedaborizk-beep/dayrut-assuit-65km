@@ -68,34 +68,76 @@
       font-family: 'Cairo', sans-serif;
       transition: background-color 0.3s ease, color 0.3s ease;
       -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
     }
-    
-    /* Modern Glass Card */
+    html.dark body {
+      background-color: #060b18;
+      background-image:
+        radial-gradient(ellipse 85% 45% at 50% -10%, rgba(14, 165, 233, 0.14), transparent 70%),
+        radial-gradient(ellipse 60% 35% at 100% 25%, rgba(99, 102, 241, 0.08), transparent 65%);
+      background-attachment: fixed;
+    }
+
+    /* Tabular numbers everywhere for executive financial alignment */
+    .font-mono, .kpi-num, [id^="kpi"], [id^="stat"], [id^="ret"], [id^="bg"], [id^="ho"] {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Executive Glass Card */
     .glass-card {
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .dark .glass-card {
-      background: rgba(15, 23, 42, 0.75);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: linear-gradient(165deg, rgba(17, 27, 51, 0.92), rgba(10, 17, 34, 0.88));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: 0 10px 28px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .dark .stat-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      box-shadow: 0 14px 32px -12px rgba(2, 132, 199, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
     .light .glass-card {
       background: #ffffff !important;
       border: 1px solid #e2e8f0 !important;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
+      box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+    }
+
+    /* Sleek Mobile Bottom Navigation */
+    #mobileBottomNav {
+      padding-bottom: max(0.45rem, env(safe-area-inset-bottom));
+    }
+    .mobile-nav-btn {
+      position: relative;
+      border-radius: 12px;
+      min-width: 0;
+      flex: 1 1 0%;
+      transition: all 0.2s ease;
+    }
+    .dark .mobile-nav-btn.active {
+      background: rgba(14, 165, 233, 0.16);
+      color: #38bdf8 !important;
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.28);
+    }
+    .light .mobile-nav-btn.active {
+      background: #e0f2fe;
+      color: #0369a1 !important;
+      box-shadow: inset 0 0 0 1px #bae6fd;
     }
 
     /* Global Light Mode CSS Overrides */
     html.light body {
-      background-color: #f8fafc !important;
+      background-color: #f1f5f9 !important;
+      background-image: none !important;
       color: #0f172a !important;
     }
     html.light header {
-      background-color: #ffffff !important;
+      background-color: rgba(255, 255, 255, 0.96) !important;
       border-bottom-color: #e2e8f0 !important;
     }
     html.light header nav {
-      background-color: #f1f5f9 !important;
+      background-color: #f8fafc !important;
       border-color: #e2e8f0 !important;
     }
     html.light footer {
@@ -105,7 +147,7 @@
     html.light .stat-card {
       background-color: #ffffff !important;
       border: 1px solid #e2e8f0 !important;
-      box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06) !important;
+      box-shadow: 0 4px 12px -3px rgba(15, 23, 42, 0.06) !important;
     }
     html.light .bg-navy-950,
     html.light .bg-navy-900,
@@ -133,7 +175,7 @@
       background-color: #f1f5f9 !important;
     }
     html.light #mobileBottomNav {
-      background-color: #ffffff !important;
+      background-color: rgba(255, 255, 255, 0.96) !important;
       border-top-color: #e2e8f0 !important;
     }
 
@@ -514,7 +556,7 @@
   </style>
 </head>
 
-<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-white pb-16 md:pb-0">
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-white pb-24 md:pb-6">
 
   <!-- ========================================================================= -->
   <!-- A3 PRINT FIXED HEADER (Visible only during Print)                         -->
@@ -547,23 +589,30 @@
     <div class="max-w-[1750px] mx-auto px-3 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-2.5 gap-2 sm:gap-4">
         
-        <!-- Right: Branding & Titles -->
-        <div class="flex items-center gap-2.5 sm:gap-4 min-w-0">
-          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-tr from-brand-600 to-indigo-600 flex items-center justify-center shadow-lg shadow-brand-500/20 border border-white/10 shrink-0">
-            <i class="fa-solid fa-road text-xl sm:text-2xl text-white"></i>
+        <!-- Right: Branding & Titles (EMAK Official Identity) -->
+        <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-white p-1 flex items-center justify-center shadow-lg shadow-black/25 ring-1 ring-slate-200/80 shrink-0 overflow-hidden">
+            <img src="icon.png?v=2" alt="شركة إيماك للمقاولات" class="w-full h-full object-contain">
           </div>
           <div class="min-w-0">
-            <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
-              <span class="px-2 py-0.5 text-[10px] sm:text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-400 light:text-emerald-700 border border-emerald-500/30 flex items-center gap-1">
+            <div class="hidden sm:flex items-center gap-2 flex-wrap">
+              <span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-500/15 text-emerald-400 light:text-emerald-700 border border-emerald-500/30 flex items-center gap-1">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                 موقف تنفيذي نشط
               </span>
-              <span class="text-[11px] text-slate-400 light:text-slate-500 hidden sm:inline" id="headerContractNo">عقد رقم 2023/2022/426</span>
+              <span class="text-[11px] text-slate-400 light:text-slate-500" id="headerContractNo">عقد رقم 2023/2022/426</span>
             </div>
-            <h1 class="text-sm sm:text-lg font-black text-white light:text-slate-900 truncate tracking-tight mt-0.5">
+            <h1 class="sm:hidden text-[13px] font-black text-white light:text-slate-900 truncate tracking-tight leading-tight">
+              ديروط - أسيوط 65 كم
+            </h1>
+            <p class="sm:hidden text-[10px] text-slate-400 light:text-slate-600 font-semibold truncate flex items-center gap-1 mt-0.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block shrink-0"></span>
+              <span>شركة إيماك • عقد 426</span>
+            </p>
+            <h1 class="hidden sm:block text-lg font-black text-white light:text-slate-900 truncate tracking-tight mt-0.5">
               مشروع تطوير طريق الصعيد الصحراوي الغربي (ديروط - أسيوط 65 كم)
             </h1>
-            <p class="text-[10px] sm:text-xs text-slate-400 light:text-slate-600 font-medium truncate hidden md:flex items-center gap-2">
+            <p class="text-xs text-slate-400 light:text-slate-600 font-medium truncate hidden md:flex items-center gap-2">
               <span>المالك: الهيئة العامة للطرق والكباري</span>
               <span>•</span>
               <span>المقاول: شركة إيماك للمقاولات (مجموعة الخرافي)</span>
@@ -663,51 +712,45 @@
   <!-- ========================================================================= -->
   <!-- MOBILE STICKY BOTTOM NAVIGATION BAR (md:hidden)                           -->
   <!-- ========================================================================= -->
-  <nav id="mobileBottomNav" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-navy-900/95 dark:bg-navy-900/95 light:bg-white border-t border-slate-800 dark:border-slate-800 light:border-slate-200 backdrop-blur-md px-1 py-1.5 flex justify-around text-[10px] font-bold shadow-2xl no-print">
-    <button onclick="switchTab('tabOverview', 'الموقف التنفيذي والبيانات الأساسية')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-brand-400 active" data-target="tabOverview">
-      <i class="fa-solid fa-chart-line text-base"></i>
-      <span>الموقف التنفيذي</span>
+  <nav id="mobileBottomNav" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-navy-950/92 dark:bg-navy-950/92 light:bg-white/95 border-t border-slate-800/90 dark:border-slate-800/90 light:border-slate-200 backdrop-blur-xl px-1.5 pt-1.5 flex items-stretch gap-1 text-[10px] font-bold shadow-[0_-8px_24px_rgba(0,0,0,0.45)] no-print">
+    <button onclick="switchTab('tabOverview', 'الموقف التنفيذي والبيانات الأساسية')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-brand-400 active" data-target="tabOverview">
+      <i class="fa-solid fa-gauge-high text-[15px]"></i>
+      <span class="truncate">الرئيسية</span>
     </button>
-    <button onclick="switchTab('tabHandovers', 'التسليمات الجزئية والمحتجزات')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabHandovers">
-      <i class="fa-solid fa-handshake-angle text-base text-emerald-400"></i>
-      <span>التسليمات (04)</span>
+    <button onclick="switchTab('tabHandovers', 'التسليمات الجزئية والمحتجزات')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-slate-400 light:text-slate-600" data-target="tabHandovers">
+      <i class="fa-solid fa-handshake-angle text-[15px]"></i>
+      <span class="truncate">التسليمات</span>
     </button>
-    <button onclick="switchTab('tabBoq', 'مقايسة الأعمال معاد القياس')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabBoq">
-      <i class="fa-solid fa-layer-group text-base text-sky-400"></i>
-      <span>المقايسة (9 فئات)</span>
+    <button onclick="switchTab('tabBoq', 'مقايسة الأعمال معاد القياس')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-slate-400 light:text-slate-600" data-target="tabBoq">
+      <i class="fa-solid fa-layer-group text-[15px]"></i>
+      <span class="truncate">المقايسة</span>
     </button>
-    <button onclick="switchTab('tabPayApps', 'المستخلصات وفروق الأسعار')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabPayApps">
-      <i class="fa-solid fa-file-invoice-dollar text-base text-purple-400"></i>
-      <span>المستخلصات</span>
+    <button onclick="switchTab('tabPayApps', 'المستخلصات وفروق الأسعار')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-slate-400 light:text-slate-600" data-target="tabPayApps">
+      <i class="fa-solid fa-file-invoice-dollar text-[15px]"></i>
+      <span class="truncate">المستخلصات</span>
     </button>
-    <button onclick="switchTab('tabLetters', 'سجل المراسلات والخطابات الرسمية')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabLetters">
-      <i class="fa-solid fa-envelopes-bulk text-base text-amber-400"></i>
-      <span>المراسلات</span>
+    <button onclick="switchTab('tabLetters', 'سجل المراسلات والخطابات الرسمية')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-slate-400 light:text-slate-600" data-target="tabLetters">
+      <i class="fa-solid fa-envelopes-bulk text-[15px]"></i>
+      <span class="truncate">المراسلات</span>
     </button>
-    <button onclick="switchTab('tabPricing', 'مراحل فئات الأسعار والكميات')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabPricing">
-      <i class="fa-solid fa-chart-line text-base text-emerald-400"></i>
-      <span>مراحل الأسعار</span>
+    <button onclick="switchTab('tabPricing', 'مراحل فئات الأسعار والكميات')" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 py-1.5 px-1 text-slate-400 light:text-slate-600" data-target="tabPricing">
+      <i class="fa-solid fa-chart-line text-[15px]"></i>
+      <span class="truncate">الأسعار</span>
     </button>
   </nav>
 
   <!-- ========================================================================= -->
   <!-- MAIN CONTENT CONTAINER                                                    -->
   <!-- ========================================================================= -->
-  <main class="flex-1 max-w-[1750px] w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 space-y-6">
-
-    <!-- Mobile Horizontal Swipe Tip -->
-    <div class="md:hidden flex items-center justify-between bg-brand-500/10 border border-brand-500/20 text-brand-300 light:text-brand-700 px-3 py-1.5 rounded-xl text-[11px] no-print">
-      <span><i class="fa-solid fa-mobile-screen ml-1.5"></i>عرض مخصص للهواتف المحمولة</span>
-      <span>اسحب الجداول أفقياً لعرض باقي البيانات ↔</span>
-    </div>
+  <main class="flex-1 max-w-[1750px] w-full mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-5 space-y-5 sm:space-y-6">
 
     <!-- ======================================================================= -->
     <!-- TAB 1: الموقف التنفيذي والبيانات الأساسية                               -->
     <!-- ======================================================================= -->
-    <section id="tabOverview" class="tab-content space-y-6">
+    <section id="tabOverview" class="tab-content space-y-5 sm:space-y-6">
       
       <!-- Top 6 KPI Cards Grid (Avoid page break in print) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-4 avoid-break">
+      <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-2.5 sm:gap-4 avoid-break">
         
         <!-- Card 1: أمر الإسناد -->
         <div class="glass-card stat-card rounded-2xl p-4 relative overflow-hidden">
@@ -806,18 +849,18 @@
               <span class="text-xs sm:text-sm text-slate-400">جنيه مصري</span>
               <span class="mr-auto text-xs font-bold text-emerald-400 light:text-emerald-700 bg-emerald-500/10 px-2 py-0.5 rounded-lg">90.71% من المنفذ</span>
             </div>
-            <div class="grid grid-cols-3 gap-2 sm:gap-3 mt-3 pt-3 border-t border-slate-800 light:border-slate-200 text-xs">
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">أعمال التعاقد (1-15)</div>
-                <div class="font-bold text-slate-200 light:text-slate-800 mt-0.5" id="statBilledContract">1,967.70 م.ج</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 mt-3 pt-3 border-t border-slate-800/80 light:border-slate-200 text-xs">
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">أعمال التعاقد (1-15)</div>
+                <div class="font-extrabold text-slate-100 light:text-slate-900 sm:mt-1 text-left sm:text-right font-mono" id="statBilledContract">1,967.70 م.ج</div>
               </div>
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">فروق أسعار (1-14)</div>
-                <div class="font-bold text-amber-300 light:text-amber-700 mt-0.5" id="statBilledPv">498.47 م.ج</div>
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">فروق أسعار (1-14)</div>
+                <div class="font-extrabold text-amber-300 light:text-amber-700 sm:mt-1 text-left sm:text-right font-mono" id="statBilledPv">498.47 م.ج</div>
               </div>
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">صافي تعويضات (1-7)</div>
-                <div class="font-bold text-teal-300 light:text-teal-700 mt-0.5" id="statBilledComp">227.17 م.ج</div>
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">صافي تعويضات (1-7)</div>
+                <div class="font-extrabold text-teal-300 light:text-teal-700 sm:mt-1 text-left sm:text-right font-mono" id="statBilledComp">227.17 م.ج</div>
               </div>
             </div>
           </div>
@@ -838,18 +881,18 @@
               <span class="text-xs sm:text-sm text-slate-400">جنيه مصري</span>
               <span class="mr-auto text-xs font-bold text-amber-400 light:text-amber-700 bg-amber-500/10 px-2 py-0.5 rounded-lg">9.29% من المنفذ</span>
             </div>
-            <div class="grid grid-cols-3 gap-2 sm:gap-3 mt-3 pt-3 border-t border-slate-800 light:border-slate-200 text-xs">
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">متبقي أعمال العقد</div>
-                <div class="font-bold text-slate-200 light:text-slate-800 mt-0.5" id="statRemainingContract">118.35 م.ج</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 mt-3 pt-3 border-t border-slate-800/80 light:border-slate-200 text-xs">
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">متبقي أعمال العقد</div>
+                <div class="font-extrabold text-slate-100 light:text-slate-900 sm:mt-1 text-left sm:text-right font-mono" id="statRemainingContract">118.35 م.ج</div>
               </div>
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">متبقي فروق أسعار</div>
-                <div class="font-bold text-amber-300 light:text-amber-700 mt-0.5" id="statRemainingPv">142.54 م.ج</div>
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">متبقي فروق أسعار</div>
+                <div class="font-extrabold text-amber-300 light:text-amber-700 sm:mt-1 text-left sm:text-right font-mono" id="statRemainingPv">142.54 م.ج</div>
               </div>
-              <div class="bg-slate-900/60 light:bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-800/80 light:border-slate-200">
-                <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">متبقي صافي تعويضات</div>
-                <div class="font-bold text-teal-300 light:text-teal-700 mt-0.5" id="statRemainingComp">14.89 م.ج</div>
+              <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">متبقي صافي تعويضات</div>
+                <div class="font-extrabold text-teal-300 light:text-teal-700 sm:mt-1 text-left sm:text-right font-mono" id="statRemainingComp">14.89 م.ج</div>
               </div>
             </div>
           </div>
@@ -1133,7 +1176,7 @@
       </div>
 
       <!-- Financial Handover Breakdown Cards -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 avoid-break">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 avoid-break">
         <!-- Final Handovers -->
         <div class="glass-card stat-card rounded-2xl p-4 border-l-4 border-l-emerald-500">
           <div class="text-xs text-slate-400 light:text-slate-500 font-bold mb-1">المسلم تسليماً نهائياً (جزئي 1+2+3)</div>
@@ -1180,53 +1223,67 @@
         
         <!-- Retentions Box 1: 5% Works Retention -->
         <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3.5 border-t-4 border-t-emerald-500">
-          <div class="flex items-center justify-between border-b border-slate-800 light:border-slate-200 pb-2.5">
-            <div>
-              <h3 class="text-sm font-extrabold text-white light:text-slate-900 flex items-center gap-2">
-                <i class="fa-solid fa-shield-halved text-emerald-400"></i>
-                محتجز ضمان الأعمال (5% من المستخلصات الجارية وفروق الأسعار المعتمدة)
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2 border-b border-slate-800/80 light:border-slate-200 pb-3">
+            <div class="min-w-0">
+              <h3 class="text-sm sm:text-[15px] font-black text-white light:text-slate-900 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-emerald-500/15 text-emerald-400 light:text-emerald-700 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-shield-halved text-xs"></i>
+                </span>
+                <span>محتجز ضمان الأعمال (5%)</span>
               </h3>
-              <p class="text-[11px] text-slate-400 light:text-slate-500 mt-0.5">يُخصم 5% من المستخلصات الجارية ومستخلصات فروق الأسعار المعتمدة، ويُرد بموجب التسليم الابتدائي للأعمال وفروق أسعارها</p>
+              <p class="text-[11px] text-slate-400 light:text-slate-500 mt-1 leading-relaxed">يُخصم 5% من المستخلصات الجارية ومستخلصات فروق الأسعار المعتمدة، ويُرد بموجب التسليم الابتدائي</p>
             </div>
-            <span id="retReleaseBadge" class="text-xs font-bold text-emerald-400 light:text-emerald-700 bg-emerald-500/10 px-2.5 py-1 rounded-xl whitespace-nowrap">صرف 90.82%</span>
+            <span id="retReleaseBadge" class="self-start text-xs font-extrabold text-emerald-400 light:text-emerald-700 bg-emerald-500/15 border border-emerald-500/30 px-3 py-1 rounded-full whitespace-nowrap shrink-0">صرف 90.82%</span>
           </div>
 
-          <div class="grid grid-cols-3 gap-2.5 sm:gap-3 text-xs">
-            <div class="bg-slate-900/80 light:bg-slate-50 p-2.5 sm:p-3 rounded-xl border border-slate-800 light:border-slate-200">
-              <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">إجمالي المحتجز المخصوم (5%)</div>
-              <div class="text-sm sm:text-base font-bold text-white light:text-slate-900 mt-1" id="retDeductedVal">123,296,116.24 <span class="text-[9px] text-slate-400">ج.م</span></div>
-              <div class="text-[9px] text-slate-400 mt-0.5" id="retDeductedBase">5% × 2,465.92 م.ج</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+            <div class="bg-slate-900/75 light:bg-slate-50 px-3.5 py-3 rounded-xl border border-slate-800/90 light:border-slate-200 flex sm:flex-col items-center sm:items-start justify-between gap-2">
+              <div>
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-bold">إجمالي المحتجز المخصوم (5%)</div>
+                <div class="text-[10px] text-slate-400 mt-0.5" id="retDeductedBase">5% × 2,465.92 م.ج</div>
+              </div>
+              <div class="text-[15px] sm:text-base font-black text-white light:text-slate-900 font-mono text-left sm:text-right sm:mt-1.5 whitespace-nowrap" id="retDeductedVal">123,296,116.24 <span class="text-[10px] font-normal text-slate-400">ج.م</span></div>
             </div>
 
-            <div class="bg-emerald-950/40 light:bg-emerald-50 p-2.5 sm:p-3 rounded-xl border border-emerald-500/30 light:border-emerald-200">
-              <div class="text-emerald-300 light:text-emerald-800 text-[10px] sm:text-[11px]">إجمالي المستحق رده وصرفه</div>
-              <div class="text-sm sm:text-base font-black text-emerald-400 light:text-emerald-700 mt-1" id="retReleaseVal">111,975,364.98 <span class="text-[9px] text-slate-400">ج.م</span></div>
-              <div class="text-[9px] text-emerald-400 light:text-emerald-700 font-bold mt-0.5" id="retReleasePctTxt">90.82% من المحتجز</div>
+            <div class="bg-emerald-950/35 light:bg-emerald-50 px-3.5 py-3 rounded-xl border border-emerald-500/35 light:border-emerald-200 flex sm:flex-col items-center sm:items-start justify-between gap-2">
+              <div>
+                <div class="text-emerald-300 light:text-emerald-800 text-[11px] font-bold">إجمالي المستحق رده وصرفه</div>
+                <div class="text-[10px] text-emerald-400 light:text-emerald-700 font-bold mt-0.5" id="retReleasePctTxt">90.82% من المحتجز</div>
+              </div>
+              <div class="text-[15px] sm:text-base font-black text-emerald-400 light:text-emerald-700 font-mono text-left sm:text-right sm:mt-1.5 whitespace-nowrap" id="retReleaseVal">111,975,364.98 <span class="text-[10px] font-normal text-slate-400">ج.م</span></div>
             </div>
 
-            <div class="bg-slate-900/80 light:bg-slate-50 p-2.5 sm:p-3 rounded-xl border border-slate-800 light:border-slate-200">
-              <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">المتبقي لحين التسليم</div>
-              <div class="text-sm sm:text-base font-bold text-amber-300 light:text-amber-700 mt-1" id="retRemainVal">11,320,751.25 <span class="text-[9px] text-slate-400">ج.م</span></div>
-              <div class="text-[9px] text-slate-400 mt-0.5" id="retRemainPctTxt">9.18% فقط</div>
-            </div>
-          </div>
-
-          <!-- Detailed Split: Contract vs Price Variation -->
-          <div class="space-y-1.5 text-[11px]">
-            <div class="flex flex-wrap justify-between items-center gap-1 p-2 rounded-lg bg-slate-900/50 light:bg-slate-50 border border-slate-800/60 light:border-slate-200">
-              <span class="text-slate-300 light:text-slate-700 font-bold">(أ) المستخلصات الجارية (أسعار التعاقد):</span>
-              <span id="retSplitContract" class="font-mono text-slate-200 light:text-slate-800">مخصوم 98,384,801.11 | مستحق رده <b class="text-emerald-400 light:text-emerald-700">88,393,816.83</b> | متبقي 9,990,984.29</span>
-            </div>
-            <div class="flex flex-wrap justify-between items-center gap-1 p-2 rounded-lg bg-slate-900/50 light:bg-slate-50 border border-slate-800/60 light:border-slate-200">
-              <span class="text-amber-300 light:text-amber-800 font-bold">(ب) مستخلصات فروق الأسعار المعتمدة:</span>
-              <span id="retSplitPv" class="font-mono text-slate-200 light:text-slate-800">مخصوم 24,911,315.12 | مستحق رده <b class="text-emerald-400 light:text-emerald-700">23,581,548.16</b> | متبقي 1,329,766.97</span>
+            <div class="bg-slate-900/75 light:bg-slate-50 px-3.5 py-3 rounded-xl border border-slate-800/90 light:border-slate-200 flex sm:flex-col items-center sm:items-start justify-between gap-2">
+              <div>
+                <div class="text-slate-400 light:text-slate-500 text-[11px] font-bold">المتبقي لحين التسليم</div>
+                <div class="text-[10px] text-amber-400/90 light:text-amber-700 font-bold mt-0.5" id="retRemainPctTxt">9.18% فقط</div>
+              </div>
+              <div class="text-[15px] sm:text-base font-black text-amber-300 light:text-amber-700 font-mono text-left sm:text-right sm:mt-1.5 whitespace-nowrap" id="retRemainVal">11,320,751.25 <span class="text-[10px] font-normal text-slate-400">ج.م</span></div>
             </div>
           </div>
 
-          <div class="space-y-1 pt-1">
-            <div class="flex justify-between text-xs">
-              <span class="text-slate-400 light:text-slate-600">نسبة الصرف المستحقة بموجب التسليمات الابتدائية (جزئي 1..4 - أعمال + فروق أسعار):</span>
-              <span id="retBarPctLabel" class="font-extrabold text-emerald-400 light:text-emerald-700">90.82%</span>
+          <!-- Detailed Split: Contract vs Price Variation (Clean 3-Column Mini Cards) -->
+          <div class="space-y-2 text-[11px]">
+            <div class="p-2.5 sm:p-3 rounded-xl bg-slate-900/55 light:bg-slate-50 border border-slate-800/70 light:border-slate-200 space-y-2">
+              <div class="text-slate-200 light:text-slate-800 font-extrabold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+                <span>(أ) محتجز المستخلصات الجارية (أسعار التعاقد)</span>
+              </div>
+              <div id="retSplitContract" class="grid grid-cols-3 gap-2 text-center pt-1.5 border-t border-slate-800/60 light:border-slate-200"></div>
+            </div>
+            <div class="p-2.5 sm:p-3 rounded-xl bg-slate-900/55 light:bg-slate-50 border border-slate-800/70 light:border-slate-200 space-y-2">
+              <div class="text-amber-300 light:text-amber-800 font-extrabold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                <span>(ب) محتجز مستخلصات فروق الأسعار المعتمدة</span>
+              </div>
+              <div id="retSplitPv" class="grid grid-cols-3 gap-2 text-center pt-1.5 border-t border-slate-800/60 light:border-slate-200"></div>
+            </div>
+          </div>
+
+          <div class="space-y-1.5 pt-1">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="text-slate-400 light:text-slate-600 text-[11px]">نسبة الصرف المستحقة (جزئي 1..4 — أعمال + فروق أسعار):</span>
+              <span id="retBarPctLabel" class="font-black text-emerald-400 light:text-emerald-700 shrink-0">90.82%</span>
             </div>
             <div class="w-full bg-slate-800 light:bg-slate-200 rounded-full h-2.5 overflow-hidden flex">
               <div id="retBarRelease" class="bg-gradient-to-r from-emerald-600 to-teal-400 h-2.5" style="width: 90.82%"></div>
@@ -1237,42 +1294,46 @@
 
         <!-- Retentions Box 2: 5% Bank Guarantee -->
         <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3.5 border-t-4 border-t-purple-500">
-          <div class="flex items-center justify-between border-b border-slate-800 light:border-slate-200 pb-2.5">
-            <div>
-              <h3 class="text-sm font-extrabold text-white light:text-slate-900 flex items-center gap-2">
-                <i class="fa-solid fa-file-invoice text-purple-400"></i>
-                خطاب الضمان البنكي للتأمين النهائي (5% من التعاقد)
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2 border-b border-slate-800/80 light:border-slate-200 pb-3">
+            <div class="min-w-0">
+              <h3 class="text-sm sm:text-[15px] font-black text-white light:text-slate-900 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-purple-500/15 text-purple-400 light:text-purple-700 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-file-invoice text-xs"></i>
+                </span>
+                <span>خطاب الضمان البنكي للتأمين النهائي (5%)</span>
               </h3>
-              <p class="text-[11px] text-slate-400 light:text-slate-500 mt-0.5">يُخفض خطاب الضمان بفارق الحصر الفعلي + الأعمال المسلمة نهائياً</p>
+              <p class="text-[11px] text-slate-400 light:text-slate-500 mt-1 leading-relaxed">يُخفض خطاب الضمان بفارق الحصر الفعلي + الأعمال المسلمة تسليماً نهائياً</p>
             </div>
-            <span id="bgRedBadge" class="text-xs font-bold text-purple-400 light:text-purple-700 bg-purple-500/10 px-2.5 py-1 rounded-xl whitespace-nowrap">تخفيض 60.60%</span>
+            <span id="bgRedBadge" class="self-start text-xs font-extrabold text-purple-400 light:text-purple-700 bg-purple-500/15 border border-purple-500/30 px-3 py-1 rounded-full whitespace-nowrap shrink-0">تخفيض 60.60%</span>
           </div>
 
-          <div class="grid grid-cols-2 gap-2.5 sm:gap-3 text-xs">
-            <div class="bg-slate-900/80 light:bg-slate-50 p-2.5 sm:p-3 rounded-xl border border-slate-800 light:border-slate-200">
-              <div class="text-slate-400 light:text-slate-500 text-[10px] sm:text-[11px]">خطاب الضمان الأصلي (5% إسناد)</div>
-              <div class="text-sm sm:text-base font-bold text-white light:text-slate-900 mt-1" id="bgOrigVal">144,900,000.00 <span class="text-[9px] text-slate-400">ج.م</span></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <div class="bg-slate-900/75 light:bg-slate-50 px-3.5 py-3 rounded-xl border border-slate-800/90 light:border-slate-200 flex sm:flex-col items-center sm:items-start justify-between gap-2">
+              <div class="text-slate-400 light:text-slate-500 text-[11px] font-bold">خطاب الضمان الأصلي (5% إسناد)</div>
+              <div class="text-[15px] sm:text-base font-black text-white light:text-slate-900 font-mono whitespace-nowrap sm:mt-1" id="bgOrigVal">144,900,000.00 <span class="text-[10px] font-normal text-slate-400">ج.م</span></div>
             </div>
 
-            <div class="bg-purple-950/40 light:bg-purple-50 p-2.5 sm:p-3 rounded-xl border border-purple-500/30 light:border-purple-200">
-              <div class="text-purple-300 light:text-purple-800 text-[10px] sm:text-[11px]">إجمالي التخفيض المستحق حالياً</div>
-              <div class="text-sm sm:text-base font-black text-purple-400 light:text-purple-700 mt-1" id="bgTotalRedVal">87,807,429.73 <span class="text-[9px] text-slate-400">ج.م</span></div>
-              <div class="text-[9px] text-purple-400 light:text-purple-700 font-bold mt-0.5" id="bgTotalRedPct">60.60% من الخطاب</div>
+            <div class="bg-purple-950/35 light:bg-purple-50 px-3.5 py-3 rounded-xl border border-purple-500/35 light:border-purple-200 flex sm:flex-col items-center sm:items-start justify-between gap-2">
+              <div>
+                <div class="text-purple-300 light:text-purple-800 text-[11px] font-bold">إجمالي التخفيض المستحق حالياً</div>
+                <div class="text-[10px] text-purple-400 light:text-purple-700 font-bold mt-0.5" id="bgTotalRedPct">60.60% من الخطاب</div>
+              </div>
+              <div class="text-[15px] sm:text-base font-black text-purple-400 light:text-purple-700 font-mono whitespace-nowrap sm:mt-1" id="bgTotalRedVal">87,807,429.73 <span class="text-[10px] font-normal text-slate-400">ج.م</span></div>
             </div>
           </div>
 
-          <div class="space-y-1.5 text-xs pt-1">
-            <div class="flex justify-between items-center p-2 rounded-lg bg-slate-900/50 light:bg-slate-50 border border-slate-800/60 light:border-slate-200">
-              <span class="text-slate-300 light:text-slate-700" id="bgScopeLabel">(أ) تخفيض فرق الحصر الفعلي عن الإسناد (5% × 519.47 م.ج):</span>
-              <span class="font-bold text-slate-100 light:text-slate-900" id="bgScopeVal">25,973,323.41 ج.م (17.92%)</span>
+          <div class="space-y-2 text-xs pt-1">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 p-2.5 rounded-xl bg-slate-900/55 light:bg-slate-50 border border-slate-800/70 light:border-slate-200">
+              <span class="text-slate-300 light:text-slate-700 text-[11px]" id="bgScopeLabel">(أ) تخفيض فرق الحصر الفعلي عن الإسناد (5% × 519.47 م.ج):</span>
+              <span class="font-extrabold font-mono text-slate-100 light:text-slate-900 text-left sm:text-right whitespace-nowrap" id="bgScopeVal">25,973,323.41 ج.م (17.92%)</span>
             </div>
-            <div class="flex justify-between items-center p-2 rounded-lg bg-slate-900/50 light:bg-slate-50 border border-slate-800/60 light:border-slate-200">
-              <span class="text-slate-300 light:text-slate-700" id="bgFinalLabel">(ب) تخفيض بموجب التسليم النهائي للأعمال (5% × 1,236.68 م.ج):</span>
-              <span class="font-bold text-slate-100 light:text-slate-900" id="bgFinalVal">61,834,106.32 ج.م (42.67%)</span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 p-2.5 rounded-xl bg-slate-900/55 light:bg-slate-50 border border-slate-800/70 light:border-slate-200">
+              <span class="text-slate-300 light:text-slate-700 text-[11px]" id="bgFinalLabel">(ب) تخفيض بموجب التسليم النهائي للأعمال (5% × 1,236.68 م.ج):</span>
+              <span class="font-extrabold font-mono text-slate-100 light:text-slate-900 text-left sm:text-right whitespace-nowrap" id="bgFinalVal">61,834,106.32 ج.م (42.67%)</span>
             </div>
-            <div class="flex justify-between items-center p-2 rounded-lg bg-emerald-950/30 light:bg-emerald-50 border border-emerald-500/20 light:border-emerald-300 text-emerald-300 light:text-emerald-900 font-bold">
-              <span>الرصيد المتبقي المفترض لسريان خطاب الضمان:</span>
-              <span class="text-xs sm:text-sm text-emerald-400 light:text-emerald-700" id="bgRemainVal">57,092,570.27 ج.م (39.40%)</span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 p-2.5 rounded-xl bg-emerald-950/30 light:bg-emerald-50 border border-emerald-500/25 light:border-emerald-300 text-emerald-300 light:text-emerald-900 font-bold">
+              <span class="text-[11px]">الرصيد المتبقي المفترض لسريان خطاب الضمان:</span>
+              <span class="text-xs sm:text-sm font-black font-mono text-emerald-400 light:text-emerald-700 text-left sm:text-right whitespace-nowrap" id="bgRemainVal">57,092,570.27 ج.م (39.40%)</span>
             </div>
           </div>
         </div>
@@ -2005,11 +2066,11 @@
       
       <!-- Brand Header -->
       <div class="text-center mb-6">
-        <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-600 flex items-center justify-center mx-auto mb-3 shadow-lg shadow-brand-500/20 border border-white/10">
-          <i class="fa-solid fa-road text-3xl text-white"></i>
+        <div class="w-20 h-20 rounded-2xl bg-white p-2 flex items-center justify-center mx-auto mb-3 shadow-xl shadow-black/30 ring-2 ring-brand-500/30 overflow-hidden">
+          <img src="icon.png?v=2" alt="شركة إيماك للمقاولات" class="w-full h-full object-contain">
         </div>
         <h2 class="text-lg sm:text-xl font-black text-white light:text-slate-900">تسجيل الدخول للنظام</h2>
-        <p class="text-xs text-slate-400 light:text-slate-500 mt-1">مشروع ديروط - أسيوط 65 كم (لوحة المتابعة التنفيذية)</p>
+        <p class="text-xs text-slate-400 light:text-slate-500 mt-1">شركة إيماك للمقاولات • مشروع ديروط - أسيوط 65 كم</p>
       </div>
 
       <!-- Login Form -->
@@ -3523,8 +3584,22 @@
         setTxt('retReleasePctTxt', `${relPct}% من المحتجز`);
         setHtml('retRemainVal', `${formatMoney(wr.remaining)} <span class="text-[9px] text-slate-400">ج.م</span>`);
         setTxt('retRemainPctTxt', `${remPct}% فقط`);
-        setHtml('retSplitContract', `مخصوم ${formatMoney(wr.deducted_contract)} | مستحق رده <b class="text-emerald-400 light:text-emerald-700">${formatMoney(wr.due_release_contract)}</b> | متبقي ${formatMoney(wr.remaining_contract)}`);
-        setHtml('retSplitPv', `مخصوم ${formatMoney(wr.deducted_pv)} | مستحق رده <b class="text-emerald-400 light:text-emerald-700">${formatMoney(wr.due_release_pv)}</b> | متبقي ${formatMoney(wr.remaining_pv)}`);
+        const renderSplitGrid = (ded, rel, rem) => `
+          <div class="flex flex-col items-center">
+            <span class="text-[9.5px] text-slate-400 light:text-slate-500">المخصوم (5%)</span>
+            <span class="font-mono font-bold text-[10.5px] sm:text-xs text-slate-100 light:text-slate-900 mt-0.5">${formatMoney(ded)}</span>
+          </div>
+          <div class="flex flex-col items-center border-x border-slate-800/70 light:border-slate-200 px-1">
+            <span class="text-[9.5px] text-emerald-400/90 light:text-emerald-700">المستحق رده</span>
+            <span class="font-mono font-black text-[10.5px] sm:text-xs text-emerald-400 light:text-emerald-700 mt-0.5">${formatMoney(rel)}</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="text-[9.5px] text-amber-400/90 light:text-amber-700">المتبقي</span>
+            <span class="font-mono font-bold text-[10.5px] sm:text-xs text-amber-300 light:text-amber-700 mt-0.5">${formatMoney(rem)}</span>
+          </div>
+        `;
+        setHtml('retSplitContract', renderSplitGrid(wr.deducted_contract, wr.due_release_contract, wr.remaining_contract));
+        setHtml('retSplitPv', renderSplitGrid(wr.deducted_pv, wr.due_release_pv, wr.remaining_pv));
         setTxt('retBarPctLabel', `${relPct}%`);
         const bRel = document.getElementById('retBarRelease');
         const bRem = document.getElementById('retBarRemain');
