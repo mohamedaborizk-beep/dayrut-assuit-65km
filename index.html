@@ -1182,8 +1182,8 @@
           <div class="text-xs text-slate-400 light:text-slate-500 font-bold mb-1">المسلم تسليماً نهائياً (جزئي 1+2+3)</div>
           <div class="text-xl sm:text-2xl font-black text-white light:text-slate-900" id="hoFinalContract">1,236.68 <span class="text-xs font-normal text-slate-400">م.ج</span></div>
           <div class="mt-2 text-xs text-slate-400 light:text-slate-500 space-y-1">
-            <div class="flex justify-between"><span>من المقايسة:</span><span class="text-emerald-400 light:text-emerald-700 font-bold">52.41%</span></div>
-            <div class="flex justify-between"><span>من أمر الإسناد:</span><span class="text-slate-300 light:text-slate-700 font-bold">42.67%</span></div>
+            <div class="flex justify-between"><span>من المقايسة:</span><span id="hoFinalBoqPct" class="text-emerald-400 light:text-emerald-700 font-bold">51.99%</span></div>
+            <div class="flex justify-between"><span>من أمر الإسناد:</span><span id="hoFinalAwardPct" class="text-slate-300 light:text-slate-700 font-bold">42.67%</span></div>
           </div>
         </div>
 
@@ -1192,8 +1192,8 @@
           <div class="text-xs text-slate-400 light:text-slate-500 font-bold mb-1">المسلم ابتدائياً فقط (جزئي 04)</div>
           <div class="text-xl sm:text-2xl font-black text-brand-400 light:text-brand-600" id="hoInitialContract">531.19 <span class="text-xs font-normal text-slate-400">م.ج</span></div>
           <div class="mt-2 text-xs text-slate-400 light:text-slate-500 space-y-1">
-            <div class="flex justify-between"><span>من المقايسة:</span><span class="text-brand-400 light:text-brand-600 font-bold">22.51%</span></div>
-            <div class="flex justify-between"><span>من أمر الإسناد:</span><span class="text-slate-300 light:text-slate-700 font-bold">18.33%</span></div>
+            <div class="flex justify-between"><span>من المقايسة:</span><span id="hoInitialBoqPct" class="text-brand-400 light:text-brand-600 font-bold">22.33%</span></div>
+            <div class="flex justify-between"><span>من أمر الإسناد:</span><span id="hoInitialAwardPct" class="text-slate-300 light:text-slate-700 font-bold">18.33%</span></div>
           </div>
         </div>
 
@@ -1202,8 +1202,8 @@
           <div class="text-xs text-slate-400 light:text-slate-500 font-bold mb-1">إجمالي المسلم ابتدائياً (1 حتى 04)</div>
           <div class="text-xl sm:text-2xl font-black text-purple-400 light:text-purple-700" id="hoGrandContract">1,767.88 <span class="text-xs font-normal text-slate-400">م.ج</span></div>
           <div class="mt-2 text-xs text-slate-400 light:text-slate-500 space-y-1">
-            <div class="flex justify-between"><span>من المقايسة:</span><span class="text-purple-400 light:text-purple-700 font-bold">74.92%</span></div>
-            <div class="flex justify-between"><span>من المنفذ Approved:</span><span class="text-emerald-400 light:text-emerald-700 font-bold">84.75%</span></div>
+            <div class="flex justify-between"><span>من المقايسة:</span><span id="hoGrandBoqPct" class="text-purple-400 light:text-purple-700 font-bold">74.33%</span></div>
+            <div class="flex justify-between"><span>من المنفذ Approved:</span><span id="hoGrandAppPct" class="text-emerald-400 light:text-emerald-700 font-bold">82.77%</span></div>
           </div>
         </div>
 
@@ -1358,6 +1358,7 @@
                 <th class="p-2.5">حالة التسليم</th>
                 <th class="p-2.5">تواريخ التسليم الابتدائي والنهائي</th>
                 <th class="p-2.5 text-left">قيمة بأسعار التعاقد (ج.م)</th>
+                <th class="p-2.5 text-center whitespace-nowrap">النسبة من المقايسة معاد القياس</th>
                 <th class="p-2.5 text-left">فروق الأسعار (ج.م)</th>
                 <th class="p-2.5 text-left">الإجمالي شامل الفروق (ج.م)</th>
                 <th class="p-2.5">نطاق الأعمال والمواقع المسلمة</th>
@@ -1390,8 +1391,8 @@
             </h3>
             <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">مقارنة القيمة التعاقدية والأوزان النسبية والمنفذ المعتمد والمنصرف بالمستخلصات لكل فئة</p>
           </div>
-          <span class="text-xs font-bold bg-slate-800 light:bg-slate-100 text-slate-200 light:text-slate-800 px-3 py-1 rounded-xl self-start sm:self-auto border border-slate-700 light:border-slate-300">
-            إجمالي المقايسة: 2,359,723,935.81 ج.م (74 بند)
+          <span id="boqHeaderBadge" class="text-xs font-bold bg-slate-800 light:bg-slate-100 text-slate-200 light:text-slate-800 px-3 py-1 rounded-xl self-start sm:self-auto border border-slate-700 light:border-slate-300">
+            إجمالي المقايسة: 2,378,533,531.81 ج.م (74 بند)
           </span>
         </div>
 
@@ -3564,10 +3565,27 @@
 
       // Handover Financial Cards
       const hof = d.handover_financials;
+      const boqRemeasuredVal = Number(d.financial_status?.boq_value) || 0;
+      const awardTotalVal = Number(d.financial_status?.award_value) || 0;
+      const appContractTotalVal = Number(d.financial_status?.app_contract) || 0;
+      const setHoTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
       document.getElementById('hoFinalContract').innerHTML = `${(hof.final_contract / 1e6).toFixed(2)} <span class="text-xs font-normal text-slate-400">م.ج</span>`;
       document.getElementById('hoInitialContract').innerHTML = `${(hof.initial_contract / 1e6).toFixed(2)} <span class="text-xs font-normal text-slate-400">م.ج</span>`;
       document.getElementById('hoGrandContract').innerHTML = `${(hof.grand_contract / 1e6).toFixed(2)} <span class="text-xs font-normal text-slate-400">م.ج</span>`;
       document.getElementById('hoGrandPv').innerHTML = `${(hof.grand_pv / 1e6).toFixed(2)} <span class="text-xs font-normal text-slate-400">م.ج</span>`;
+      if (boqRemeasuredVal > 0) {
+        setHoTxt('hoFinalBoqPct', `${(hof.final_contract / boqRemeasuredVal * 100).toFixed(2)}%`);
+        setHoTxt('hoInitialBoqPct', `${(hof.initial_contract / boqRemeasuredVal * 100).toFixed(2)}%`);
+        setHoTxt('hoGrandBoqPct', `${(hof.grand_contract / boqRemeasuredVal * 100).toFixed(2)}%`);
+        setHoTxt('boqHeaderBadge', `إجمالي المقايسة: ${formatMoney(boqRemeasuredVal)} ج.م (${(d.boq_items || []).length} بند)`);
+      }
+      if (awardTotalVal > 0) {
+        setHoTxt('hoFinalAwardPct', `${(hof.final_contract / awardTotalVal * 100).toFixed(2)}%`);
+        setHoTxt('hoInitialAwardPct', `${(hof.initial_contract / awardTotalVal * 100).toFixed(2)}%`);
+      }
+      if (appContractTotalVal > 0) {
+        setHoTxt('hoGrandAppPct', `${(hof.grand_contract / appContractTotalVal * 100).toFixed(2)}%`);
+      }
 
       // Dynamic Retentions Cards (5% Works Retention on Contract + PV, and 5% Bank Guarantee)
       if (d.retentions && d.retentions.works_retention) {
@@ -3634,22 +3652,30 @@
       let totHoPv = 0;
       let totHoTotal = 0;
       d.handovers_list.forEach(item => {
-        totHoContract += (Number(item.contract_val) || 0);
-        totHoPv += (Number(item.pv_val) || 0);
-        totHoTotal += (Number(item.total_val) || 0);
+        const cVal = Number(item.contract_val) || 0;
+        const pVal = Number(item.pv_val) || 0;
+        const tVal = Number(item.total_val) || 0;
+        const boqPct = boqRemeasuredVal > 0 ? (cVal / boqRemeasuredVal * 100).toFixed(2) : '0.00';
+        totHoContract += cVal;
+        totHoPv += pVal;
+        totHoTotal += tVal;
         hoBody.innerHTML += `
           <tr class="hover:bg-slate-900/40 light:hover:bg-slate-50 transition">
             <td class="p-2.5 font-bold text-white light:text-slate-900">${item.title}</td>
             <td class="p-2.5"><span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-800 light:bg-slate-200 text-slate-300 light:text-slate-800">${item.status}</span></td>
             <td class="p-2.5 text-slate-300 light:text-slate-700 font-mono text-[11px]">${item.dates}</td>
-            <td class="p-2.5 font-mono font-bold text-left text-white light:text-slate-900">${formatMoney(item.contract_val)}</td>
-            <td class="p-2.5 font-mono text-left text-amber-300 light:text-amber-700">${formatMoney(item.pv_val)}</td>
-            <td class="p-2.5 font-mono font-bold text-left text-emerald-400 light:text-emerald-700">${formatMoney(item.total_val)}</td>
+            <td class="p-2.5 font-mono font-bold text-left text-white light:text-slate-900">${formatMoney(cVal)}</td>
+            <td class="p-2.5 text-center whitespace-nowrap">
+              <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold font-mono bg-purple-500/15 text-purple-300 light:bg-purple-50 light:text-purple-700 border border-purple-500/30 light:border-purple-200">${boqPct}%</span>
+            </td>
+            <td class="p-2.5 font-mono text-left text-amber-300 light:text-amber-700">${formatMoney(pVal)}</td>
+            <td class="p-2.5 font-mono font-bold text-left text-emerald-400 light:text-emerald-700">${formatMoney(tVal)}</td>
             <td class="p-2.5 text-slate-400 light:text-slate-500 text-[11px] leading-relaxed">${item.notes}</td>
           </tr>
         `;
       });
       if (hoFoot) {
+        const totBoqPct = boqRemeasuredVal > 0 ? (totHoContract / boqRemeasuredVal * 100).toFixed(2) : '0.00';
         hoFoot.innerHTML = `
           <tr class="bg-slate-900/95 dark:bg-slate-900/95 light:bg-slate-200 text-white light:text-slate-900 font-extrabold text-[12px] border-t-2 border-brand-500">
             <td colspan="3" class="p-3 font-black text-amber-400 light:text-amber-800">
@@ -3659,6 +3685,9 @@
               </div>
             </td>
             <td class="p-3 font-mono font-black text-left text-white light:text-slate-900">${formatMoney(totHoContract)}</td>
+            <td class="p-3 text-center whitespace-nowrap">
+              <span class="px-2.5 py-1 rounded-lg text-[12px] font-black font-mono bg-purple-500/25 text-purple-200 light:bg-purple-100 light:text-purple-800 border border-purple-400/40 light:border-purple-300">${totBoqPct}%</span>
+            </td>
             <td class="p-3 font-mono font-black text-left text-amber-300 light:text-amber-700">${formatMoney(totHoPv)}</td>
             <td class="p-3 font-mono font-black text-left text-emerald-400 light:text-emerald-700">${formatMoney(totHoTotal)}</td>
             <td class="p-3 text-[11px] font-bold text-slate-300 light:text-slate-700">إجمالي التسليم النهائي (1..3) + التسليم الابتدائي (04)</td>
