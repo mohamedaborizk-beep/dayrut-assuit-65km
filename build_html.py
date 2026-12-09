@@ -617,6 +617,10 @@ html_code = f'''<!DOCTYPE html>
         <i class="fa-solid fa-envelopes-bulk text-amber-400"></i>
         <span>المراسلات وسلاسل الإسناد (27)</span>
       </button>
+      <button onclick="switchTab('tabPricing', 'حصر الكميات ومراحل تطور فئات الأسعار والتعويضات (74 بنداً)')" class="tab-btn px-4 py-2 rounded-xl text-slate-300 dark:text-slate-300 light:text-slate-600 hover:text-white light:hover:text-slate-900 transition flex items-center gap-2 whitespace-nowrap" data-target="tabPricing">
+        <i class="fa-solid fa-chart-line text-emerald-400"></i>
+        <span>مراحل فئات الأسعار والكميات (74 بنداً)</span>
+      </button>
     </nav>
   </header>
 
@@ -643,6 +647,10 @@ html_code = f'''<!DOCTYPE html>
     <button onclick="switchTab('tabLetters', 'سجل المراسلات والخطابات الرسمية')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabLetters">
       <i class="fa-solid fa-envelopes-bulk text-base text-amber-400"></i>
       <span>المراسلات</span>
+    </button>
+    <button onclick="switchTab('tabPricing', 'مراحل فئات الأسعار والكميات')" class="mobile-nav-btn flex flex-col items-center gap-1 p-1.5 text-slate-400 light:text-slate-600" data-target="tabPricing">
+      <i class="fa-solid fa-chart-line text-base text-emerald-400"></i>
+      <span>مراحل الأسعار</span>
     </button>
   </nav>
 
@@ -1376,25 +1384,49 @@ html_code = f'''<!DOCTYPE html>
           </span>
         </div>
 
+        <!-- Approval Status Summary Badges -->
+        <div class="flex flex-wrap items-center gap-2 pt-1 pb-1">
+          <span class="text-xs text-slate-400 light:text-slate-500 font-bold flex items-center gap-1.5">
+            <i class="fa-solid fa-clipboard-check text-purple-400"></i>
+            موقف الاعتماد الإجمالي:
+          </span>
+          <span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-slate-900/80 light:bg-slate-100 text-slate-200 light:text-slate-800 border border-slate-700/60 light:border-slate-300 flex items-center gap-1.5 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>أسعار التعاقد: <strong class="text-emerald-400 light:text-emerald-600 font-extrabold">15 معتمد</strong> / <strong class="text-amber-400 light:text-amber-600 font-extrabold">1 جاري</strong></span>
+          </span>
+          <span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-slate-900/80 light:bg-slate-100 text-slate-200 light:text-slate-800 border border-slate-700/60 light:border-slate-300 flex items-center gap-1.5 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>فروق الأسعار: <strong class="text-emerald-400 light:text-emerald-600 font-extrabold">14 معتمد</strong> / <strong class="text-amber-400 light:text-amber-600 font-extrabold">2 جاري</strong></span>
+          </span>
+          <span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-slate-900/80 light:bg-slate-100 text-slate-200 light:text-slate-800 border border-slate-700/60 light:border-slate-300 flex items-center gap-1.5 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>التعويضات: <strong class="text-emerald-400 light:text-emerald-600 font-extrabold">7 معتمد</strong> / <strong class="text-amber-400 light:text-amber-600 font-extrabold">9 جاري</strong></span>
+          </span>
+        </div>
+
         <div class="overflow-x-auto table-responsive rounded-xl border border-slate-800 light:border-slate-200">
           <table class="w-full text-right text-xs">
             <thead class="bg-slate-900/90 light:bg-slate-100 text-slate-300 light:text-slate-800 font-bold border-b border-slate-800 light:border-slate-200">
               <tr>
                 <th class="p-2.5">المستخلص</th>
+                <th class="p-2.5 text-center whitespace-nowrap">تاريخ الأعمال</th>
                 <th class="p-2.5 text-left">أعمال العقد المنفذة</th>
                 <th class="p-2.5 text-left">فروق الأسعار للمستخلص</th>
                 <th class="p-2.5 text-left">إجمالي التعويضات</th>
                 <th class="p-2.5 text-left text-teal-400 light:text-teal-700">صافي التعويضات المقارن</th>
-                <th class="p-2.5 text-left text-emerald-400 light:text-emerald-700">إجمالي المنفذ للمستخلص</th>
-                <th class="p-2.5 text-left">العقد المعتمد Billed</th>
-                <th class="p-2.5 text-left">فروق الأسعار Billed</th>
-                <th class="p-2.5 text-left">صافي التعويضات Billed</th>
+                <th class="p-2.5 text-left text-emerald-400 light:text-emerald-700">إجمالي المنفذ شامل فروق الأسعار والتعويضات</th>
+                <th class="p-2.5 text-left text-sky-400 light:text-sky-700">المستخلص المعتمد الصادر</th>
+                <th class="p-2.5 text-left text-amber-300 light:text-amber-700">فروق الأسعار المعتمد الصادر</th>
+                <th class="p-2.5 text-left text-teal-300 light:text-teal-700">صافي التعويضات المعتمد الصادر</th>
                 <th class="p-2.5 text-center">حالة الاعتماد</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-800/60 light:divide-slate-200 font-medium text-slate-200 light:text-slate-700" id="payAppsTableBody">
               <!-- Rendered via JS -->
             </tbody>
+            <tfoot class="bg-slate-950 dark:bg-slate-950 light:bg-slate-200 border-t-2 border-brand-500/80 font-black text-slate-100 light:text-slate-900 text-xs shadow-lg" id="payAppsTableFoot">
+              <!-- Rendered via JS -->
+            </tfoot>
           </table>
         </div>
       </div>
@@ -1450,87 +1482,6 @@ html_code = f'''<!DOCTYPE html>
         </div>
       </div>
 
-      <!-- Top 6 KPI Summary Cards Grid -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-        <!-- Card 1: إجمالي الملفات -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>ملفات الـ PDF الأصلية</span>
-            <i class="fa-solid fa-file-pdf text-rose-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-white light:text-slate-900" id="statTotalLetters">27 <span class="text-xs font-normal text-slate-400">ملفاً</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>مسحوبة ضوئياً</span>
-            <span class="text-rose-400 font-bold">180 صفحة</span>
-          </div>
-        </div>
-
-        <!-- Card 2: الوثائق المفهرسة والمرفقة -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>إجمالي الوثائق والمكاتبات</span>
-            <i class="fa-solid fa-folder-tree text-purple-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-white light:text-slate-900">39 <span class="text-xs font-normal text-slate-400">وثيقة</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>مرفقة داخل الملفات</span>
-            <span class="text-purple-400 font-bold">12 مستنداً</span>
-          </div>
-        </div>
-
-        <!-- Card 3: المطالبات التمويلية -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>الأعباء التمويلية الموثقة</span>
-            <i class="fa-solid fa-money-bill-trend-up text-blue-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-blue-400 light:text-blue-600">1.50 <span class="text-xs font-normal text-slate-400">مليار ج.م</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>خسائر فوائد وتأخير</span>
-            <span class="text-blue-400 font-bold">خطاب 47-26</span>
-          </div>
-        </div>
-
-        <!-- Card 4: المستحقات والتعويضات -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>مستحقات وتعويضات متأخرة</span>
-            <i class="fa-solid fa-hand-holding-dollar text-emerald-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-emerald-400 light:text-emerald-600">&gt; 560 <span class="text-xs font-normal text-slate-400">مليون ج.م</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>تعويضات 1-5 معتمدة</span>
-            <span class="text-emerald-400 font-bold">184.3 م.ج</span>
-          </div>
-        </div>
-
-        <!-- Card 5: الإنجاز الفعلي المثبت -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>الإنجاز الفعلي المثبت تعاقدياً</span>
-            <i class="fa-solid fa-chart-pie text-cyan-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-cyan-400 light:text-cyan-600">89.1% <span class="text-xs font-normal text-slate-400">فعلي</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>من المقايسة 2.34 مليار</span>
-            <span class="text-cyan-400 font-bold">&gt;100% بالتعويض</span>
-          </div>
-        </div>
-
-        <!-- Card 6: المحاور النشطة -->
-        <div class="glass-card stat-card rounded-2xl p-3.5 text-right">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1">
-            <span>المحاور التعاقدية النشطة</span>
-            <i class="fa-solid fa-scale-balanced text-amber-400"></i>
-          </div>
-          <div class="text-xl sm:text-2xl font-black text-amber-400 light:text-amber-600">5 <span class="text-xs font-normal text-slate-400">محاور</span></div>
-          <div class="text-[10px] text-slate-400 mt-1 border-t border-slate-800/60 light:border-slate-200 pt-1 flex justify-between">
-            <span>تغطية تعاقدية</span>
-            <span class="text-amber-400 font-bold">100% شاملة</span>
-          </div>
-        </div>
-      </div>
-
       <!-- Filter & Search Toolbar Card -->
       <div class="glass-card rounded-3xl p-4 sm:p-5 space-y-4">
         
@@ -1538,7 +1489,7 @@ html_code = f'''<!DOCTYPE html>
         <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
           <div class="relative flex-1">
             <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
-            <input type="text" id="letterSearchInput" oninput="handleLetterSearch(this.value)" placeholder="ابحث برقم المرجع (مثال: 47-26)، التاريخ، رقم قيد الوارد، الموضوع، أو أي مبلغ..." class="w-full bg-slate-950/70 dark:bg-slate-950/70 light:bg-slate-50 border border-slate-800/80 dark:border-slate-800/80 light:border-slate-300 rounded-2xl pr-10 pl-10 py-2.5 text-xs text-white light:text-slate-900 focus:outline-none focus:border-brand-500 transition shadow-inner">
+            <input type="text" id="letterSearchInput" oninput="handleLetterSearch(this.value)" placeholder="ابحث بأي كلمة أو جملة (مثال: بيتومين، سولار، تمديد، تعويضات، 500 مليون، رقم المرجع 47-26)..." class="w-full bg-slate-950/70 dark:bg-slate-950/70 light:bg-slate-50 border border-slate-800/80 dark:border-slate-800/80 light:border-slate-300 rounded-2xl pr-10 pl-10 py-2.5 text-xs text-white light:text-slate-900 focus:outline-none focus:border-brand-500 transition shadow-inner">
             <button onclick="clearLetterSearch()" id="clearLetterSearchBtn" class="hidden absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white p-1">
               <i class="fa-solid fa-xmark"></i>
             </button>
@@ -1619,6 +1570,9 @@ html_code = f'''<!DOCTYPE html>
 
       </div>
 
+      <!-- Search Banner Container -->
+      <div id="letterSearchResultsBanner" class="hidden mb-4"></div>
+
       <!-- Container: Cards View -->
       <div id="lettersCardsContainer" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
         <!-- Rendered via JavaScript -->
@@ -1647,6 +1601,320 @@ html_code = f'''<!DOCTYPE html>
             </tbody>
           </table>
         </div>
+      </div>
+
+    </section>
+
+  
+    <!-- ===================================================================== -->
+    <!-- TAB 6: QUANTITIES & PRICING EVOLUTION (PROGRESS & PV)                 -->
+    <!-- ===================================================================== -->
+    <section id="tabPricing" class="tab-content hidden space-y-6">
+      
+      <!-- Tab Header Banner -->
+      <div class="glass-card p-5 sm:p-6 rounded-3xl border border-slate-800 dark:border-slate-800 light:border-slate-200 relative overflow-hidden bg-gradient-to-r from-emerald-950/40 via-navy-900 to-slate-900">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1.5 text-right">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-bold">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>منظومة الحصر المالي ومراحل الأسعار الرسمية المعتمدة</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-black text-white light:text-slate-900">
+              حصر الكميات ومراحل تطور فئات الأسعار والتعويضات (74 بنداً)
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 light:text-slate-600 max-w-3xl">
+              تتبع دقيق لفئات الأسعار التعاقدية ($P_0$)، نسب فروق الأسعار المعتمدة رسميـاً حتى <strong class="text-emerald-400 font-bold">أغسطس 2026</strong>، ونسب التعويضات المعتمدة حتى <strong class="text-amber-400 font-bold">ديسمبر 2025</strong> (مع استثناء بند الأسمنت حتى أغسطس 2026)، وميزان صافي التعويضات.
+            </p>
+          </div>
+
+          <!-- Sub-Tab Switcher Pills -->
+          <div class="flex flex-wrap items-center gap-2 bg-slate-950/60 dark:bg-slate-950/60 light:bg-slate-100 p-1.5 rounded-2xl border border-slate-800/80 light:border-slate-300 self-start lg:self-auto">
+            <button onclick="switchPricingSubTab('subTabEvolution')" id="btnSubTabEvolution" class="pricing-sub-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 bg-emerald-600 text-white shadow-lg shadow-emerald-900/30">
+              <i class="fa-solid fa-chart-area"></i>
+              <span>محلل مراحل الأسعار والرسم البياني</span>
+            </button>
+            <button onclick="switchPricingSubTab('subTabNetComp')" id="btnSubTabNetComp" class="pricing-sub-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 text-slate-400 hover:text-white light:text-slate-700">
+              <i class="fa-solid fa-scale-balanced"></i>
+              <span>ميزان صافي التعويضات (1-16)</span>
+            </button>
+            <button onclick="switchPricingSubTab('subTabNetContract')" id="btnSubTabNetContract" class="pricing-sub-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 text-slate-400 hover:text-white light:text-slate-700">
+              <i class="fa-solid fa-cubes"></i>
+              <span>الحصر الفعلي الصافي للأعمال</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- SUB-TAB 1: PRICING EVOLUTION & INTERACTIVE CHART                    -->
+      <!-- =================================================================== -->
+      <div id="subTabEvolution" class="space-y-6">
+        
+        <!-- Period & Month Controller Bar -->
+        <div class="glass-card p-4 sm:p-5 rounded-2xl border border-slate-800 dark:border-slate-800 light:border-slate-200">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            
+            <!-- Month Selector Dropdown & Quick Presets -->
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="flex items-center gap-2 text-sm font-bold text-slate-200 light:text-slate-800 whitespace-nowrap">
+                <i class="fa-regular fa-calendar-check text-emerald-400"></i>
+                <span>اختر شهر المحاسبة:</span>
+              </div>
+              <select id="pricingMonthSelect" onchange="onPricingMonthChange()" class="bg-slate-900 dark:bg-slate-900 light:bg-white text-white light:text-slate-900 border border-slate-700 dark:border-slate-700 light:border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold focus:outline-none focus:border-emerald-500">
+                <!-- Injected via JavaScript -->
+              </select>
+
+              <!-- Quick Preset Buttons -->
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button type="button" onclick="setPricingMonth('2026-08')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 border border-emerald-500/20 transition">
+                  أحدث معتمد: 08/2026
+                </button>
+                <button type="button" onclick="setPricingMonth('2025-12')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-amber-500/10 text-amber-300 hover:bg-amber-500/20 border border-amber-500/20 transition">
+                  سقف التعويضات: 12/2025
+                </button>
+                <button type="button" onclick="setPricingMonth('2025-06')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-blue-500/10 text-blue-300 hover:bg-blue-500/20 border border-blue-500/20 transition">
+                  ذروة الأعمال: 06/2025
+                </button>
+                <button type="button" onclick="setPricingMonth('2022-07')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-700/50 text-slate-300 hover:bg-slate-700 border border-slate-600 transition">
+                  بداية الأساس: 07/2022
+                </button>
+              </div>
+            </div>
+
+            <!-- Search and Filter Chips -->
+            <div class="flex items-center gap-3 w-full lg:w-auto">
+              <div class="relative flex-1 lg:w-64">
+                <i class="fa-solid fa-magnifying-glass absolute right-3 top-3 text-slate-400 text-xs"></i>
+                <input id="pricingSearchInput" oninput="renderPricingTable()" type="text" placeholder="بحث بكود أو اسم البند..." class="w-full bg-slate-900 dark:bg-slate-900 light:bg-white text-white light:text-slate-900 pl-3 pr-8 py-2 rounded-xl text-xs border border-slate-700 dark:border-slate-700 light:border-slate-300 focus:outline-none focus:border-emerald-500">
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Secondary Filters Row -->
+          <div class="mt-3 pt-3 border-t border-slate-800 dark:border-slate-800 light:border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="text-slate-400 text-[11px] font-bold ml-1">تصفية نوع الفئة:</span>
+              <button onclick="setPricingFilter('all')" id="btnFilterAll" class="pricing-chip px-2.5 py-1 rounded-lg font-bold bg-emerald-500 text-white">الكل (74)</button>
+              <button onclick="setPricingFilter('comp_higher')" id="btnFilterComp" class="pricing-chip px-2.5 py-1 rounded-lg font-bold bg-slate-800 light:bg-slate-200 text-slate-300 light:text-slate-700 hover:text-white">التعويضات أعلى ⚖️</button>
+              <button onclick="setPricingFilter('pv_higher')" id="btnFilterPV" class="pricing-chip px-2.5 py-1 rounded-lg font-bold bg-slate-800 light:bg-slate-200 text-slate-300 light:text-slate-700 hover:text-white">فروق الأسعار أعلى 📈</button>
+            </div>
+            <div id="pricingActiveMonthBanner" class="text-[11px] font-mono text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-lg border border-emerald-500/20">
+              الشهر النشط: <strong id="pricingBannerMonthText">2026-08</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Month Overview KPI Cards -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 dark:border-slate-800 light:border-slate-200 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">متوسط نسبة الزيادة بالشهر</div>
+            <div id="kpiMonthAvgIncrease" class="text-lg sm:text-2xl font-black text-emerald-400 font-mono">+0.0%</div>
+            <div class="text-[10px] text-slate-500 mt-0.5">مقارنة بأسعار التعاقد الأساسية</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 dark:border-slate-800 light:border-slate-200 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">أعلى بند ارتفاعاً بالشهر</div>
+            <div id="kpiMonthTopItem" class="text-sm sm:text-base font-bold text-white light:text-slate-900 truncate">-</div>
+            <div id="kpiMonthTopRate" class="text-[10px] text-amber-400 font-mono mt-0.5 font-bold">+0.0%</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 dark:border-slate-800 light:border-slate-200 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">حالة اعتماد فروق الأسعار</div>
+            <div id="kpiMonthPvStatus" class="text-sm sm:text-base font-bold text-emerald-400 flex items-center gap-1.5">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>معتمدة رسمياً</span>
+            </div>
+            <div class="text-[10px] text-slate-500 mt-0.5">سقف الاعتماد: حتى 08/2026</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 dark:border-slate-800 light:border-slate-200 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">حالة اعتماد التعويضات</div>
+            <div id="kpiMonthCompStatus" class="text-sm sm:text-base font-bold text-amber-400 flex items-center gap-1.5">
+              <i class="fa-solid fa-clock"></i>
+              <span>معتمدة حتى 12/2025</span>
+            </div>
+            <div class="text-[10px] text-slate-500 mt-0.5">الأسمنت مستمر حتى 08/2026</div>
+          </div>
+        </div>
+
+        <!-- Interactive Chart Section -->
+        <div class="glass-card p-5 sm:p-6 rounded-3xl border border-slate-800 dark:border-slate-800 light:border-slate-200">
+          <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <button onclick="resetPricingChartToOverview()" id="btnResetPricingChart" class="hidden px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold transition flex items-center gap-1.5 border border-slate-700">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>العودة للمقارنة العامة للشهر</span>
+              </button>
+              <h3 id="pricingChartTitle" class="font-bold text-base sm:text-lg text-white light:text-slate-900 flex items-center gap-2">
+                <i class="fa-solid fa-chart-bar text-emerald-400"></i>
+                <span>مقارنة فئات أسعار أعلى البنود في الشهر المختار (سعر التعاقد vs الفروق vs التعويضات)</span>
+              </h3>
+            </div>
+            <span class="text-xs text-slate-400 font-mono">(اضغط على أي بند بالجدول لعرض منحنى تطوره الزمني الكامل)</span>
+          </div>
+          
+          <div class="relative w-full h-80 sm:h-96">
+            <canvas id="pricingEvolutionChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Full-Width 74 Items Pricing Table -->
+        <div class="glass-card rounded-3xl border border-slate-800 dark:border-slate-800 light:border-slate-200 overflow-hidden shadow-2xl">
+          <div class="p-4 sm:p-5 border-b border-slate-800 dark:border-slate-800 light:border-slate-200 flex items-center justify-between flex-wrap gap-2 bg-slate-900/60 dark:bg-slate-900/60 light:bg-slate-50">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-sm">
+                74
+              </div>
+              <div>
+                <h3 class="font-bold text-sm sm:text-base text-white light:text-slate-900">جدول فئات أسعار كافة بنود المقايسة في شهر المحاسبة</h3>
+                <div class="text-[11px] text-slate-400">بيان سعر التعاقد، شهر الأساس، فئة الفروق وفئة التعويضات والفئة المطبقة لكل وحدة قياس</div>
+              </div>
+            </div>
+            <div id="pricingTableCountBadge" class="text-xs font-mono px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">
+              معروض: 74 بنداً
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-right text-xs">
+              <thead class="bg-slate-950/80 dark:bg-slate-950/80 light:bg-slate-100 text-slate-400 font-bold border-b border-slate-800 light:border-slate-200">
+                <tr>
+                  <th class="py-3 px-3 text-center">#</th>
+                  <th class="py-3 px-3">كود البند</th>
+                  <th class="py-3 px-3 min-w-[240px]">توصيف البند التعاقدي</th>
+                  <th class="py-3 px-3 text-center">الوحدة</th>
+                  <th class="py-3 px-3 text-center font-mono">سعر التعاقد (P₀)</th>
+                  <th class="py-3 px-3 text-center">شهر الأساس</th>
+                  <th class="py-3 px-3 text-center font-mono">فروق الأسعار بالشهر</th>
+                  <th class="py-3 px-3 text-center font-mono">التعويضات بالشهر</th>
+                  <th class="py-3 px-3 text-center font-mono">الفئة المطبقة / الأعلى</th>
+                  <th class="py-3 px-3 text-center font-mono">صافي الزيادة (Delta)</th>
+                  <th class="py-3 px-3 text-center">المسار الزمني</th>
+                </tr>
+              </thead>
+              <tbody id="pricingTableBody" class="divide-y divide-slate-800/60 light:divide-slate-200 text-slate-200 light:text-slate-800 font-medium">
+                <!-- Rendered via JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- SUB-TAB 2: NET COMPENSATIONS BALANCE (PAY APPS 01-16)               -->
+      <!-- =================================================================== -->
+      <div id="subTabNetComp" class="hidden space-y-6">
+        
+        <!-- Summary Cards for Net Comp -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4">
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">الأعمال بالتعاقد المعتمدة</div>
+            <div class="text-base sm:text-xl font-black text-white font-mono">2,086.05 م.ج</div>
+            <div class="text-[10px] text-slate-500 mt-0.5">مستخلصات 01 - 16</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">فروق الأسعار المعتمدة</div>
+            <div class="text-base sm:text-xl font-black text-blue-400 font-mono">641.02 م.ج</div>
+            <div class="text-[10px] text-slate-500 mt-0.5">معتمدة حتى 08/2026</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-slate-800 text-right">
+            <div class="text-[11px] text-slate-400 font-bold mb-1">إجمالي التعويضات الصادرة</div>
+            <div class="text-base sm:text-xl font-black text-amber-400 font-mono">696.17 م.ج</div>
+            <div class="text-[10px] text-slate-500 mt-0.5">لجان التعويضات</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-emerald-500/30 bg-emerald-950/20 text-right">
+            <div class="text-[11px] text-emerald-400 font-bold mb-1">صافي التعويضات المستحقة</div>
+            <div class="text-base sm:text-xl font-black text-emerald-300 font-mono">242.06 م.ج</div>
+            <div class="text-[10px] text-emerald-500 mt-0.5">ما زاد عن فروق الأسعار</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl border border-purple-500/30 bg-purple-950/20 text-right col-span-2 sm:col-span-1">
+            <div class="text-[11px] text-purple-300 font-bold mb-1">إجمالي المستخلصات المعتمدة</div>
+            <div class="text-base sm:text-xl font-black text-purple-200 font-mono">2,969.13 م.ج</div>
+            <div class="text-[10px] text-purple-400 mt-0.5">عقد + فروق + صافي تعويضات</div>
+          </div>
+        </div>
+
+        <!-- Rule Alert Banner -->
+        <div class="p-4 rounded-2xl bg-slate-900 border border-slate-800 text-right flex items-start gap-3">
+          <div class="p-2 rounded-xl bg-amber-500/20 text-amber-400 shrink-0 mt-0.5">
+            <i class="fa-solid fa-scale-balanced text-lg"></i>
+          </div>
+          <div class="text-xs text-slate-300 space-y-1">
+            <div class="font-bold text-white text-sm">المعادلة التعاقدية لاحتساب صافي التعويضات:</div>
+            <p>
+              يتم الصرف بموجب قاعدة: <strong class="text-emerald-400 font-mono font-bold">صافي التعويضات = ما زاد من إجمالي التعويضات عن إجمالي فروق الأسعار لكل مستخلص على حدة</strong>.
+              إذا كانت التعويضات أعلى (كما في المستخلصات 01 إلى 09) يحصل المقاول على الفارق كـ "صافي تعويضات" بمبلغ إجمالي <strong class="text-emerald-300 font-bold font-mono">242,063,288.91 ج.م</strong>.
+              أما إذا كانت فروق الأسعار أعلى (كما في المستخلصات 10 إلى 16) فيحصل المقاول على فروق الأسعار بالكامل وصافي التعويضات = صفر.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pay Apps Net Comp Table -->
+        <div class="glass-card rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
+          <div class="p-4 sm:p-5 border-b border-slate-800 flex items-center justify-between bg-slate-900/60">
+            <h3 class="font-bold text-sm sm:text-base text-white">جدول تحليل المستخلصات الـ 16 (الأعمال vs الفروق vs التعويضات vs الصافي)</h3>
+            <span class="text-xs font-mono text-emerald-400 font-bold">إجمالي صافي التعويضات: 242,063,288.91 ج.م</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-right text-xs">
+              <thead class="bg-slate-950/80 text-slate-400 font-bold border-b border-slate-800">
+                <tr>
+                  <th class="py-3 px-3">رقم المستخلص</th>
+                  <th class="py-3 px-3 font-mono text-center">الأعمال بالتعاقد (ج.م)</th>
+                  <th class="py-3 px-3 font-mono text-center">فروق الأسعار PV (ج.م)</th>
+                  <th class="py-3 px-3 font-mono text-center">إجمالي التعويضات (ج.م)</th>
+                  <th class="py-3 px-3 text-center">التعويضات أعلى؟</th>
+                  <th class="py-3 px-3 font-mono text-center text-emerald-400">صافي التعويضات المستحقة (ج.م)</th>
+                  <th class="py-3 px-3 font-mono text-center text-purple-300 font-bold">إجمالي المستخلص المعتمد (ج.م)</th>
+                </tr>
+              </thead>
+              <tbody id="netCompTableBody" class="divide-y divide-slate-800/60 text-slate-200">
+                <!-- Rendered via JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- SUB-TAB 3: PURE NET CONTRACT PHYSICAL SCOPE                         -->
+      <!-- =================================================================== -->
+      <div id="subTabNetContract" class="hidden space-y-6">
+        
+        <div class="glass-card p-5 rounded-3xl border border-slate-800 text-right bg-slate-900/40">
+          <h3 class="font-bold text-base sm:text-lg text-white mb-1">الحصر الفعلي الصافي للأعمال المنفذة على الأرض (خالٍ من التكرار)</h3>
+          <p class="text-xs text-slate-400 max-w-3xl">
+            هذا البيان يعكس الحصر الفيزيائي والكمي الفعلي للأعمال بموجب فئات التعاقد الأساسية فقط، دون دمج أو تكرار لقيود فروق الأسعار أو التعويضات.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
+          <div class="p-4 sm:p-5 border-b border-slate-800 flex items-center justify-between bg-slate-900/60">
+            <h3 class="font-bold text-sm sm:text-base text-white">الكميات والقيم الصافية المنفذة لكل بند (معتمدة Approved vs منصرفة Billed)</h3>
+            <span class="text-xs font-mono text-emerald-400 font-bold">إجمالي المعتمد التعاقدي: 2,086,050,607.03 ج.م</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-right text-xs">
+              <thead class="bg-slate-950/80 text-slate-400 font-bold border-b border-slate-800">
+                <tr>
+                  <th class="py-3 px-3">كود البند</th>
+                  <th class="py-3 px-3 min-w-[200px]">توصيف البند</th>
+                  <th class="py-3 px-3 text-center">الوحدة</th>
+                  <th class="py-3 px-3 font-mono text-center">سعر التعاقد</th>
+                  <th class="py-3 px-3 font-mono text-center text-emerald-400">الكمية المعتمدة الصافية</th>
+                  <th class="py-3 px-3 font-mono text-center text-emerald-400">القيمة المعتمدة (ج.م)</th>
+                  <th class="py-3 px-3 font-mono text-center text-blue-400">الكمية المنصرفة (Billed)</th>
+                  <th class="py-3 px-3 font-mono text-center text-blue-400">القيمة المنصرفة (ج.م)</th>
+                  <th class="py-3 px-3 text-center font-mono">المستخلصات</th>
+                </tr>
+              </thead>
+              <tbody id="netContractTableBody" class="divide-y divide-slate-800/60 text-slate-200">
+                <!-- Rendered via JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
       </div>
 
     </section>
@@ -1839,7 +2107,54 @@ html_code = f'''<!DOCTYPE html>
   <!-- ========================================================================= -->
   <!-- MODAL 1: LETTER DETAILS MODAL                                             -->
   <!-- ========================================================================= -->
-  <div id="letterDetailsModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <!-- ========================================================================= -->
+  <!-- IN-APP PDF VIEWER MODAL                                                   -->
+  <!-- ========================================================================= -->
+  <div id="pdfViewerModal" class="fixed inset-0 z-[100] bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-2 sm:p-4">
+    <div class="bg-navy-900 dark:bg-navy-900 light:bg-white border border-slate-700/80 dark:border-slate-700/80 light:border-slate-300 rounded-2xl w-full max-w-6xl h-[94vh] flex flex-col shadow-2xl overflow-hidden text-right">
+      <!-- Modal Header -->
+      <div class="p-3 sm:p-4 border-b border-slate-800 dark:border-slate-800 light:border-slate-200 flex items-center justify-between bg-slate-900/80 dark:bg-slate-900/80 light:bg-slate-50">
+        <div class="flex items-center gap-2">
+          <button onclick="closePdfViewerModal()" class="p-2 text-slate-400 hover:text-white dark:hover:text-white light:hover:text-slate-900 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-800 light:hover:bg-slate-200 transition" title="إغلاق">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+          <button id="pdfModalBackBtn" onclick="returnFromPdfModal()" class="hidden px-3 py-1.5 rounded-lg bg-brand-500/20 text-brand-300 hover:bg-brand-500/30 text-xs font-bold border border-brand-500/30 flex items-center gap-1.5 transition shadow-sm" title="العودة للنافذة السابقة">
+            <i class="fa-solid fa-arrow-right"></i>
+            <span id="pdfModalBackBtnText">العودة لبيانات الخطاب</span>
+          </button>
+          <a id="pdfModalExternalLink" href="#" target="_blank" class="px-3 py-1.5 rounded-lg bg-brand-500/20 text-brand-300 hover:bg-brand-500/30 text-xs font-bold border border-brand-500/30 flex items-center gap-1.5 transition" title="فتح كنافذة كاملة">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span class="hidden sm:inline">نافذة كاملة</span>
+          </a>
+          <a id="pdfModalDownloadLink" href="#" download class="px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30 text-xs font-bold border border-emerald-500/30 flex items-center gap-1.5 transition" title="تحميل الملف">
+            <i class="fa-solid fa-download"></i>
+            <span class="hidden sm:inline">تحميل</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-3 text-right overflow-hidden">
+          <div class="overflow-hidden">
+            <div id="pdfModalTitle" class="font-bold text-sm sm:text-base text-white dark:text-white light:text-slate-900 truncate">عرض وثيقة PDF</div>
+            <div id="pdfModalSubtitle" class="text-[11px] text-slate-400 font-mono truncate"></div>
+          </div>
+          <div class="w-9 h-9 shrink-0 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center text-lg">
+            <i class="fa-solid fa-file-pdf"></i>
+          </div>
+        </div>
+      </div>
+      <!-- Modal Body (Iframe) -->
+      <div class="flex-1 bg-slate-950 dark:bg-slate-950 light:bg-slate-100 relative flex flex-col">
+        <div id="pdfModalNotice" class="hidden p-2 bg-amber-500/10 border-b border-amber-500/20 text-center text-xs text-amber-300">
+          <span>إذا لم يظهر ملف الـ PDF تلقائياً داخل الإطار، يمكنك</span>
+          <a id="pdfModalDirectFallback" href="#" target="_blank" class="underline font-bold mr-1 text-white hover:text-brand-300">الضغط هنا لفتحه كنافذة كاملة</a>
+          <span>أو</span>
+          <a id="pdfModalDownloadFallback" href="#" download class="underline font-bold mr-1 text-white hover:text-emerald-300">تحميله مباشرة لجهازك</a>.
+        </div>
+        <iframe id="pdfModalIframe" class="w-full flex-1 border-0" src="" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+<div id="letterDetailsModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-5 overflow-y-auto">
     <div class="bg-navy-900 dark:bg-navy-900 light:bg-white border border-slate-800 dark:border-slate-800 light:border-slate-200 rounded-3xl max-w-3xl w-full p-5 sm:p-6 shadow-2xl relative text-right my-auto">
       
       <!-- Modal Header -->
@@ -2408,6 +2723,538 @@ html_code = f'''<!DOCTYPE html>
     // =========================================================================
     // TAB SWITCHING CONTROLLER
     // =========================================================================
+    
+    // =========================================================================
+    // TAB 6: QUANTITIES & PRICING EVOLUTION JAVASCRIPT ENGINE
+    // =========================================================================
+    let pricingChartInstance = null;
+    let selectedPricingMonth = '2026-08';
+    let currentPricingFilter = 'all';
+    let selectedTrajectoryItemCode = null;
+
+    function getPricingDataset() {{
+      return (projectData && projectData.pricing_evolution) || null;
+    }}
+
+    function switchPricingSubTab(subTabId) {{
+      ['subTabEvolution', 'subTabNetComp', 'subTabNetContract'].forEach(id => {{
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      }});
+      
+      const target = document.getElementById(subTabId);
+      if (target) target.classList.remove('hidden');
+
+      // Update button styling
+      const btns = [
+        {{ id: 'btnSubTabEvolution', active: subTabId === 'subTabEvolution' }},
+        {{ id: 'btnSubTabNetComp', active: subTabId === 'subTabNetComp' }},
+        {{ id: 'btnSubTabNetContract', active: subTabId === 'subTabNetContract' }}
+      ];
+      btns.forEach(b => {{
+        const btnEl = document.getElementById(b.id);
+        if (btnEl) {{
+          if (b.active) {{
+            btnEl.className = 'pricing-sub-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 bg-emerald-600 text-white shadow-lg shadow-emerald-900/30';
+          }} else {{
+            btnEl.className = 'pricing-sub-btn px-3 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 text-slate-400 hover:text-white light:text-slate-700';
+          }}
+        }}
+      }});
+
+      if (subTabId === 'subTabEvolution') {{
+        renderPricingChart();
+      }} else if (subTabId === 'subTabNetComp') {{
+        renderNetCompTable();
+      }} else if (subTabId === 'subTabNetContract') {{
+        renderNetContractScopeTable();
+      }}
+    }}
+
+    function initPricingTab() {{
+      const ds = getPricingDataset();
+      if (!ds) return;
+
+      // Populate month select dropdown
+      const select = document.getElementById('pricingMonthSelect');
+      if (select && ds.metadata && ds.metadata.months_list) {{
+        const approvedCeiling = ds.metadata.pv_approval_ceiling || '2026-08';
+        const compCeiling = ds.metadata.comp_approval_ceiling || '2025-12';
+        
+        select.innerHTML = ds.metadata.months_list.slice().reverse().map(m => {{
+          let note = '';
+          if (m > compCeiling) note = ' (فروق معتمدة + أسمنت)';
+          else note = ' (معتمد فروق وتعويضات)';
+          return `<option value="${{m}}" ${{m === selectedPricingMonth ? 'selected' : ''}}>${{m}}${{note}}</option>`;
+        }}).join('');
+      }}
+
+      renderPricingTab();
+    }}
+
+    function renderPricingTab() {{
+      renderPricingOverviewKPIs();
+      renderPricingTable();
+      renderPricingChart();
+    }}
+
+    function onPricingMonthChange() {{
+      const select = document.getElementById('pricingMonthSelect');
+      if (select) {{
+        selectedPricingMonth = select.value;
+      }}
+      selectedTrajectoryItemCode = null;
+      renderPricingTab();
+    }}
+
+    function setPricingMonth(monthStr) {{
+      selectedPricingMonth = monthStr;
+      const select = document.getElementById('pricingMonthSelect');
+      if (select) select.value = monthStr;
+      selectedTrajectoryItemCode = null;
+      renderPricingTab();
+    }}
+
+    function setPricingFilter(filterType) {{
+      currentPricingFilter = filterType;
+      
+      // Update chip styling
+      const chips = ['all', 'comp_higher', 'pv_higher'];
+      chips.forEach(c => {{
+        const btnId = c === 'all' ? 'btnFilterAll' : (c === 'comp_higher' ? 'btnFilterComp' : 'btnFilterPV');
+        const btn = document.getElementById(btnId);
+        if (btn) {{
+          if (c === filterType) {{
+            btn.className = 'pricing-chip px-2.5 py-1 rounded-lg font-bold bg-emerald-500 text-white';
+          }} else {{
+            btn.className = 'pricing-chip px-2.5 py-1 rounded-lg font-bold bg-slate-800 light:bg-slate-200 text-slate-300 light:text-slate-700 hover:text-white';
+          }}
+        }}
+      }});
+
+      renderPricingTable();
+    }}
+
+    function renderPricingOverviewKPIs() {{
+      const ds = getPricingDataset();
+      if (!ds) return;
+
+      const bannerText = document.getElementById('pricingBannerMonthText');
+      if (bannerText) bannerText.textContent = selectedPricingMonth;
+
+      const items = ds.items || [];
+      let totalIncreasePct = 0;
+      let count = 0;
+      let topItem = null;
+      let maxDeltaPct = -999;
+
+      items.forEach(it => {{
+        const mData = it.months && it.months[selectedPricingMonth];
+        if (mData && it.base_rate > 0) {{
+          const deltaPct = ((mData.highest_rate - it.base_rate) / it.base_rate) * 100;
+          totalIncreasePct += deltaPct;
+          count++;
+          if (deltaPct > maxDeltaPct) {{
+            maxDeltaPct = deltaPct;
+            topItem = it;
+          }}
+        }}
+      }});
+
+      const avgPct = count > 0 ? (totalIncreasePct / count) : 0;
+      const kpiAvg = document.getElementById('kpiMonthAvgIncrease');
+      if (kpiAvg) kpiAvg.textContent = `+${{avgPct.toFixed(1)}}%`;
+
+      const kpiTop = document.getElementById('kpiMonthTopItem');
+      const kpiTopRate = document.getElementById('kpiMonthTopRate');
+      if (topItem && kpiTop && kpiTopRate) {{
+        kpiTop.textContent = `[${{topItem.code}}] ${{topItem.desc}}`;
+        kpiTopRate.textContent = `+${{maxDeltaPct.toFixed(1)}}% (${{topItem.months[selectedPricingMonth].highest_rate.toLocaleString('en-US')}} ج.م)`;
+      }}
+
+      // Status badges
+      const compStatus = document.getElementById('kpiMonthCompStatus');
+      if (compStatus) {{
+        if (selectedPricingMonth <= '2025-12') {{
+          compStatus.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-400"></i><span class="text-emerald-400">معتمدة رسمياً</span>';
+        }} else {{
+          compStatus.innerHTML = '<i class="fa-solid fa-triangle-exclamation text-amber-400"></i><span class="text-amber-400">قيد الدراسة (الأسمنت معتمد)</span>';
+        }}
+      }}
+    }}
+
+    function renderPricingTable() {{
+      const ds = getPricingDataset();
+      const tbody = document.getElementById('pricingTableBody');
+      if (!ds || !tbody) return;
+
+      const searchVal = (document.getElementById('pricingSearchInput').value || '').trim().toLowerCase();
+      let items = ds.items || [];
+
+      // Filter by search
+      if (searchVal) {{
+        items = items.filter(it => 
+          (it.code && it.code.toLowerCase().includes(searchVal)) ||
+          (it.desc && it.desc.toLowerCase().includes(searchVal)) ||
+          (it.comp_category && it.comp_category.toLowerCase().includes(searchVal))
+        );
+      }}
+
+      // Filter by type
+      if (currentPricingFilter === 'comp_higher') {{
+        items = items.filter(it => {{
+          const m = it.months && it.months[selectedPricingMonth];
+          return m && m.highest_type === 'comp' && m.comp_approved;
+        }});
+      }} else if (currentPricingFilter === 'pv_higher') {{
+        items = items.filter(it => {{
+          const m = it.months && it.months[selectedPricingMonth];
+          return m && m.highest_type === 'pv';
+        }});
+      }}
+
+      const countBadge = document.getElementById('pricingTableCountBadge');
+      if (countBadge) countBadge.textContent = `معروض: ${{items.length}} بنداً`;
+
+      tbody.innerHTML = items.map((it, idx) => {{
+        const m = it.months && it.months[selectedPricingMonth];
+        const baseRate = it.base_rate || 0;
+        const pvRate = m ? m.pv_rate : baseRate;
+        const pvPct = m ? (m.pv_coeff * 100).toFixed(1) : '0.0';
+        const compRate = (m && m.comp_rate !== null) ? m.comp_rate : null;
+        const compPct = (m && m.comp_coeff !== null) ? (m.comp_coeff * 100).toFixed(1) : null;
+        const highestRate = m ? m.highest_rate : baseRate;
+        const delta = m ? m.delta : 0;
+        const isCompHighest = m && m.highest_type === 'comp';
+
+        return `
+          <tr onclick="showItemTrajectory('${{it.code}}')" class="cursor-pointer hover:bg-slate-800/60 light:hover:bg-slate-100 transition group ${{selectedTrajectoryItemCode === it.code ? 'bg-emerald-950/60 border-r-4 border-emerald-500' : ''}}">
+            <td class="py-3 px-3 text-center font-mono font-bold text-slate-400 text-xs">${{idx + 1}}</td>
+            <td class="py-3 px-3 whitespace-nowrap">
+              <span class="font-mono font-bold px-2 py-0.5 rounded bg-slate-800 light:bg-slate-200 text-brand-300 light:text-brand-700 text-xs border border-slate-700 light:border-slate-300">
+                ${{it.code}}
+              </span>
+              ${{it.is_cement ? '<span class="mr-1 text-[9px] bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded font-bold">مستثنى</span>' : ''}}
+            </td>
+            <td class="py-3 px-3">
+              <div class="font-bold text-white light:text-slate-900 text-xs group-hover:text-emerald-400 transition leading-snug">${{it.desc}}</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">${{it.comp_category}}</div>
+            </td>
+            <td class="py-3 px-3 text-center font-bold text-slate-300 text-xs whitespace-nowrap">${{it.unit}}</td>
+            <td class="py-3 px-3 text-center font-mono font-bold text-white light:text-slate-900 text-xs whitespace-nowrap">
+              ${{baseRate.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              <span class="text-[10px] px-2 py-0.5 rounded font-semibold ${{it.base_month.includes('يوليو') ? 'bg-blue-500/10 text-blue-300 border border-blue-500/20' : 'bg-purple-500/10 text-purple-300 border border-purple-500/20'}}">
+                ${{it.base_month || 'أساس يوليو'}}
+              </span>
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              <div class="font-mono font-bold text-xs text-blue-400">${{pvRate.toLocaleString('en-US', {{minimumFractionDigits: 2}})}} ج.م</div>
+              <div class="text-[10px] text-slate-400 font-mono">+${{pvPct}}%</div>
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              ${{compRate !== null ? `
+                <div class="font-mono font-bold text-xs text-amber-400">${{compRate.toLocaleString('en-US', {{minimumFractionDigits: 2}})}} ج.م</div>
+                <div class="text-[10px] text-slate-400 font-mono">+${{compPct}}%</div>
+              ` : `
+                <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded">غير معتمد بعد</span>
+              `}}
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              <div class="font-mono font-bold text-xs text-emerald-300 font-black">${{highestRate.toLocaleString('en-US', {{minimumFractionDigits: 2}})}} ج.م</div>
+              <span class="text-[9.5px] px-1.5 py-0.2 rounded font-bold ${{isCompHighest ? 'bg-amber-500/20 text-amber-300' : 'bg-blue-500/20 text-blue-300'}}">
+                ${{isCompHighest ? 'تعويضات ⚖️' : 'فروق أسعار 📈'}}
+              </span>
+            </td>
+            <td class="py-3 px-3 text-center font-mono font-bold text-xs whitespace-nowrap text-emerald-400">
+              +${{delta.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              <button onclick="event.stopPropagation(); showItemTrajectory('${{it.code}}')" class="px-2.5 py-1 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white text-xs font-bold transition flex items-center gap-1 mx-auto shadow-sm" title="عرض المنحنى الزمني">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>مسار البند</span>
+              </button>
+            </td>
+          </tr>
+        `;
+      }}).join('');
+    }}
+
+    function renderPricingChart() {{
+      const ds = getPricingDataset();
+      const canvas = document.getElementById('pricingEvolutionChart');
+      if (!ds || !canvas) return;
+
+      const ctx = canvas.getContext('2d');
+      if (pricingChartInstance) {{
+        pricingChartInstance.destroy();
+      }}
+
+      // Check if displaying specific item trajectory
+      if (selectedTrajectoryItemCode !== null) {{
+        renderSingleItemTrajectoryChart(ctx, ds, selectedTrajectoryItemCode);
+        return;
+      }}
+
+      // Default: Top items overview in selected month
+      const items = (ds.items || []).filter(it => it.base_rate > 0);
+      // Sort by highest rate in this month
+      items.sort((a, b) => {{
+        const rA = a.months[selectedPricingMonth] ? a.months[selectedPricingMonth].highest_rate : a.base_rate;
+        const rB = b.months[selectedPricingMonth] ? b.months[selectedPricingMonth].highest_rate : b.base_rate;
+        return rB - rA;
+      }});
+
+      const topItems = items.slice(0, 12);
+      const labels = topItems.map(it => it.code || `IT-${{it.item_no}}`);
+      const baseRates = topItems.map(it => it.base_rate);
+      const pvRates = topItems.map(it => it.months[selectedPricingMonth] ? it.months[selectedPricingMonth].pv_rate : it.base_rate);
+      const compRates = topItems.map(it => {{
+        const m = it.months[selectedPricingMonth];
+        return (m && m.comp_rate !== null) ? m.comp_rate : it.base_rate;
+      }});
+
+      const titleEl = document.getElementById('pricingChartTitle');
+      const resetBtn = document.getElementById('btnResetPricingChart');
+      if (titleEl) titleEl.innerHTML = `<i class="fa-solid fa-chart-bar text-emerald-400"></i><span>مقارنة فئات أسعار أعلى البنود في شهر (${{selectedPricingMonth}})</span>`;
+      if (resetBtn) resetBtn.classList.add('hidden');
+
+      pricingChartInstance = new Chart(ctx, {{
+        type: 'bar',
+        data: {{
+          labels: labels,
+          datasets: [
+            {{
+              label: 'سعر التعاقد الأساسي (P₀)',
+              data: baseRates,
+              backgroundColor: '#64748b',
+              borderRadius: 6
+            }},
+            {{
+              label: 'فئة فروق الأسعار (PV)',
+              data: pvRates,
+              backgroundColor: '#38bdf8',
+              borderRadius: 6
+            }},
+            {{
+              label: 'فئة التعويضات (Comp)',
+              data: compRates,
+              backgroundColor: '#fbbf24',
+              borderRadius: 6
+            }}
+          ]
+        }},
+        options: {{
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {{
+            legend: {{
+              position: 'top',
+              labels: {{ color: '#cbd5e1', font: {{ family: 'Cairo', weight: 'bold' }} }}
+            }},
+            tooltip: {{
+              callbacks: {{
+                label: function(context) {{
+                  return context.dataset.label + ': ' + context.parsed.y.toLocaleString('en-US') + ' ج.م';
+                }}
+              }}
+            }}
+          }},
+          scales: {{
+            x: {{
+              ticks: {{ color: '#94a3b8', font: {{ family: 'monospace', weight: 'bold' }} }},
+              grid: {{ color: '#1e293b' }}
+            }},
+            y: {{
+              ticks: {{ color: '#94a3b8', font: {{ family: 'monospace' }} }},
+              grid: {{ color: '#1e293b' }}
+            }}
+          }}
+        }}
+      }});
+    }}
+
+    function showItemTrajectory(identifier) {{
+      if (!identifier) return;
+      const ds = getPricingDataset();
+      if (!ds) return;
+
+      const item = (ds.items || []).find(it => 
+        (it.code && String(it.code).toLowerCase() === String(identifier).toLowerCase()) ||
+        String(it.item_no) === String(identifier) ||
+        it.index === identifier ||
+        String(it.index) === String(identifier)
+      );
+
+      if (!item) {{
+        console.warn('Item trajectory not found for:', identifier);
+        return;
+      }}
+
+      selectedTrajectoryItemCode = item.code;
+      renderPricingTable();
+      renderPricingChart();
+
+      // Scroll to chart smoothly
+      const chartCanvas = document.getElementById('pricingEvolutionChart');
+      if (chartCanvas) {{
+        chartCanvas.scrollIntoView({{ behavior: 'smooth', block: 'center' }});
+      }}
+    }}
+
+    function resetPricingChartToOverview() {{
+      selectedTrajectoryItemCode = null;
+      renderPricingTable();
+      renderPricingChart();
+    }}
+
+    function renderSingleItemTrajectoryChart(ctx, ds, identifier) {{
+      const item = (ds.items || []).find(it => 
+        (it.code && String(it.code).toLowerCase() === String(identifier).toLowerCase()) ||
+        String(it.item_no) === String(identifier) ||
+        it.index === identifier ||
+        String(it.index) === String(identifier)
+      );
+      if (!item) return;
+
+      const titleEl = document.getElementById('pricingChartTitle');
+      const resetBtn = document.getElementById('btnResetPricingChart');
+      if (titleEl) {{
+        titleEl.innerHTML = `<i class="fa-solid fa-chart-line text-emerald-400"></i><span>مسار تطور فئة البند [${{item.code}}]: ${{item.desc.substring(0, 45)}}... (${{item.unit}})</span>`;
+      }}
+      if (resetBtn) resetBtn.classList.remove('hidden');
+
+      const approvedCeiling = ds.metadata.pv_approval_ceiling || '2026-08';
+      const months = (ds.metadata.months_list || []).filter(m => m <= approvedCeiling);
+      
+      const labels = months;
+      const baseLine = months.map(() => item.base_rate);
+      const pvLine = months.map(m => item.months[m] ? item.months[m].pv_rate : item.base_rate);
+      const compLine = months.map(m => {{
+        const mData = item.months[m];
+        return (mData && mData.comp_rate !== null) ? mData.comp_rate : null;
+      }});
+
+      pricingChartInstance = new Chart(ctx, {{
+        type: 'line',
+        data: {{
+          labels: labels,
+          datasets: [
+            {{
+              label: 'سعر التعاقد (ثابت: ' + item.base_rate.toLocaleString('en-US') + ' ج.م)',
+              data: baseLine,
+              borderColor: '#94a3b8',
+              borderWidth: 2,
+              borderDash: [5, 5],
+              pointRadius: 0,
+              fill: false
+            }},
+            {{
+              label: 'فئة فروق الأسعار (PV)',
+              data: pvLine,
+              borderColor: '#38bdf8',
+              backgroundColor: 'rgba(56, 189, 248, 0.1)',
+              borderWidth: 2.5,
+              tension: 0.2,
+              pointRadius: 3,
+              fill: true
+            }},
+            {{
+              label: 'فئة التعويضات (معتمدة حتى 12/2025' + (item.is_cement ? ' - ممتدة' : '') + ')',
+              data: compLine,
+              borderColor: '#fbbf24',
+              backgroundColor: 'rgba(251, 191, 36, 0.1)',
+              borderWidth: 2.5,
+              tension: 0.2,
+              pointRadius: 3,
+              fill: false
+            }}
+          ]
+        }},
+        options: {{
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {{
+            legend: {{
+              position: 'top',
+              labels: {{ color: '#cbd5e1', font: {{ family: 'Cairo', weight: 'bold' }} }}
+            }},
+            tooltip: {{
+              callbacks: {{
+                label: function(context) {{
+                  if (context.parsed.y === null) return 'غير معتمد بعد';
+                  return context.dataset.label.split('(')[0] + ': ' + context.parsed.y.toLocaleString('en-US') + ' ج.م';
+                }}
+              }}
+            }}
+          }},
+          scales: {{
+            x: {{
+              ticks: {{ color: '#94a3b8', font: {{ family: 'monospace', size: 10 }}, maxRotation: 45 }},
+              grid: {{ color: '#1e293b' }}
+            }},
+            y: {{
+              ticks: {{ color: '#94a3b8', font: {{ family: 'monospace' }} }},
+              grid: {{ color: '#1e293b' }}
+            }}
+          }}
+        }}
+      }});
+    }}
+
+    function renderNetCompTable() {{
+      const ds = getPricingDataset();
+      const tbody = document.getElementById('netCompTableBody');
+      if (!ds || !tbody) return;
+
+      const payApps = ds.pay_apps_summary || [];
+      tbody.innerHTML = payApps.map(pa => `
+        <tr class="hover:bg-slate-800/50 transition">
+          <td class="py-3 px-3 font-bold text-white font-mono whitespace-nowrap">${{pa.ref}}</td>
+          <td class="py-3 px-3 text-center font-mono">${{pa.contract_val.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+          <td class="py-3 px-3 text-center font-mono text-blue-400">${{pa.pv_val.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+          <td class="py-3 px-3 text-center font-mono text-amber-400">${{pa.gross_comp.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+          <td class="py-3 px-3 text-center whitespace-nowrap">
+            <span class="text-[10px] px-2 py-0.5 rounded font-bold ${{pa.comp_higher ? 'bg-emerald-500/20 text-emerald-300' : 'bg-slate-800 text-slate-400'}}">
+              ${{pa.comp_higher ? 'نعم (+)' : 'لا (-)'}}
+            </span>
+          </td>
+          <td class="py-3 px-3 text-center font-mono font-bold text-emerald-400">${{pa.net_comp.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+          <td class="py-3 px-3 text-center font-mono font-black text-purple-300">${{pa.total_approved.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+        </tr>
+      `).join('');
+    }}
+
+    function renderNetContractScopeTable() {{
+      const ds = getPricingDataset();
+      const tbody = document.getElementById('netContractTableBody');
+      if (!ds || !tbody) return;
+
+      const execMap = ds.contract_execution_by_code || {{}};
+      const boqItems = projectData.boq_items || [];
+
+      tbody.innerHTML = boqItems.map(b => {{
+        const exec = execMap[b.code] || {{ approved_qty: 0, approved_val: 0, billed_qty: 0, billed_val: 0, pay_apps_count: 0 }};
+        return `
+          <tr class="hover:bg-slate-800/50 transition">
+            <td class="py-3 px-3 font-mono font-bold text-brand-300 whitespace-nowrap">${{b.code}}</td>
+            <td class="py-3 px-3">
+              <div class="font-bold text-white text-xs">${{b.desc}}</div>
+              <div class="text-[10px] text-slate-400">${{b.category}}</div>
+            </td>
+            <td class="py-3 px-3 text-center font-bold text-slate-300">${{b.unit}}</td>
+            <td class="py-3 px-3 text-center font-mono font-bold">${{b.rate.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+            <td class="py-3 px-3 text-center font-mono font-bold text-emerald-400">${{exec.approved_qty.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+            <td class="py-3 px-3 text-center font-mono font-bold text-emerald-400">${{exec.approved_val.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+            <td class="py-3 px-3 text-center font-mono text-blue-400">${{exec.billed_qty.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+            <td class="py-3 px-3 text-center font-mono text-blue-400">${{exec.billed_val.toLocaleString('en-US', {{minimumFractionDigits: 2}})}}</td>
+            <td class="py-3 px-3 text-center font-mono text-xs">${{exec.pay_apps_count}} مستخلصات</td>
+          </tr>
+        `;
+      }}).join('');
+    }}
+
     function switchTab(tabId, tabTitle) {{
       currentTabId = tabId;
       if (tabTitle) currentTabTitle = tabTitle;
@@ -2446,6 +3293,9 @@ html_code = f'''<!DOCTYPE html>
       }}
       if (tabId === 'tabPayApps' && window.trendChartInstance) {{
         window.trendChartInstance.resize();
+      }}
+      if (tabId === 'tabPricing') {{
+        initPricingTab();
       }}
 
       window.scrollTo({{ top: 0, behavior: 'smooth' }});
@@ -2646,12 +3496,57 @@ html_code = f'''<!DOCTYPE html>
 
       // 7. Pay Apps Table
       const paBody = document.getElementById('payAppsTableBody');
+      const paFoot = document.getElementById('payAppsTableFoot');
       paBody.innerHTML = '';
+
+      let totContract = 0;
+      let totPv = 0;
+      let totCompGross = 0;
+      let totCompNet = 0;
+      let totAppTotal = 0;
+      let totBilledContract = 0;
+      let totBilledPv = 0;
+      let totBilledCompNet = 0;
+
       d.pay_apps.forEach(pa => {{
-        const badge = pa.is_locked ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-400 light:text-emerald-700 border border-emerald-500/30">معتمد ومقفل</span>' : '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/15 text-amber-400 light:text-amber-700 border border-amber-500/30">جاري الاعتماد</span>';
+        totContract += (Number(pa.app_contract) || 0);
+        totPv += (Number(pa.app_pv) || 0);
+        totCompGross += (Number(pa.app_comp_gross) || 0);
+        totCompNet += (Number(pa.app_comp_net) || 0);
+        totAppTotal += (Number(pa.app_total) || 0);
+        totBilledContract += (Number(pa.billed_contract) || 0);
+        totBilledPv += (Number(pa.billed_pv) || 0);
+        totBilledCompNet += (Number(pa.billed_comp_net) || 0);
+
+        const appNum = parseInt((pa.name || '').replace(/[^0-9]/g, ''), 10) || 0;
+        const contractApproved = appNum >= 1 && appNum <= 15;
+        const pvApproved = appNum >= 1 && appNum <= 14;
+        const compApproved = appNum >= 1 && appNum <= 7;
+
+        const badgeContract = contractApproved
+          ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">معتمد ✓</span></div>'
+          : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">جاري ⏳</span></div>';
+
+        const badgePv = pvApproved
+          ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">معتمد ✓</span></div>'
+          : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">جاري ⏳</span></div>';
+
+        const badgeComp = compApproved
+          ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">معتمد ✓</span></div>'
+          : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">جاري ⏳</span></div>';
+
+        const badgesMatrix = `
+          <div class="flex flex-col gap-1 min-w-[145px] max-w-[175px] mx-auto text-[9px] leading-tight">
+            ${{badgeContract}}
+            ${{badgePv}}
+            ${{badgeComp}}
+          </div>
+        `;
+
         paBody.innerHTML += `
           <tr class="hover:bg-slate-900/40 light:hover:bg-slate-50 transition">
-            <td class="p-2.5 font-bold text-white light:text-slate-900">${{pa.name}}</td>
+            <td class="p-2.5 font-bold text-white light:text-slate-900 whitespace-nowrap">${{pa.name}}</td>
+            <td class="p-2.5 font-mono text-center text-slate-300 light:text-slate-700 whitespace-nowrap">${{pa.works_date || '-'}}</td>
             <td class="p-2.5 font-mono text-left">${{formatMoney(pa.app_contract)}}</td>
             <td class="p-2.5 font-mono text-left text-amber-300 light:text-amber-700">${{formatMoney(pa.app_pv)}}</td>
             <td class="p-2.5 font-mono text-left">${{formatMoney(pa.app_comp_gross)}}</td>
@@ -2660,10 +3555,35 @@ html_code = f'''<!DOCTYPE html>
             <td class="p-2.5 font-mono text-left text-sky-300 light:text-sky-700">${{formatMoney(pa.billed_contract)}}</td>
             <td class="p-2.5 font-mono text-left text-amber-200 light:text-amber-700">${{formatMoney(pa.billed_pv)}}</td>
             <td class="p-2.5 font-mono text-left text-teal-200 light:text-teal-700">${{formatMoney(pa.billed_comp_net)}}</td>
-            <td class="p-2.5 text-center">${{badge}}</td>
+            <td class="p-2 text-center">${{badgesMatrix}}</td>
           </tr>
         `;
       }});
+
+      if (paFoot) {{
+        paFoot.innerHTML = `
+          <tr class="bg-slate-900/95 dark:bg-slate-900/95 light:bg-slate-200 text-white light:text-slate-900 font-extrabold text-[12px] border-t-2 border-brand-500">
+            <td class="p-3 font-black text-amber-400 light:text-amber-800 flex items-center gap-1.5 whitespace-nowrap">
+              <i class="fa-solid fa-calculator text-brand-400"></i>
+              <span>الإجمالي العام (16 مستخلص)</span>
+            </td>
+            <td class="p-3 text-center font-mono text-[11px] text-slate-400 light:text-slate-600 whitespace-nowrap">حتى 2026/09/30</td>
+            <td class="p-3 font-mono text-left font-black text-white light:text-slate-900">${{formatMoney(totContract)}}</td>
+            <td class="p-3 font-mono text-left font-black text-amber-300 light:text-amber-700">${{formatMoney(totPv)}}</td>
+            <td class="p-3 font-mono text-left font-black text-slate-200 light:text-slate-800">${{formatMoney(totCompGross)}}</td>
+            <td class="p-3 font-mono text-left font-black text-teal-300 light:text-teal-700">${{formatMoney(totCompNet)}}</td>
+            <td class="p-3 font-mono text-left font-black text-emerald-400 light:text-emerald-700">${{formatMoney(totAppTotal)}}</td>
+            <td class="p-3 font-mono text-left font-black text-sky-300 light:text-sky-700">${{formatMoney(totBilledContract)}}</td>
+            <td class="p-3 font-mono text-left font-black text-amber-200 light:text-amber-700">${{formatMoney(totBilledPv)}}</td>
+            <td class="p-3 font-mono text-left font-black text-teal-200 light:text-teal-700">${{formatMoney(totBilledCompNet)}}</td>
+            <td class="p-3 text-center">
+              <span class="px-2 py-1 rounded-lg text-[10px] font-black bg-brand-500/20 text-brand-300 light:text-brand-800 border border-brand-500/30 whitespace-nowrap">
+                16 مستخلص
+              </span>
+            </td>
+          </tr>
+        `;
+      }}
 
       // 8. Render BOQ Items & Setup Filters
       renderBoqItems();
@@ -2852,42 +3772,132 @@ html_code = f'''<!DOCTYPE html>
       return [];
     }}
 
+    function normalizeArabic(text) {{
+      if (!text) return '';
+      return String(text)
+        .toLowerCase()
+        .replace(/[\u064B-\u065F\u0670]/g, '') // tashkeel
+        .replace(/[إأآٱ]/g, 'ا') // alef
+        .replace(/ة/g, 'ه') // ta marbuta
+        .replace(/ى/g, 'ي') // alef maksura
+        .replace(/[^a-zA-Z0-9\u0600-\u06FF\\s\\.-]/g, ' ')
+        .trim();
+    }}
+
+    function stripAlPrefix(word) {{
+      if (word && word.startsWith('ال') && word.length > 3) {{
+        return word.substring(2);
+      }}
+      return word;
+    }}
+
     function renderLetters() {{
       const letters = getLettersDataset();
       const containerCards = document.getElementById('lettersCardsContainer');
       const tableBody = document.getElementById('lettersTableBody');
       const matchCountEl = document.getElementById('matchingLettersCount');
+      const searchBannerEl = document.getElementById('letterSearchResultsBanner');
 
       if (!containerCards || !tableBody) return;
 
-      const q = currentLettersSearch.toLowerCase();
+      const rawQ = (currentLettersSearch || '').trim();
+      const normQ = normalizeArabic(rawQ);
+      const queryTokens = normQ.split(/\\s+/).filter(t => t.length > 0);
+
+      const tokenGroups = queryTokens.map(t => {{
+        const variants = [t];
+        const stripped = stripAlPrefix(t);
+        if (stripped !== t) {{
+          variants.push(stripped);
+        }} else {{
+          variants.push('ال' + t);
+        }}
+        return variants;
+      }});
+
       const filtered = letters.filter(l => {{
         // Category filter
         if (currentLettersCategory !== 'all' && l.category !== currentLettersCategory) {{
           return false;
         }}
         // Year filter
-        if (currentLettersYear !== 'all' && l.year !== currentLettersYear) {{
+        if (currentLettersYear !== 'all' && String(l.year) !== String(currentLettersYear)) {{
           return false;
         }}
-        // Search query
-        if (q) {{
-          const matchRef = (l.ref_code || '').toLowerCase().includes(q);
-          const matchSub = (l.subject || '').toLowerCase().includes(q);
-          const matchSum = (l.summary || '').toLowerCase().includes(q);
-          const matchDate = (l.date || '').toLowerCase().includes(q);
-          const matchRec = l.received_stamp ? ((l.received_stamp.number || '') + ' ' + (l.received_stamp.raw || '')).toLowerCase().includes(q) : false;
-          const matchAddr = (l.addressee || '').toLowerCase().includes(q);
-          const matchSign = (l.signer || '').toLowerCase().includes(q);
-          const matchFigs = (l.key_figures || []).some(f => (f.label + ' ' + f.value).toLowerCase().includes(q));
-          if (!matchRef && !matchSub && !matchSum && !matchDate && !matchRec && !matchAddr && !matchSign && !matchFigs) {{
-            return false;
+        // Deep full-text multi-token search
+        if (tokenGroups.length > 0) {{
+          const parts = [
+            l.id || '',
+            l.ref_code || '',
+            l.subject || '',
+            l.summary || '',
+            l.category_label || '',
+            l.doc_type_label || '',
+            l.date || '',
+            String(l.year || ''),
+            l.addressee || '',
+            l.signer || '',
+            l.file_name || ''
+          ];
+          if (l.received_stamp) {{
+            parts.push(String(l.received_stamp.number || ''));
+            parts.push(String(l.received_stamp.raw || ''));
+          }}
+          if (l.key_figures && Array.isArray(l.key_figures)) {{
+            l.key_figures.forEach(f => {{
+              parts.push((f.label || '') + ' ' + (f.value || ''));
+            }});
+          }}
+          if (l.embedded_documents && Array.isArray(l.embedded_documents)) {{
+            l.embedded_documents.forEach(ed => {{
+              parts.push((ed.ref_code || '') + ' ' + (ed.subject || '') + ' ' + (ed.notes || '') + ' ' + (ed.type || ''));
+            }});
+          }}
+          if (l.predecessor_refs && Array.isArray(l.predecessor_refs)) {{
+            parts.push(l.predecessor_refs.join(' '));
+          }}
+          if (l.successor_refs && Array.isArray(l.successor_refs)) {{
+            parts.push(l.successor_refs.join(' '));
+          }}
+
+          const letterSearchText = normalizeArabic(parts.join(' '));
+
+          // Every token group must match at least one of its variants (AND logic)
+          for (let i = 0; i < tokenGroups.length; i++) {{
+            const variants = tokenGroups[i];
+            const matchedVariant = variants.some(v => letterSearchText.includes(v));
+            if (!matchedVariant) return false;
           }}
         }}
         return true;
       }});
 
       if (matchCountEl) matchCountEl.textContent = filtered.length;
+
+      // Update Search Banner
+      if (searchBannerEl) {{
+        if (rawQ.length > 0) {{
+          searchBannerEl.classList.remove('hidden');
+          searchBannerEl.innerHTML = `
+            <div class="p-3 bg-brand-500/15 border border-brand-500/30 rounded-2xl flex items-center justify-between gap-3 text-xs shadow-sm">
+              <div class="flex items-center gap-2 text-brand-300 font-semibold flex-wrap">
+                <i class="fa-solid fa-magnifying-glass text-brand-400"></i>
+                <span>نتائج البحث الشامل عن: <span class="text-white font-black bg-brand-500/30 px-2 py-0.5 rounded-md">"${{rawQ}}"</span></span>
+                <span class="text-slate-400">|</span>
+                <span>تم العثور على <span class="text-amber-400 font-black px-1.5 py-0.5 bg-amber-400/10 rounded-md">${{filtered.length}}</span> مكاتبة من أصل ${{letters.length}}</span>
+                ${{currentLettersCategory !== 'all' ? `<span class="bg-blue-500/20 text-blue-300 px-2 py-0.5 rounded-md text-[11px]">مفلترة بمحور: ${{letters.find(x => x.category === currentLettersCategory)?.category_label || currentLettersCategory}}</span>` : ''}}
+              </div>
+              <button onclick="clearLetterSearch()" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[11px] font-bold transition flex items-center gap-1 shrink-0">
+                <i class="fa-solid fa-xmark"></i>
+                <span>إلغاء البحث</span>
+              </button>
+            </div>
+          `;
+        }} else {{
+          searchBannerEl.classList.add('hidden');
+          searchBannerEl.innerHTML = '';
+        }}
+      }}
 
       // Category color mapping
       const catColors = {{
@@ -3104,12 +4114,39 @@ html_code = f'''<!DOCTYPE html>
     }}
 
     function handleLetterSearch(val) {{
+      const prevVal = currentLettersSearch || '';
       currentLettersSearch = val || '';
       const clearBtn = document.getElementById('clearLetterSearchBtn');
       if (clearBtn) {{
-        if (currentLettersSearch.length > 0) clearBtn.classList.remove('hidden');
+        if (currentLettersSearch.trim().length > 0) clearBtn.classList.remove('hidden');
         else clearBtn.classList.add('hidden');
       }}
+
+      // When user starts typing a search query, reset category & year filters to 'all'
+      // so the search seamlessly searches across all 27 letters across all contractual axes!
+      if (currentLettersSearch.trim().length > 0 && prevVal.trim().length === 0) {{
+        currentLettersCategory = 'all';
+        currentLettersYear = 'all';
+        document.querySelectorAll('#letterCategoryFilters .letter-cat-btn').forEach(btn => {{
+          if (btn.getAttribute('data-cat') === 'all') {{
+            btn.classList.add('active', 'bg-brand-600', 'text-white');
+            btn.classList.remove('bg-slate-900/80', 'light:bg-slate-100', 'text-slate-300', 'light:text-slate-700');
+          }} else {{
+            btn.classList.remove('active', 'bg-brand-600', 'text-white');
+            btn.classList.add('bg-slate-900/80', 'light:bg-slate-100', 'text-slate-300', 'light:text-slate-700');
+          }}
+        }});
+        document.querySelectorAll('#letterYearFilters .letter-year-btn').forEach(btn => {{
+          if (btn.getAttribute('data-year') === 'all') {{
+            btn.classList.add('active', 'bg-brand-600', 'text-white');
+            btn.classList.remove('bg-slate-900/80', 'light:bg-slate-100', 'text-slate-300', 'light:text-slate-700');
+          }} else {{
+            btn.classList.remove('active', 'bg-brand-600', 'text-white');
+            btn.classList.add('bg-slate-900/80', 'light:bg-slate-100', 'text-slate-300', 'light:text-slate-700');
+          }}
+        }});
+      }}
+
       renderLetters();
     }}
 
@@ -3360,10 +4397,10 @@ html_code = f'''<!DOCTYPE html>
       const tbody = document.getElementById('embeddedDocsTableBody');
       if (tbody) {{
         tbody.innerHTML = reg.map((d, idx) => `
-          <tr class="hover:bg-slate-800/40 light:hover:bg-slate-100 transition">
+          <tr onclick="viewLetterPdf('${{d.host_file}}', '${{d.pages ? d.pages.split('-')[0].trim() : ''}}', '${{d.ref || d.subject}}')" class="cursor-pointer hover:bg-slate-800/60 light:hover:bg-slate-100 transition group">
             <td class="py-2.5 px-3 font-mono font-bold text-slate-400">${{idx + 1}}</td>
             <td class="py-2.5 px-3">
-              <span class="font-bold text-white light:text-slate-900 block text-xs">${{d.ref || d.subject}}</span>
+              <span class="font-bold text-white light:text-slate-900 block text-xs group-hover:text-brand-400 transition">${{d.ref || d.subject}}</span>
               <span class="text-[11px] text-slate-400 block">${{d.subject}}</span>
             </td>
             <td class="py-2.5 px-3 whitespace-nowrap">
@@ -3371,9 +4408,11 @@ html_code = f'''<!DOCTYPE html>
             </td>
             <td class="py-2.5 px-3 font-mono whitespace-nowrap">${{d.date || '-'}}</td>
             <td class="py-2.5 px-3 font-mono text-[11px] text-amber-400">${{d.host_ref}}</td>
-            <td class="py-2.5 px-3 text-center font-bold text-slate-300 font-mono whitespace-nowrap">صـ ${{d.pages}}</td>
+            <td class="py-2.5 px-3 text-center font-bold text-brand-400 group-hover:underline font-mono whitespace-nowrap">
+              صـ ${{d.pages}}
+            </td>
             <td class="py-2.5 px-3 text-center whitespace-nowrap">
-              <button onclick="viewLetterPdf('${{d.host_file}}')" class="p-1.5 bg-rose-600 hover:bg-rose-500 text-white rounded-lg text-xs" title="فتح الملف الحاضن">
+              <button onclick="event.stopPropagation(); viewLetterPdf('${{d.host_file}}', '${{d.pages ? d.pages.split('-')[0].trim() : ''}}', '${{d.ref || d.subject}}')" class="p-1.5 bg-rose-600 hover:bg-rose-500 text-white rounded-lg text-xs shadow-md shadow-rose-900/30" title="فتح الوثيقة الأصلية">
                 <i class="fa-solid fa-file-pdf"></i>
               </button>
             </td>
@@ -3483,10 +4522,118 @@ html_code = f'''<!DOCTYPE html>
       `;
     }}
 
-    function viewLetterPdf(fileName) {{
+    let previousActiveModalBeforePdf = null;
+
+    function viewLetterPdf(fileName, page, title) {{
       if (!fileName) return;
-      const pdfPath = '../المراسلات/' + encodeURIComponent(fileName);
-      window.open(pdfPath, '_blank');
+
+      // Detect if another modal is currently open and hide it so the PDF viewer has 100% full unobstructed focus
+      previousActiveModalBeforePdf = null;
+      const detailsModal = document.getElementById('letterDetailsModal');
+      const embeddedModal = document.getElementById('embeddedDocsModal');
+      const threadModal = document.getElementById('threadExplorerModal');
+
+      if (detailsModal && !detailsModal.classList.contains('hidden')) {{
+        previousActiveModalBeforePdf = 'letterDetailsModal';
+        detailsModal.classList.add('hidden');
+        detailsModal.classList.remove('flex');
+      }} else if (embeddedModal && !embeddedModal.classList.contains('hidden')) {{
+        previousActiveModalBeforePdf = 'embeddedDocsModal';
+        embeddedModal.classList.add('hidden');
+        embeddedModal.classList.remove('flex');
+      }} else if (threadModal && !threadModal.classList.contains('hidden')) {{
+        previousActiveModalBeforePdf = 'threadExplorerModal';
+        threadModal.classList.add('hidden');
+        threadModal.classList.remove('flex');
+      }}
+
+      // Configure Back Button in PDF viewer header
+      const backBtn = document.getElementById('pdfModalBackBtn');
+      const backBtnText = document.getElementById('pdfModalBackBtnText');
+      if (backBtn && backBtnText) {{
+        if (previousActiveModalBeforePdf === 'letterDetailsModal') {{
+          backBtn.classList.remove('hidden');
+          backBtnText.textContent = 'العودة لبيانات الخطاب';
+        }} else if (previousActiveModalBeforePdf === 'embeddedDocsModal') {{
+          backBtn.classList.remove('hidden');
+          backBtnText.textContent = 'العودة لدليل المرفقات';
+        }} else if (previousActiveModalBeforePdf === 'threadExplorerModal') {{
+          backBtn.classList.remove('hidden');
+          backBtnText.textContent = 'العودة لمستكشف السلاسل';
+        }} else {{
+          backBtn.classList.add('hidden');
+        }}
+      }}
+      
+      const cleanFileName = fileName.trim();
+      // Direct relative static path works across http:, https:, and file: protocols without server restart
+      const directUrl = 'المراسلات/' + encodeURIComponent(cleanFileName);
+      
+      let fullUrl = directUrl;
+      if (page) {{
+        // Extract starting page number if format like "4-5" or "4" for standard PDF viewers
+        const pageNum = parseInt(page.toString().split('-')[0].replace(/[^0-9]/g, ''), 10);
+        if (!isNaN(pageNum) && pageNum > 0) {{
+          fullUrl += '#page=' + pageNum;
+        }}
+      }}
+      
+      const modal = document.getElementById('pdfViewerModal');
+      const iframe = document.getElementById('pdfModalIframe');
+      const titleEl = document.getElementById('pdfModalTitle');
+      const subEl = document.getElementById('pdfModalSubtitle');
+      const extLink = document.getElementById('pdfModalExternalLink');
+      const dlLink = document.getElementById('pdfModalDownloadLink');
+      const notice = document.getElementById('pdfModalNotice');
+      const fallbackExt = document.getElementById('pdfModalDirectFallback');
+      const fallbackDl = document.getElementById('pdfModalDownloadFallback');
+      
+      if (modal && iframe) {{
+        if (titleEl) titleEl.textContent = title || cleanFileName;
+        if (subEl) subEl.textContent = (page ? 'الصفحة المستهدفة: ص ' + page + ' | ' : '') + cleanFileName;
+        if (extLink) extLink.href = fullUrl;
+        if (dlLink) {{
+          dlLink.href = directUrl;
+          dlLink.setAttribute('download', cleanFileName);
+        }}
+        if (fallbackExt) fallbackExt.href = fullUrl;
+        if (fallbackDl) {{
+          fallbackDl.href = directUrl;
+          fallbackDl.setAttribute('download', cleanFileName);
+        }}
+        if (notice) notice.classList.remove('hidden');
+        iframe.src = fullUrl;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }} else {{
+        window.open(fullUrl, '_blank');
+      }}
+    }}
+
+    function returnFromPdfModal() {{
+      const targetId = previousActiveModalBeforePdf;
+      closePdfViewerModal();
+      if (targetId) {{
+        const targetModal = document.getElementById(targetId);
+        if (targetModal) {{
+          targetModal.classList.remove('hidden');
+          targetModal.classList.add('flex');
+        }}
+      }}
+    }}
+
+    function closePdfViewerModal() {{
+      const modal = document.getElementById('pdfViewerModal');
+      const iframe = document.getElementById('pdfModalIframe');
+      if (modal) {{
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }}
+      if (iframe) {{
+        iframe.src = '';
+      }}
+      const backBtn = document.getElementById('pdfModalBackBtn');
+      if (backBtn) backBtn.classList.add('hidden');
     }}
 
     // =========================================================================
