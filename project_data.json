@@ -148307,5 +148307,648 @@
         ]
       }
     }
+  },
+  "collections_data": {
+    "title": "بيان تفصيلي متحصلات مشروع ديروط - أسيوط",
+    "as_of": "2026/08/31",
+    "first_date": "2023/03/30",
+    "pdf_file": "بيان_متحصلات_المشروع.pdf",
+    "totals": {
+      "company_direct": 1436371456.15,
+      "suppliers_total": 670950804.0,
+      "grand_total": 2107322260.15,
+      "entries_count": 30,
+      "suppliers_count": 10,
+      "direct_share": 0.68161,
+      "suppliers_share": 0.31839,
+      "by_category": {
+        "contract": {
+          "direct": 1219211835.5,
+          "suppliers": 400500804.0,
+          "total": 1619712639.5,
+          "count": 17
+        },
+        "pv": {
+          "direct": 155585887.65,
+          "suppliers": 270450000.0,
+          "total": 426035887.65,
+          "count": 11
+        },
+        "retention": {
+          "direct": 61573733.0,
+          "suppliers": 0.0,
+          "total": 61573733.0,
+          "count": 2
+        }
+      }
+    },
+    "yearly": [
+      {
+        "year": "2023",
+        "direct": 269234900.3,
+        "suppliers": 30207920.0,
+        "total": 299442820.3,
+        "cumulative": 299442820.3,
+        "count": 2
+      },
+      {
+        "year": "2024",
+        "direct": 827997979.8,
+        "suppliers": 50426884.0,
+        "total": 878424863.8,
+        "cumulative": 1177867684.1,
+        "count": 7
+      },
+      {
+        "year": "2025",
+        "direct": 195909855.2,
+        "suppliers": 390316000.0,
+        "total": 586225855.2,
+        "cumulative": 1764093539.3,
+        "count": 14
+      },
+      {
+        "year": "2026",
+        "direct": 143228720.85,
+        "suppliers": 200000000.0,
+        "total": 343228720.85,
+        "cumulative": 2107322260.15,
+        "count": 7
+      }
+    ],
+    "suppliers_summary": [
+      {
+        "name": "أسمنت المصريين",
+        "amount": 195000000.0,
+        "count": 5,
+        "share": 0.290632
+      },
+      {
+        "name": "التعاون للبترول",
+        "amount": 140000000.0,
+        "count": 6,
+        "share": 0.208659
+      },
+      {
+        "name": "عز الدخيلة",
+        "amount": 112000000.0,
+        "count": 5,
+        "share": 0.166927
+      },
+      {
+        "name": "توتال إنرجيز",
+        "amount": 85000000.0,
+        "count": 6,
+        "share": 0.126686
+      },
+      {
+        "name": "بروتوكول بيتومين (بدون أمر دفع)",
+        "amount": 75000000.0,
+        "count": 7,
+        "share": 0.111782
+      },
+      {
+        "name": "سيمكس ريديمكس",
+        "amount": 38300000.0,
+        "count": 5,
+        "share": 0.057083
+      },
+      {
+        "name": "بروتوكول هيئة الشئون المالية للقوات المسلحة",
+        "amount": 10000000.0,
+        "count": 1,
+        "share": 0.014904
+      },
+      {
+        "name": "المصرية للتعدين واستغلال المحاجر",
+        "amount": 7680304.0,
+        "count": 3,
+        "share": 0.011447
+      },
+      {
+        "name": "مسار مصر",
+        "amount": 5000000.0,
+        "count": 1,
+        "share": 0.007452
+      },
+      {
+        "name": "محاجر البحر الأحمر",
+        "amount": 2970500.0,
+        "count": 1,
+        "share": 0.004427
+      }
+    ],
+    "entries": [
+      {
+        "id": 1,
+        "label": "رقم 1",
+        "category": "contract",
+        "date": "2023-03-30",
+        "year": "2023",
+        "company_amt": 126317245.4,
+        "suppliers": [
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 10000000.0
+          }
+        ],
+        "suppliers_amt": 10000000.0,
+        "total_amt": 136317245.4
+      },
+      {
+        "id": 2,
+        "label": "رقم 2",
+        "category": "contract",
+        "date": "2023-08-23",
+        "year": "2023",
+        "company_amt": 142917654.9,
+        "suppliers": [
+          {
+            "name": "المصرية للتعدين واستغلال المحاجر",
+            "amount": 207920.0
+          },
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 20000000.0
+          }
+        ],
+        "suppliers_amt": 20207920.0,
+        "total_amt": 163125574.9
+      },
+      {
+        "id": 3,
+        "label": "رقم 3 دفعة أولى",
+        "category": "contract",
+        "date": "2024-03-05",
+        "year": "2024",
+        "company_amt": 71999603.0,
+        "suppliers": [
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 20000000.0
+          }
+        ],
+        "suppliers_amt": 20000000.0,
+        "total_amt": 91999603.0
+      },
+      {
+        "id": 4,
+        "label": "رقم 3 دفعة ثانية",
+        "category": "contract",
+        "date": "2024-03-21",
+        "year": "2024",
+        "company_amt": 131343219.0,
+        "suppliers": [
+          {
+            "name": "المصرية للتعدين واستغلال المحاجر",
+            "amount": 5456384.0
+          },
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 15000000.0
+          }
+        ],
+        "suppliers_amt": 20456384.0,
+        "total_amt": 151799603.0
+      },
+      {
+        "id": 5,
+        "label": "رقم 3 الدفعة الثالثة والأخيرة",
+        "category": "contract",
+        "date": "2024-06-06",
+        "year": "2024",
+        "company_amt": 211835513.3,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 211835513.3
+      },
+      {
+        "id": 6,
+        "label": "رقم 4 الدفعة الأولى",
+        "category": "contract",
+        "date": "2024-10-16",
+        "year": "2024",
+        "company_amt": 187002017.65,
+        "suppliers": [
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 2000000.0
+          }
+        ],
+        "suppliers_amt": 2000000.0,
+        "total_amt": 189002017.65
+      },
+      {
+        "id": 7,
+        "label": "رقم 4 الدفعة الثانية والأخيرة",
+        "category": "contract",
+        "date": "2024-12-26",
+        "year": "2024",
+        "company_amt": 91979798.25,
+        "suppliers": [
+          {
+            "name": "محاجر البحر الأحمر",
+            "amount": 2970500.0
+          }
+        ],
+        "suppliers_amt": 2970500.0,
+        "total_amt": 94950298.25
+      },
+      {
+        "id": 8,
+        "label": "رقم 5",
+        "category": "contract",
+        "date": "2024-12-25",
+        "year": "2024",
+        "company_amt": 87623576.65,
+        "suppliers": [
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 5000000.0
+          }
+        ],
+        "suppliers_amt": 5000000.0,
+        "total_amt": 92623576.65
+      },
+      {
+        "id": 9,
+        "label": "رقم 6 الدفعة الأولى",
+        "category": "contract",
+        "date": "2024-12-25",
+        "year": "2024",
+        "company_amt": 46214251.95,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 46214251.95
+      },
+      {
+        "id": 10,
+        "label": "رقم 6 الدفعة الثانية والأخيرة",
+        "category": "contract",
+        "date": "2025-01-20",
+        "year": "2025",
+        "company_amt": 47121707.15,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 47121707.15
+      },
+      {
+        "id": 11,
+        "label": "م1 + م2 + دفعة م3 فروق أسعار",
+        "category": "pv",
+        "date": "2025-01-20",
+        "year": "2025",
+        "company_amt": 34303364.3,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 34303364.3
+      },
+      {
+        "id": 12,
+        "label": "باقي م3 فروق أسعار الدفعة الأخيرة",
+        "category": "pv",
+        "date": "2025-03-11",
+        "year": "2025",
+        "company_amt": 245879.6,
+        "suppliers": [
+          {
+            "name": "أسمنت المصريين",
+            "amount": 7000000.0
+          }
+        ],
+        "suppliers_amt": 7000000.0,
+        "total_amt": 7245879.6
+      },
+      {
+        "id": 13,
+        "label": "م4 + م5 فروق أسعار",
+        "category": "pv",
+        "date": "2025-03-11",
+        "year": "2025",
+        "company_amt": 602273.4,
+        "suppliers": [
+          {
+            "name": "أسمنت المصريين",
+            "amount": 50000000.0
+          },
+          {
+            "name": "عز الدخيلة",
+            "amount": 7000000.0
+          }
+        ],
+        "suppliers_amt": 57000000.0,
+        "total_amt": 57602273.4
+      },
+      {
+        "id": 14,
+        "label": "رقم 7 + 8",
+        "category": "contract",
+        "date": "2025-03-11",
+        "year": "2025",
+        "company_amt": 949486.1,
+        "suppliers": [
+          {
+            "name": "عز الدخيلة",
+            "amount": 20000000.0
+          },
+          {
+            "name": "توتال إنرجيز",
+            "amount": 25000000.0
+          },
+          {
+            "name": "أسمنت المصريين",
+            "amount": 68000000.0
+          },
+          {
+            "name": "بروتوكول بيتومين (بدون أمر دفع)",
+            "amount": 3000000.0
+          }
+        ],
+        "suppliers_amt": 116000000.0,
+        "total_amt": 116949486.1
+      },
+      {
+        "id": 15,
+        "label": "رقم 9",
+        "category": "contract",
+        "date": "2025-06-29",
+        "year": "2025",
+        "company_amt": 9384.85,
+        "suppliers": [
+          {
+            "name": "التعاون للبترول",
+            "amount": 18250000.0
+          }
+        ],
+        "suppliers_amt": 18250000.0,
+        "total_amt": 18259384.85
+      },
+      {
+        "id": 16,
+        "label": "دفعة أولى م6 فروق أسعار",
+        "category": "pv",
+        "date": "2025-06-29",
+        "year": "2025",
+        "company_amt": 45748.0,
+        "suppliers": [
+          {
+            "name": "التعاون للبترول",
+            "amount": 31750000.0
+          }
+        ],
+        "suppliers_amt": 31750000.0,
+        "total_amt": 31795748.0
+      },
+      {
+        "id": 17,
+        "label": "رد ضمان أعمال دفعة 1",
+        "category": "retention",
+        "date": "2025-03-02",
+        "year": "2025",
+        "company_amt": 45019992.0,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 45019992.0
+      },
+      {
+        "id": 18,
+        "label": "رد ضمان أعمال دفعة 2",
+        "category": "retention",
+        "date": "2025-02-26",
+        "year": "2025",
+        "company_amt": 16553741.0,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 16553741.0
+      },
+      {
+        "id": 19,
+        "label": "رقم 10 + 11",
+        "category": "contract",
+        "date": "2025-10-05",
+        "year": "2025",
+        "company_amt": 259828.8,
+        "suppliers": [
+          {
+            "name": "توتال إنرجيز",
+            "amount": 9000000.0
+          },
+          {
+            "name": "عز الدخيلة",
+            "amount": 30000000.0
+          },
+          {
+            "name": "التعاون للبترول",
+            "amount": 35000000.0
+          }
+        ],
+        "suppliers_amt": 74000000.0,
+        "total_amt": 74259828.8
+      },
+      {
+        "id": 20,
+        "label": "دفعة ثانية م6 فروق أسعار",
+        "category": "pv",
+        "date": "2025-10-05",
+        "year": "2025",
+        "company_amt": 209429.1,
+        "suppliers": [
+          {
+            "name": "توتال إنرجيز",
+            "amount": 5000000.0
+          }
+        ],
+        "suppliers_amt": 5000000.0,
+        "total_amt": 5209429.1
+      },
+      {
+        "id": 21,
+        "label": "م7 فروق أسعار",
+        "category": "pv",
+        "date": "2025-10-05",
+        "year": "2025",
+        "company_amt": 40152.3,
+        "suppliers": [
+          {
+            "name": "سيمكس ريديمكس",
+            "amount": 13300000.0
+          },
+          {
+            "name": "توتال إنرجيز",
+            "amount": 16000000.0
+          }
+        ],
+        "suppliers_amt": 29300000.0,
+        "total_amt": 29340152.3
+      },
+      {
+        "id": 22,
+        "label": "م 12",
+        "category": "contract",
+        "date": "2025-12-13",
+        "year": "2025",
+        "company_amt": 16589509.0,
+        "suppliers": [
+          {
+            "name": "عز الدخيلة",
+            "amount": 25000000.0
+          },
+          {
+            "name": "سيمكس ريديمكس",
+            "amount": 10000000.0
+          },
+          {
+            "name": "التعاون للبترول",
+            "amount": 15000000.0
+          },
+          {
+            "name": "المصرية للتعدين واستغلال المحاجر",
+            "amount": 2016000.0
+          }
+        ],
+        "suppliers_amt": 52016000.0,
+        "total_amt": 68605509.0
+      },
+      {
+        "id": 23,
+        "label": "م 8 إلى 10 فروق أسعار",
+        "category": "pv",
+        "date": "2025-12-13",
+        "year": "2025",
+        "company_amt": 33959359.6,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 33959359.6
+      },
+      {
+        "id": 24,
+        "label": "م 13",
+        "category": "contract",
+        "date": "2026-02-26",
+        "year": "2026",
+        "company_amt": 43130.7,
+        "suppliers": [
+          {
+            "name": "توتال إنرجيز",
+            "amount": 20000000.0
+          },
+          {
+            "name": "سيمكس ريديمكس",
+            "amount": 9600000.0
+          },
+          {
+            "name": "التعاون للبترول",
+            "amount": 30000000.0
+          }
+        ],
+        "suppliers_amt": 59600000.0,
+        "total_amt": 59643130.7
+      },
+      {
+        "id": 25,
+        "label": "دفعة 1 من م11 و 12 فروق أسعار",
+        "category": "pv",
+        "date": "2026-02-26",
+        "year": "2026",
+        "company_amt": 294461.0,
+        "suppliers": [
+          {
+            "name": "أسمنت المصريين",
+            "amount": 60000000.0
+          },
+          {
+            "name": "سيمكس ريديمكس",
+            "amount": 400000.0
+          }
+        ],
+        "suppliers_amt": 60400000.0,
+        "total_amt": 60694461.0
+      },
+      {
+        "id": 26,
+        "label": "دفعة 2 الأخيرة من م11 و 12 فروق أسعار",
+        "category": "pv",
+        "date": "2026-03-31",
+        "year": "2026",
+        "company_amt": 32936985.55,
+        "suppliers": [
+          {
+            "name": "عز الدخيلة",
+            "amount": 30000000.0
+          }
+        ],
+        "suppliers_amt": 30000000.0,
+        "total_amt": 62936985.55
+      },
+      {
+        "id": 27,
+        "label": "دفعة 1 من م 14",
+        "category": "contract",
+        "date": "2026-06-10",
+        "year": "2026",
+        "company_amt": 22990080.0,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 22990080.0
+      },
+      {
+        "id": 28,
+        "label": "دفعة 2 الأخيرة من م 14",
+        "category": "contract",
+        "date": "2026-06-10",
+        "year": "2026",
+        "company_amt": 34015828.8,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 34015828.8
+      },
+      {
+        "id": 29,
+        "label": "م 13 فروق أسعار",
+        "category": "pv",
+        "date": "2026-06-30",
+        "year": "2026",
+        "company_amt": 296121.2,
+        "suppliers": [
+          {
+            "name": "سيمكس ريديمكس",
+            "amount": 5000000.0
+          },
+          {
+            "name": "أسمنت المصريين",
+            "amount": 10000000.0
+          },
+          {
+            "name": "التعاون للبترول",
+            "amount": 10000000.0
+          },
+          {
+            "name": "توتال إنرجيز",
+            "amount": 10000000.0
+          },
+          {
+            "name": "بروتوكول هيئة الشئون المالية للقوات المسلحة",
+            "amount": 10000000.0
+          },
+          {
+            "name": "مسار مصر",
+            "amount": 5000000.0
+          }
+        ],
+        "suppliers_amt": 50000000.0,
+        "total_amt": 50296121.2
+      },
+      {
+        "id": 30,
+        "label": "م 14 فروق أسعار",
+        "category": "pv",
+        "date": "2026-08-31",
+        "year": "2026",
+        "company_amt": 52652113.6,
+        "suppliers": [],
+        "suppliers_amt": 0,
+        "total_amt": 52652113.6
+      }
+    ]
   }
 }
