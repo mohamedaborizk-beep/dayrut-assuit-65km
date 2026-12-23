@@ -731,7 +731,7 @@
               <div class="font-bold text-emerald-400 light:text-emerald-600" id="quickApprovedVal">3,019.14 م.ج</div>
             </div>
             <div class="pr-2.5 text-right">
-              <div class="text-slate-400 light:text-slate-500 text-[10px]">المنصرف</div>
+              <div class="text-slate-400 light:text-slate-500 text-[10px]">المستخلصات المعتمدة</div>
               <div class="font-bold text-sky-400 light:text-sky-600" id="quickBilledVal">2,693.10 م.ج</div>
             </div>
             <div class="pr-2.5 text-right">
@@ -937,7 +937,7 @@
             <div class="flex items-center justify-between mb-2 flex-wrap gap-1">
               <span class="text-xs font-bold text-sky-400 light:text-sky-700 uppercase tracking-wider flex items-center gap-1.5">
                 <i class="fa-solid fa-file-invoice"></i>
-                إجمالي المستخلصات الجارية المعتمدة (Billed & Locked)
+                إجمالي المستخلصات المعتمدة (أعمال + فروق أسعار + صافي تعويضات)
               </span>
               <span class="text-[10px] sm:text-xs bg-sky-500/10 text-sky-300 light:text-sky-700 px-2.5 py-0.5 rounded-full border border-sky-500/20">معتمدة مع المالك</span>
             </div>
@@ -948,15 +948,15 @@
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 mt-3 pt-3 border-t border-slate-800/80 light:border-slate-200 text-xs">
               <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
-                <div id="statBilledContractLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">أعمال التعاقد (1-15)</div>
+                <div id="statBilledContractLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">مستخلصات الأعمال الجارية (1-15)</div>
                 <div class="font-extrabold text-slate-100 light:text-slate-900 sm:mt-1 text-left sm:text-right font-mono" id="statBilledContract">1,967.70 م.ج</div>
               </div>
               <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
-                <div id="statBilledPvLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">فروق أسعار (1-14)</div>
+                <div id="statBilledPvLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">مستخلصات فروق الأسعار (1-14)</div>
                 <div class="font-extrabold text-amber-300 light:text-amber-700 sm:mt-1 text-left sm:text-right font-mono" id="statBilledPv">498.23 م.ج</div>
               </div>
               <div class="bg-slate-900/60 light:bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-800/80 light:border-slate-200 flex sm:block items-center justify-between gap-2">
-                <div id="statBilledCompLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">صافي تعويضات (1-7)</div>
+                <div id="statBilledCompLabel" class="text-slate-400 light:text-slate-500 text-[11px] font-semibold">صافي مستخلصات التعويضات (1-7)</div>
                 <div class="font-extrabold text-teal-300 light:text-teal-700 sm:mt-1 text-left sm:text-right font-mono" id="statBilledComp">227.18 م.ج</div>
               </div>
             </div>
@@ -1263,7 +1263,7 @@
           <div class="flex items-center justify-between border-b border-slate-800 light:border-slate-200 pb-2.5">
             <h3 class="text-sm font-extrabold text-white light:text-slate-900 flex items-center gap-2">
               <i class="fa-solid fa-table-cells text-emerald-400"></i>
-              جدول الموقف المالي والتنفيذي الشامل (مطابق لملف progress.xlsx)
+              جدول الموقف المالي والتنفيذي الشامل للمشروع
             </h3>
             <span class="text-xs text-slate-400">جنيه مصري</span>
           </div>
@@ -1418,7 +1418,7 @@
           <div class="text-xl sm:text-2xl font-black text-purple-400 light:text-purple-700" id="hoGrandContract">1,767.88 <span class="text-xs font-normal text-slate-400">م.ج</span></div>
           <div class="mt-2 text-xs text-slate-400 light:text-slate-500 space-y-1">
             <div class="flex justify-between"><span>من المقايسة:</span><span id="hoGrandBoqPct" class="text-purple-400 light:text-purple-700 font-bold">74.33%</span></div>
-            <div class="flex justify-between"><span>من المنفذ Approved:</span><span id="hoGrandAppPct" class="text-emerald-400 light:text-emerald-700 font-bold">82.77%</span></div>
+            <div class="flex justify-between"><span>من المنفذ المعتمد:</span><span id="hoGrandAppPct" class="text-emerald-400 light:text-emerald-700 font-bold">82.77%</span></div>
           </div>
         </div>
 
@@ -1604,7 +1604,7 @@
               <i class="fa-solid fa-layer-group text-sky-400"></i>
               ملخص الأعمال الرئيسية ومقايسة الـ 65 كم معاد القياس (9 فئات رئيسية)
             </h3>
-            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">مقارنة القيمة التعاقدية والأوزان النسبية والمنفذ المعتمد والمنصرف بالمستخلصات لكل فئة</p>
+            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">مقارنة القيمة التعاقدية والأوزان النسبية والأعمال المنفذة والمستخلصات المعتمدة لكل فئة</p>
           </div>
           <span id="boqHeaderBadge" class="text-xs font-bold bg-slate-800 light:bg-slate-100 text-slate-200 light:text-slate-800 px-3 py-1 rounded-xl self-start sm:self-auto border border-slate-700 light:border-slate-300">
             إجمالي المقايسة: 2,378,533,531.81 ج.م (74 بند)
@@ -1620,8 +1620,8 @@
                 <th class="p-2.5 text-center">عدد البنود</th>
                 <th class="p-2.5 text-left">قيمة المقايسة (ج.م)</th>
                 <th class="p-2.5 text-center">الوزن النسبي %</th>
-                <th class="p-2.5 text-left">المنفذ المعتمد Approved</th>
-                <th class="p-2.5 text-left">المنصرف Billed</th>
+                <th class="p-2.5 text-left">الأعمال المنفذة (ج.م)</th>
+                <th class="p-2.5 text-left">المستخلصات المعتمدة (ج.م)</th>
                 <th class="p-2.5 text-left">المتبقي (ج.م)</th>
                 <th class="p-2.5 text-center">نسبة الإنجاز للفئة %</th>
               </tr>
@@ -1641,7 +1641,7 @@
               <i class="fa-solid fa-list text-brand-400"></i>
               جدول حصر بنود المقايسة التفصيلي (74 بنداً)
             </h3>
-            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">البحث والفلترة الفورية ومطابقة الكميات والأسعار والقيم مع شيت مقايسة الأعمال وشيت PROGRESS</p>
+            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">البحث والفلترة الفورية ومطابقة كميات وقيم البنود المنفذة مع المقايسة التعاقدية</p>
           </div>
 
           <!-- Search & Filter Controls (no-print) -->
@@ -1723,9 +1723,9 @@
           <div>
             <h3 class="text-sm sm:text-base font-extrabold text-white light:text-slate-900 flex items-center gap-2">
               <i class="fa-solid fa-file-invoice-dollar text-purple-400"></i>
-              بيان المستخلصات الجارية (Pay App-01 حتى Pay App-16) وفروق الأسعار وصافي التعويضات
+              بيان المستخلصات الجارية (من مستخلص 01 حتى 16) وفروق الأسعار وصافي التعويضات
             </h3>
-            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">تطبيق قاعدة مقارنة إجمالي تعويضات المستخلص مع إجمالي فروق أسعاره (=IF(Comp > PV, Comp - PV, 0))</p>
+            <p class="text-xs text-slate-400 light:text-slate-500 mt-0.5">تطبيق القاعدة التعاقدية: يُستحق للمقاول صافي التعويضات بما يزيد عن قيمة فروق الأسعار لكل مستخلص على حدة</p>
           </div>
           <span id="paCountBadge" class="text-xs font-bold bg-slate-800 light:bg-slate-100 text-slate-200 light:text-slate-800 px-3 py-1 rounded-xl self-start sm:self-auto border border-slate-700 light:border-slate-300">
             16 مستخلص جاري
@@ -2437,7 +2437,7 @@
 
         <div class="glass-card rounded-3xl border border-slate-800 overflow-hidden shadow-2xl">
           <div class="p-4 sm:p-5 border-b border-slate-800 light:border-slate-200 flex items-center justify-between bg-slate-900/60 light:bg-slate-100">
-            <h3 class="font-bold text-sm sm:text-base text-white light:text-slate-900">الكميات والقيم الصافية المنفذة لكل بند (معتمدة Approved vs منصرفة Billed)</h3>
+            <h3 class="font-bold text-sm sm:text-base text-white light:text-slate-900">الكميات والقيم الصافية المنفذة لكل بند (المنفذ الفعلي مقابل المستخلصات المعتمدة)</h3>
             <span id="netContractTotalBadge" class="text-xs font-mono text-emerald-400 light:text-emerald-700 font-bold">إجمالي المعتمد التعاقدي: 2,135,986,823.79 ج.م</span>
           </div>
           <div class="overflow-x-auto">
@@ -2450,8 +2450,8 @@
                   <th class="py-3 px-3 font-mono text-center">سعر التعاقد</th>
                   <th class="py-3 px-3 font-mono text-center text-emerald-400 light:text-emerald-700">الكمية المعتمدة الصافية</th>
                   <th class="py-3 px-3 font-mono text-center text-emerald-400 light:text-emerald-700">القيمة المعتمدة (ج.م)</th>
-                  <th class="py-3 px-3 font-mono text-center text-blue-400 light:text-blue-700">الكمية المنصرفة (Billed)</th>
-                  <th class="py-3 px-3 font-mono text-center text-blue-400 light:text-blue-700">القيمة المنصرفة (ج.م)</th>
+                  <th class="py-3 px-3 font-mono text-center text-blue-400 light:text-blue-700">الكمية بالمستخلصات المعتمدة</th>
+                  <th class="py-3 px-3 font-mono text-center text-blue-400 light:text-blue-700">القيمة بالمستخلصات المعتمدة (ج.م)</th>
                   <th class="py-3 px-3 text-center font-mono">المستخلصات</th>
                 </tr>
               </thead>
@@ -3868,7 +3868,7 @@
             <td class="py-3 px-3 text-center font-mono font-black text-emerald-400 light:text-emerald-700">${formatMoney(liveContractTotal)}</td>
             <td class="py-3 px-3 text-center text-slate-400">—</td>
             <td class="py-3 px-3 text-center font-mono font-black text-blue-400 light:text-blue-700">${formatMoney(totBilVal)}</td>
-            <td class="py-3 px-3 text-center text-[11px] text-slate-400">معتمد / منصرف</td>
+            <td class="py-3 px-3 text-center text-[11px] text-slate-400">منفذ / معتمد بالمستخلصات</td>
           </tr>
         `;
       }
@@ -4369,16 +4369,16 @@
       // Billing stats + live percentage badges & approved range labels
       setElTxt('statBilledTotal', formatMoney(fin.billed_total));
       setElTxt('statBilledPct', `${formatPct(fin.billed_total / fin.app_total)} من المنفذ`);
-      setElTxt('statBilledContractLabel', `أعمال التعاقد (1-${paContractApproved})`);
-      setElTxt('statBilledPvLabel', `فروق أسعار (1-${paPvApproved})`);
-      setElTxt('statBilledCompLabel', `صافي تعويضات (1-${paCompApproved})`);
+      setElTxt('statBilledContractLabel', `مستخلصات الأعمال الجارية (1-${paContractApproved})`);
+      setElTxt('statBilledPvLabel', `مستخلصات فروق الأسعار (1-${paPvApproved})`);
+      setElTxt('statBilledCompLabel', `صافي مستخلصات التعويضات (1-${paCompApproved})`);
 
       setElHtml('statBilledContract', formatMillions(fin.billed_contract) + ' م.ج'
-        + (fin.billed_contract_unissued > 0 ? ` <span class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMillions(fin.billed_contract_unissued)} م.ج لم يصدر</span>` : ''));
+        + (fin.billed_contract_unissued > 0 ? ` <span title="مستخلصات أعمال تم إعدادها وتقديمها وجارٍ استصدار اعتمادها النهائي من المالك" class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5 cursor-help">+ ${formatMillions(fin.billed_contract_unissued)} م.ج مقدّم وجارٍ اعتماده</span>` : ''));
       setElHtml('statBilledPv', formatMillions(fin.billed_pv) + ' م.ج'
-        + (fin.billed_pv_unissued > 0 ? ` <span class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMillions(fin.billed_pv_unissued)} م.ج لم يصدر</span>` : ''));
+        + (fin.billed_pv_unissued > 0 ? ` <span title="مستخلصات فروق أسعار تم إعدادها وتقديمها وجارٍ استصدار اعتمادها النهائي من المالك" class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5 cursor-help">+ ${formatMillions(fin.billed_pv_unissued)} م.ج مقدّم وجارٍ اعتماده</span>` : ''));
       setElHtml('statBilledComp', formatMillions(fin.billed_net_comp) + ' م.ج'
-        + (fin.billed_comp_net_unissued > 0 ? ` <span class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMillions(fin.billed_comp_net_unissued)} م.ج لم يصدر</span>` : ''));
+        + (fin.billed_comp_net_unissued > 0 ? ` <span title="صافي مستخلصات تعويضات (بعد خصم فروق الأسعار) تم إعدادها وجارٍ استصدار اعتمادها النهائي" class="block text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5 cursor-help">+ ${formatMillions(fin.billed_comp_net_unissued)} م.ج مقدّم وجارٍ اعتماده</span>` : ''));
 
       setElTxt('statRemainingTotal', formatMoney(fin.rem_total));
       setElTxt('statRemainingPct', `${formatPct(fin.rem_total / fin.app_total)} من المنفذ`);
@@ -4450,19 +4450,19 @@
       const finBody = document.getElementById('financialTableBody');
       const finRows = [
         { m: '1', title: 'قيمة التعاقد طبقاً لأمر الإسناد', val: fin.award_value, pctAward: 1.0, pctBoq: fin.award_value / fin.boq_value, ref: 'أمر الإسناد الأصلي' },
-        { m: '2', title: 'قيمة التعاقد طبقاً للحصر الفعلي (65 كم معاد القياس)', val: fin.boq_value, pctAward: fin.boq_value / fin.award_value, pctBoq: 1.0, ref: 'المقايسة المعتمدة (list!J1)' },
-        { m: '3', title: 'إجمالي قيمة الأعمال المنفذة بأسعار التعاقد (Approved Contract)', val: fin.app_contract, pctAward: fin.app_contract / fin.award_value, pctBoq: fin.app_contract / fin.boq_value, ref: 'المعتمد بشيت PROGRESS' },
-        { m: '4', title: 'إجمالي فروق الأسعار للأعمال المنفذة (Approved PV)', val: fin.app_pv, pctAward: fin.app_pv / fin.award_value, pctBoq: fin.app_pv / fin.boq_value, ref: 'المعتمد بشيت PROGRESS' },
-        { m: '5', title: 'صافي التعويضات للأعمال المنفذة (مقارنة كل مستخلص)', val: fin.app_net_comp, pctAward: fin.app_net_comp / fin.award_value, pctBoq: fin.app_net_comp / fin.boq_value, ref: 'مقارنة تعويضات وفروق المستخلص' },
-        { m: '6', title: 'إجمالي قيمة الأعمال المنفذة الشاملة (Approved Total)', val: fin.app_total, pctAward: fin.app_total / fin.award_value, pctBoq: fin.app_total / fin.boq_value, ref: 'أعمال العقد + فروق + صافي التعويضات', highlight: true },
-        { m: '7', title: 'إجمالي المستخلصات المعتمدة بأسعار التعاقد (Billed Contract)', val: fin.billed_contract, pctAward: fin.billed_contract / fin.award_value, pctBoq: fin.billed_contract / fin.boq_value, ref: `مستخلصات 1..${paContractApproved} Locked` },
-        { m: '8', title: 'إجمالي مستخلصات فروق الأسعار المعتمدة (Billed PV)', val: fin.billed_pv, pctAward: fin.billed_pv / fin.award_value, pctBoq: fin.billed_pv / fin.boq_value, ref: `مستخلصات فروق 1..${paPvApproved} Locked` },
-        { m: '9', title: 'صافي تعويضات المستخلصات المعتمدة (Billed Net Comp)', val: fin.billed_net_comp, pctAward: fin.billed_net_comp / fin.award_value, pctBoq: fin.billed_net_comp / fin.boq_value, ref: `مستخلصات تعويضات 1..${paCompApproved} Locked` },
-        { m: '10', title: 'إجمالي المستخلصات المعتمدة الشاملة (Billed & Locked Total)', val: fin.billed_total, pctAward: fin.billed_total / fin.award_value, pctBoq: fin.billed_total / fin.boq_value, ref: 'مجموع ما تم اعتماده بالمستخلصات', highlight: true },
-        { m: '11', title: 'المستخلصات الجارية المستحقة والمتبقية بأسعار التعاقد', val: fin.rem_contract, pctAward: fin.rem_contract / fin.award_value, pctBoq: fin.rem_contract / fin.boq_value, ref: 'المنفذ المعتمد - المنصرف' },
-        { m: '12', title: 'مستخلصات فروق الأسعار المستحقة والمتبقية', val: fin.rem_pv, pctAward: fin.rem_pv / fin.award_value, pctBoq: fin.rem_pv / fin.boq_value, ref: 'فروق معتمدة - منصرف' },
-        { m: '13', title: 'صافي مستخلصات التعويضات المستحقة والمتبقية', val: fin.rem_net_comp, pctAward: fin.rem_net_comp / fin.award_value, pctBoq: fin.rem_net_comp / fin.boq_value, ref: 'تعويضات معتمدة - منصرف' },
-        { m: '14', title: 'إجمالي المستحقات المتبقية للمقاول عن الأعمال المنفذة', val: fin.rem_total, pctAward: fin.rem_total / fin.award_value, pctBoq: fin.rem_total / fin.boq_value, ref: 'إجمالي المستحق المتبقي', highlightAmber: true }
+        { m: '2', title: 'قيمة التعاقد طبقاً للحصر الفعلي (65 كم معاد القياس)', val: fin.boq_value, pctAward: fin.boq_value / fin.award_value, pctBoq: 1.0, ref: 'المقايسة التعاقدية المعاد قياسها' },
+        { m: '3', title: 'إجمالي قيمة الأعمال المنفذة بأسعار التعاقد', val: fin.app_contract, pctAward: fin.app_contract / fin.award_value, pctBoq: fin.app_contract / fin.boq_value, ref: 'الحصر الفعلي المعتمد للأعمال' },
+        { m: '4', title: 'إجمالي فروق الأسعار للأعمال المنفذة', val: fin.app_pv, pctAward: fin.app_pv / fin.award_value, pctBoq: fin.app_pv / fin.boq_value, ref: 'وفق معادلات فروق الأسعار المعتمدة' },
+        { m: '5', title: 'صافي التعويضات للأعمال المنفذة (بعد خصم فروق الأسعار)', val: fin.app_net_comp, pctAward: fin.app_net_comp / fin.award_value, pctBoq: fin.app_net_comp / fin.boq_value, ref: 'الفرق المستحق عن فروق الأسعار لكل مستخلص' },
+        { m: '6', title: 'إجمالي قيمة الأعمال المنفذة الشاملة', val: fin.app_total, pctAward: fin.app_total / fin.award_value, pctBoq: fin.app_total / fin.boq_value, ref: 'أعمال التعاقد + فروق الأسعار + صافي التعويضات', highlight: true },
+        { m: '7', title: 'إجمالي مستخلصات الأعمال الجارية المعتمدة', val: fin.billed_contract, pctAward: fin.billed_contract / fin.award_value, pctBoq: fin.billed_contract / fin.boq_value, ref: `مستخلصات أعمال جارية (1 إلى ${paContractApproved}) معتمدة` },
+        { m: '8', title: 'إجمالي مستخلصات فروق الأسعار المعتمدة', val: fin.billed_pv, pctAward: fin.billed_pv / fin.award_value, pctBoq: fin.billed_pv / fin.boq_value, ref: `مستخلصات فروق أسعار (1 إلى ${paPvApproved}) معتمدة` },
+        { m: '9', title: 'إجمالي صافي مستخلصات التعويضات المعتمدة', val: fin.billed_net_comp, pctAward: fin.billed_net_comp / fin.award_value, pctBoq: fin.billed_net_comp / fin.boq_value, ref: `صافي مستخلصات تعويضات (1 إلى ${paCompApproved}) معتمدة` },
+        { m: '10', title: 'إجمالي المستخلصات المعتمدة (أعمال + فروق أسعار + صافي تعويضات)', val: fin.billed_total, pctAward: fin.billed_total / fin.award_value, pctBoq: fin.billed_total / fin.boq_value, ref: 'مجموع ما تم اعتماده رسمياً بالمستخلصات', highlight: true },
+        { m: '11', title: 'المستخلصات الجارية المستحقة والمتبقية بأسعار التعاقد', val: fin.rem_contract, pctAward: fin.rem_contract / fin.award_value, pctBoq: fin.rem_contract / fin.boq_value, ref: 'الأعمال المنفذة - المستخلصات المعتمدة' },
+        { m: '12', title: 'مستخلصات فروق الأسعار المستحقة والمتبقية', val: fin.rem_pv, pctAward: fin.rem_pv / fin.award_value, pctBoq: fin.rem_pv / fin.boq_value, ref: 'فروق الأسعار المستحقة - المعتمدة بالمستخلصات' },
+        { m: '13', title: 'صافي مستخلصات التعويضات المستحقة والمتبقية', val: fin.rem_net_comp, pctAward: fin.rem_net_comp / fin.award_value, pctBoq: fin.rem_net_comp / fin.boq_value, ref: 'صافي التعويضات المستحقة - المعتمدة بالمستخلصات' },
+        { m: '14', title: 'إجمالي المستحقات المتبقية للمقاول عن الأعمال المنفذة', val: fin.rem_total, pctAward: fin.rem_total / fin.award_value, pctBoq: fin.rem_total / fin.boq_value, ref: 'إجمالي المستحق المتبقي للاستصدار', highlightAmber: true }
       ];
 
       finBody.innerHTML = '';
@@ -4719,20 +4719,20 @@
         const badgeContract = contractApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">معتمد ✓</span></div>'
           : (contractUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">لم يصدر بعد 🟣</span></div>'
-            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">جاري ⏳</span></div>');
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
+            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
 
         const badgePv = pvApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">معتمد ✓</span></div>'
           : (pvUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">فروق الأسعار:</span><span class="font-black">لم يصدر بعد 🟣</span></div>'
-            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">جاري ⏳</span></div>');
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">فروق الأسعار:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
+            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
 
         const badgeComp = compApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">معتمد ✓</span></div>'
           : (compUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">التعويضات:</span><span class="font-black">لم يصدر بعد 🟣</span></div>'
-            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">جاري ⏳</span></div>');
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">التعويضات:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
+            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
 
         const badgesMatrix = `
           <div class="flex flex-col gap-1 min-w-[145px] max-w-[175px] mx-auto text-[9px] leading-tight">
@@ -4744,27 +4744,27 @@
 
         const billedContractCell = contractUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص أعمال مُعد ومراجع (Validated) ولم يصدر رسمياً بعد">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص أعمال تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي من المالك">
                  <span class="font-bold">${formatMoney(pa.billed_contract_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> لم يصدر بعد</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-sky-300 light:text-sky-700">${formatMoney(pa.billed_contract)}</td>`;
 
         const billedPvCell = pvUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص مُعد ومراجع (Validated) ولم يصدر رسمياً بعد">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص فروق أسعار تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي من المالك">
                  <span class="font-bold">${formatMoney(pa.billed_pv_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> لم يصدر بعد</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-amber-200 light:text-amber-700">${formatMoney(pa.billed_pv)}</td>`;
 
         const billedCompCell = compUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص تعويضات مُعد ومراجع (Validated) ولم يصدر رسمياً بعد | إجمالي التعويضات قبل الخصم: ${formatMoney(pa.billed_comp_unissued)}">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص تعويضات تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي | إجمالي التعويضات قبل خصم فروق الأسعار: ${formatMoney(pa.billed_comp_unissued)}">
                  <span class="font-bold">${formatMoney(pa.billed_comp_net_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> لم يصدر بعد</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-teal-200 light:text-teal-700">${formatMoney(pa.billed_comp_net)}</td>`;
@@ -4801,15 +4801,15 @@
             <td class="p-3 font-mono text-left font-black text-emerald-400 light:text-emerald-700">${formatMoney(totAppTotal)}</td>
             <td class="p-3 font-mono text-left font-black text-sky-300 light:text-sky-700">
               ${formatMoney(totBilledContract)}
-              ${totBilledContractUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledContractUnissued)} لم يصدر</div>` : ''}
+              ${totBilledContractUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledContractUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
             </td>
             <td class="p-3 font-mono text-left font-black text-amber-200 light:text-amber-700">
               ${formatMoney(totBilledPv)}
-              ${totBilledPvUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledPvUnissued)} لم يصدر</div>` : ''}
+              ${totBilledPvUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledPvUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
             </td>
             <td class="p-3 font-mono text-left font-black text-teal-200 light:text-teal-700">
               ${formatMoney(totBilledCompNet)}
-              ${totBilledCompNetUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledCompNetUnissued)} لم يصدر</div>` : ''}
+              ${totBilledCompNetUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledCompNetUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
             </td>
             <td class="p-3 text-center">
               <span class="px-2 py-1 rounded-lg text-[10px] font-black bg-brand-500/20 text-brand-300 light:text-brand-800 border border-brand-500/30 whitespace-nowrap">
