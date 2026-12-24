@@ -622,7 +622,7 @@
         break-inside: auto !important;
       }
       thead { display: table-header-group !important; }
-      tfoot { display: table-footer-group !important; }
+      tfoot { display: table-row-group !important; }
       tr {
         break-inside: avoid !important;
         page-break-inside: avoid !important;
@@ -4872,9 +4872,11 @@
       if (paFoot) {
         paFoot.innerHTML = `
           <tr class="bg-slate-900/95 dark:bg-slate-900/95 light:bg-slate-200 text-white light:text-slate-900 font-extrabold text-[12px] border-t-2 border-brand-500">
-            <td class="p-3 font-black text-amber-400 light:text-amber-800 flex items-center gap-1.5 whitespace-nowrap">
-              <i class="fa-solid fa-calculator text-brand-400"></i>
-              <span>الإجمالي العام (16 مستخلص)</span>
+            <td class="p-3 font-black text-amber-400 light:text-amber-800 whitespace-nowrap align-middle">
+              <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-calculator text-brand-400"></i>
+                <span>الإجمالي العام (16 مستخلص)</span>
+              </div>
             </td>
             <td class="p-3 text-center font-mono text-[11px] text-slate-400 light:text-slate-600 whitespace-nowrap">حتى 2026/09/30</td>
             <td class="p-3 font-mono text-left font-black text-white light:text-slate-900">${formatMoney(totContract)}</td>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dayrut-65km-v2026.12.24-1012';
+const CACHE_NAME = 'dayrut-65km-v2026.12.24-1018';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
