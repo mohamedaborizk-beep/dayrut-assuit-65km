@@ -52451,8 +52451,8 @@
       "pv_val": 858200.64,
       "gross_comp": 13503108.93,
       "comp_higher": true,
-      "net_comp": 12644908.29,
-      "total_approved": 403640455.94
+      "net_comp": 12623564.69,
+      "total_approved": 403619112.33
     },
     {
       "ref": "Pay App-02",
@@ -52460,8 +52460,8 @@
       "pv_val": 7440441.24,
       "gross_comp": 21875965.78,
       "comp_higher": true,
-      "net_comp": 14435524.54,
-      "total_approved": 246899430.11
+      "net_comp": 14537186.55,
+      "total_approved": 247001092.12
     },
     {
       "ref": "Pay App-03",
@@ -52469,8 +52469,8 @@
       "pv_val": 40182367.82,
       "gross_comp": 89661449.32,
       "comp_higher": true,
-      "net_comp": 49479081.5,
-      "total_approved": 418042209.61
+      "net_comp": 49138052.97,
+      "total_approved": 417701181.08
     },
     {
       "ref": "Pay App-04",
@@ -52478,8 +52478,8 @@
       "pv_val": 50685380.89,
       "gross_comp": 126427655.22,
       "comp_higher": true,
-      "net_comp": 75742274.33,
-      "total_approved": 476930087.56
+      "net_comp": 75026132.98,
+      "total_approved": 476213946.21
     },
     {
       "ref": "Pay App-05",
@@ -52487,8 +52487,8 @@
       "pv_val": 17078951.31,
       "gross_comp": 51762914.04,
       "comp_higher": true,
-      "net_comp": 34683962.73,
-      "total_approved": 170205311.78
+      "net_comp": 33004245.92,
+      "total_approved": 168525594.97
     },
     {
       "ref": "Pay App-06",
@@ -52496,8 +52496,8 @@
       "pv_val": 44356666.36,
       "gross_comp": 75043046.94,
       "comp_higher": true,
-      "net_comp": 30686380.58,
-      "total_approved": 178697631.04
+      "net_comp": 29639338.61,
+      "total_approved": 177650589.07
     },
     {
       "ref": "Pay App-07",
@@ -52505,8 +52505,8 @@
       "pv_val": 33990945.33,
       "gross_comp": 47353697.37,
       "comp_higher": true,
-      "net_comp": 13362752.05,
-      "total_approved": 114901576.61
+      "net_comp": 13206814.9,
+      "total_approved": 114745639.46
     },
     {
       "ref": "Pay App-08",
@@ -52514,8 +52514,8 @@
       "pv_val": 27781459.51,
       "gross_comp": 32663114.19,
       "comp_higher": true,
-      "net_comp": 4881654.67,
-      "total_approved": 80693510.57
+      "net_comp": 3904289.07,
+      "total_approved": 79716144.97
     },
     {
       "ref": "Pay App-09",
@@ -52523,17 +52523,17 @@
       "pv_val": 2108796.06,
       "gross_comp": 8256256.73,
       "comp_higher": true,
-      "net_comp": 6147460.67,
-      "total_approved": 24877183.29
+      "net_comp": 5971201.66,
+      "total_approved": 24700924.28
     },
     {
       "ref": "Pay App-10",
       "contract_val": 13230429.7,
       "pv_val": 9618846.16,
       "gross_comp": 8744930.59,
-      "comp_higher": false,
-      "net_comp": 0.0,
-      "total_approved": 22849275.86
+      "comp_higher": true,
+      "net_comp": 562283.96,
+      "total_approved": 23411559.82
     },
     {
       "ref": "Pay App-11",
@@ -52582,12 +52582,12 @@
     },
     {
       "ref": "Pay App-16",
-      "contract_val": 134007833.8,
+      "contract_val": 132285482.8,
       "pv_val": 114128978.91,
       "gross_comp": 16104978.0,
       "comp_higher": false,
       "net_comp": 0.0,
-      "total_approved": 248136812.71
+      "total_approved": 246414461.71
     }
   ],
   "contract_execution_by_code": {
@@ -52696,8 +52696,8 @@
       "months_count": 24
     },
     "CR-ASP": {
-      "approved_qty": 2117300.0,
-      "approved_val": 6351900.0,
+      "approved_qty": 1543183.0,
+      "approved_val": 4629549.0,
       "billed_qty": 2117300.0,
       "billed_val": 6351900.0,
       "pay_apps_count": 9,

@@ -307,7 +307,9 @@ for r in range(69, 85):
     app_c = float(ws_info.cell(r, 3).value or 0)
     app_pv = float(ws_info.cell(r, 4).value or 0)
     app_comp_gr = float(ws_info.cell(r, 5).value or 0)
-    app_comp_net = float(ws_info.cell(r, 6).value or 0)
+    # Use Realizable Net Comp on Billed (Col K: Pay Apps 1..10) when present so all tables match Executive Financial Status (C34=K85)
+    realizable_net_col = ws_info.cell(r, 11).value
+    app_comp_net = float(realizable_net_col if realizable_net_col is not None else (ws_info.cell(r, 6).value or 0))
     bil_c = float(ws_info.cell(r, 7).value or 0)
     bil_pv = float(ws_info.cell(r, 8).value or 0)
     bil_comp_gr = float(ws_info.cell(r, 9).value or 0)
@@ -499,17 +501,18 @@ for pv_row_idx, row in enumerate(raw_item_rows):
     })
 
 pay_apps_summary = []
+pa_realizable_map = {p['name']: p['app_comp_net'] for p in pay_apps}
 for pa in sorted(pay_app_stats.keys()):
     if not pa.startswith('Pay App'): continue
     d_pa = pay_app_stats[pa]
     c_app, pv_app, comp_app = d_pa['contract_app'], d_pa['pv_app'], d_pa['comp_app']
-    net_comp = max(0.0, comp_app - pv_app)
+    net_comp = pa_realizable_map.get(pa, max(0.0, comp_app - pv_app))
     pay_apps_summary.append({
         'ref': pa,
         'contract_val': round(c_app, 2),
         'pv_val': round(pv_app, 2),
         'gross_comp': round(comp_app, 2),
-        'comp_higher': comp_app > pv_app,
+        'comp_higher': net_comp > 0,
         'net_comp': round(net_comp, 2),
         'total_approved': round(c_app + pv_app + net_comp, 2)
     })
