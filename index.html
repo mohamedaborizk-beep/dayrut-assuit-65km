@@ -698,7 +698,7 @@
       <div class="text-base font-black px-4 py-1 border-2 border-slate-800 rounded-lg inline-block" id="printActiveTabTitle">
         الموقف التنفيذي والبيانات الأساسية
       </div>
-      <div class="text-[10px] text-slate-500 mt-1">عقد رقم: 2023/2022/426 بتاريخ 2022/09/27 | مقاس الطباعة المعتمد: A3 بالعرض (Landscape)</div>
+      <div class="text-[10px] text-slate-500 mt-1">عقد رقم: 2023/2022/426 بتاريخ 2022/09/27</div>
     </div>
     <div class="text-left">
       <div class="text-xs font-bold text-slate-800">شركة إيماك للمقاولات</div>
@@ -4802,23 +4802,23 @@
         const badgeContract = contractApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">معتمد ✓</span></div>'
           : (contractUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">جاهز للمراجعة والاعتماد</span></div>'
             : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">أسعار التعاقد:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
 
         const badgePv = pvApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">معتمد ✓</span></div>'
           : (pvUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">فروق الأسعار:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">فروق الأسعار:</span><span class="font-black">جاهز للمراجعة والاعتماد</span></div>'
             : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">فروق الأسعار:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
 
         const badgeComp = compApproved
           ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 light:text-emerald-700 border border-emerald-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">معتمد ✓</span></div>'
           : (compUnissued
-            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">التعويضات:</span><span class="font-black">مقدّم وجارٍ اعتماده</span></div>'
-            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 light:text-amber-700 border border-amber-500/25"><span class="font-bold">التعويضات:</span><span class="font-black">تحت التجهيز ⏳</span></div>');
+            ? '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-fuchsia-500/15 text-fuchsia-300 light:bg-fuchsia-50 light:text-fuchsia-800 border border-fuchsia-400/45"><span class="font-bold">التعويضات:</span><span class="font-black">جاهز للمراجعة والاعتماد</span></div>'
+            : '<div class="flex items-center justify-between px-1.5 py-0.5 rounded bg-slate-800/80 text-slate-400 light:bg-slate-100 light:text-slate-600 border border-slate-700/60 light:border-slate-300"><span class="font-bold">التعويضات:</span><span class="font-bold">فروق أعلى —</span></div>');
 
         const badgesMatrix = `
-          <div class="flex flex-col gap-1 min-w-[145px] max-w-[175px] mx-auto text-[9px] leading-tight">
+          <div class="flex flex-col gap-1 min-w-[165px] max-w-[195px] mx-auto text-[9px] leading-tight">
             ${badgeContract}
             ${badgePv}
             ${badgeComp}
@@ -4827,27 +4827,27 @@
 
         const billedContractCell = contractUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص أعمال تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي من المالك">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص أعمال جاهز للمراجعة والاعتماد من المالك">
                  <span class="font-bold">${formatMoney(pa.billed_contract_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1 whitespace-nowrap"><i class="fa-solid fa-file-circle-check text-[8px]"></i> جاهز للمراجعة والاعتماد</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-sky-300 light:text-sky-700">${formatMoney(pa.billed_contract)}</td>`;
 
         const billedPvCell = pvUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص فروق أسعار تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي من المالك">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص فروق أسعار جاهز للمراجعة والاعتماد من المالك">
                  <span class="font-bold">${formatMoney(pa.billed_pv_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1 whitespace-nowrap"><i class="fa-solid fa-file-circle-check text-[8px]"></i> جاهز للمراجعة والاعتماد</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-amber-200 light:text-amber-700">${formatMoney(pa.billed_pv)}</td>`;
 
         const billedCompCell = compUnissued
           ? `<td class="p-2.5 font-mono text-left">
-               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص تعويضات تم إعداده وتقديمه وجارٍ استصدار اعتماده النهائي | إجمالي التعويضات قبل خصم فروق الأسعار: ${formatMoney(pa.billed_comp_unissued)}">
+               <div class="inline-flex flex-col items-end gap-0.5 px-2 py-0.5 rounded-lg bg-fuchsia-500/15 light:bg-fuchsia-50 border border-fuchsia-400/50 text-fuchsia-300 light:text-fuchsia-800" title="مستخلص تعويضات جاهز للمراجعة والاعتماد من المالك | إجمالي التعويضات قبل خصم فروق الأسعار: ${formatMoney(pa.billed_comp_unissued)}">
                  <span class="font-bold">${formatMoney(pa.billed_comp_net_unissued)}</span>
-                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1"><i class="fa-solid fa-clock text-[8px]"></i> مقدّم وجارٍ اعتماده</span>
+                 <span class="text-[9px] font-sans font-bold tracking-tight flex items-center gap-1 whitespace-nowrap"><i class="fa-solid fa-file-circle-check text-[8px]"></i> جاهز للمراجعة والاعتماد</span>
                </div>
              </td>`
           : `<td class="p-2.5 font-mono text-left text-teal-200 light:text-teal-700">${formatMoney(pa.billed_comp_net)}</td>`;
@@ -4884,15 +4884,15 @@
             <td class="p-3 font-mono text-left font-black text-emerald-400 light:text-emerald-700">${formatMoney(totAppTotal)}</td>
             <td class="p-3 font-mono text-left font-black text-sky-300 light:text-sky-700">
               ${formatMoney(totBilledContract)}
-              ${totBilledContractUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledContractUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
+              ${totBilledContractUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledContractUnissued)} جاهز للمراجعة والاعتماد</div>` : ''}
             </td>
             <td class="p-3 font-mono text-left font-black text-amber-200 light:text-amber-700">
               ${formatMoney(totBilledPv)}
-              ${totBilledPvUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledPvUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
+              ${totBilledPvUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledPvUnissued)} جاهز للمراجعة والاعتماد</div>` : ''}
             </td>
             <td class="p-3 font-mono text-left font-black text-teal-200 light:text-teal-700">
               ${formatMoney(totBilledCompNet)}
-              ${totBilledCompNetUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledCompNetUnissued)} مقدّم وجارٍ اعتماده</div>` : ''}
+              ${totBilledCompNetUnissued > 0 ? `<div class="text-[10px] font-bold text-fuchsia-300 light:text-fuchsia-700 mt-0.5">+ ${formatMoney(totBilledCompNetUnissued)} جاهز للمراجعة والاعتماد</div>` : ''}
             </td>
             <td class="p-3 text-center">
               <span class="px-2 py-1 rounded-lg text-[10px] font-black bg-brand-500/20 text-brand-300 light:text-brand-800 border border-brand-500/30 whitespace-nowrap">
